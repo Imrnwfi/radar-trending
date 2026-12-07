@@ -96,7 +96,7 @@
    "seg": "bank",
    "name": "BSN eWallet & myBSN",
    "what": "Dua app BSN: BSN eWallet untuk urus kad dan luluskan bayaran online, myBSN untuk perbankan harian seperti DuitNow, bayar pinjaman dan beli e-SSP.",
-   "why": "Mulai 15 Dis 2026, BSN berhenti guna SMS OTP untuk transaksi e-dagang dengan kad debit dan kredit BSN; pemegang kad mesti muat turun dan daftar BSN eWallet untuk luluskan bayaran melalui BSNSecure, jika tidak pembelian online akan gagal (The Star, 11 Nov 2026; eCentral). BSNSecure dalam myBSN pula meluluskan transaksi perbankan internet seperti pindahan dana dan pembelian e-SSP, dan satu IC hanya boleh dipautkan pada satu peranti pada satu masa (eCentral, FAQ BSN).",
+   "why": "Mulai 15 Dis 2026 (tinggal 8 hari), BSN berhenti guna SMS OTP untuk transaksi e-dagang dengan kad debit dan kredit BSN; pemegang kad mesti muat turun dan daftar BSN eWallet untuk luluskan bayaran melalui BSNSecure, jika tidak pembelian online akan gagal (The Star, 11 Nov 2026; eCentral). BSNSecure dalam myBSN pula meluluskan transaksi perbankan internet seperti pindahan dana dan pembelian e-SSP, dan satu IC hanya boleh dipautkan pada satu peranti pada satu masa (eCentral, FAQ BSN).",
    "ideas": [
     "SMS OTP BSN Tamat 15 Dis: Cara Daftar BSNSecure",
     "BSN eWallet vs myBSN: Mana Satu Untuk Apa?",
@@ -164,8 +164,8 @@
    "id": "mygov",
    "ideas": [
     "Renew Pasport Guna App MyGOV: Step by Step",
-    "MyKad Digital Dalam MyGOV: Apa Kita Tahu Setakat Ni",
-    "Cara Ganti IC Hilang Guna MyGOV"
+    "Semak Sekatan Perjalanan & Saman Dalam MyGOV",
+    "MyKad Digital Dalam MyGOV: Apa Kita Tahu Setakat Ni"
    ],
    "name": "MyGOV Malaysia",
    "seg": "kerajaan",
@@ -193,11 +193,15 @@
     {
      "name": "ecentral.my – MyGOV: semakan bayaran STR & bantuan kerajaan",
      "url": "https://ecentral.my/mygov-malaysia/"
+    },
+    {
+     "name": "ecentral.my – Pengumuman minggu ini (30 Nov 2026)",
+     "url": "https://ecentral.my/senarai-bantuan-kerajaan-pengumuman-minggu-ini-30-nov-2026/"
     }
    ],
    "url": "https://www.mygov.gov.my",
    "what": "Satu app untuk banyak urusan kerajaan, log masuk guna MyDigital ID.",
-   "why": "Pada 24 Nov 2026, Menteri Digital Gobind Singh Deo beritahu Dewan Rakyat kerajaan sedang kaji pindaan undang-undang supaya MyKad boleh ditunjuk secara digital dalam MyGOV, dengan cadangan satu app untuk MyKad, pasport, sijil lahir dan sijil nikah (Malay Mail, 25 Nov); ia belum dilancarkan. Pada hari sama, MyGOV versi 2.1.4 tambah fungsi renew pasport dan bayar terus dalam app (ambil buat masa ini di Pejabat Imigresen Shaftsbury, Putrajaya). Setakat 8 Okt 2026, app ini ada 3.2 juta muat turun, 3 juta pengguna aktif dan 62 perkhidmatan dari 22 agensi (The Star, 23 Okt)."
+   "why": "Pada 24 Nov 2026, Menteri Digital Gobind Singh Deo beritahu Dewan Rakyat kerajaan sedang kaji pindaan undang-undang supaya MyKad boleh ditunjuk secara digital dalam MyGOV, dengan cadangan satu app untuk MyKad, pasport, sijil lahir dan sijil nikah (Malay Mail, 25 Nov); ia belum dilancarkan. Pada hari sama, MyGOV versi 2.1.4 tambah fungsi renew pasport dan bayar terus dalam app (ambil buat masa ini di Pejabat Imigresen Shaftsbury, Putrajaya). Setakat 8 Okt 2026, app ini ada 3.2 juta muat turun, 3 juta pengguna aktif dan 62 perkhidmatan dari 22 agensi (The Star, 23 Okt). Ringkasan mingguan ecentral.my (30 Nov) turut ingatkan app MyGOV boleh digunakan untuk semak sekatan perjalanan, status bantuan kerajaan, saman dan wang tidak dituntut, selain renew pasport."
   },
   {
    "id": "mystr",
@@ -228,11 +232,15 @@
     {
      "name": "ecentral.my – STR 2027: permohonan baharu",
      "url": "https://ecentral.my/permohonan-baharu-str-2027/"
+    },
+    {
+     "name": "ecentral.my – Pengumuman minggu ini (30 Nov 2026)",
+     "url": "https://ecentral.my/senarai-bantuan-kerajaan-pengumuman-minggu-ini-30-nov-2026/"
     }
    ],
    "url": "https://bantuantunai.hasil.gov.my",
    "what": "Portal rasmi HASiL untuk mohon, kemas kini dan semak status STR.",
-   "why": "Permohonan dan kemas kini STR 2027 dibuka online sejak 15 Okt 2026, dan HASiL kata permohonan dibuka sepanjang tahun; tempoh kemas kini untuk kelayakan Fasa 1 dijangka hingga November 2026. Untuk 2027, penerima STR layak SARA sehingga RM150 sebulan (RM1,800 setahun), dan tarikh bayaran Fasa 1 belum diumumkan (RinggitPlus). Panduan ecentral.my (Dis 2026) senaraikan kadar STR + SARA 2027 ikut kategori isi rumah, contohnya isi rumah pendapatan bawah RM2,500 dengan 1–2 anak RM600 STR + RM1,800 SARA, dan ingatkan semakan hanya di bantuantunai.hasil.gov.my atau hotline 1-800-88-2747; sahkan angka dengan HASiL kerana tarikh bayaran 2027 belum diumumkan."
+   "why": "Permohonan dan kemas kini STR 2027 dibuka online sejak 15 Okt 2026, dan HASiL kata permohonan dibuka sepanjang tahun; tempoh kemas kini untuk kelayakan Fasa 1 dijangka hingga November 2026. Untuk 2027, penerima STR layak SARA sehingga RM150 sebulan (RM1,800 setahun), dan tarikh bayaran Fasa 1 belum diumumkan (RinggitPlus). Panduan ecentral.my (Dis 2026) senaraikan kadar STR + SARA 2027 ikut kategori isi rumah, contohnya isi rumah pendapatan bawah RM2,500 dengan 1–2 anak RM600 STR + RM1,800 SARA, dan ingatkan semakan hanya di bantuantunai.hasil.gov.my atau hotline 1-800-88-2747; sahkan angka dengan HASiL kerana tarikh bayaran 2027 belum diumumkan. Ringkasan ecentral.my (30 Nov) pula menyebut permohonan STR 2027 Fasa 2 kini boleh dibuat secara manual di pejabat HASiL dan online di bantuantunai.hasil.gov.my; tarikh tepat belum dapat disahkan dengan kenyataan rasmi, jadi semak terus di portal."
   },
   {
    "id": "mysejahtera",
@@ -684,7 +692,7 @@
     "5 Silap Guna SARA Yang Buat Kredit Hangus",
     "SARA Kini Di Kedai Runcit Kampung: Cara Semak"
    ],
-   "prev_score": 93,
+   "prev_score": 94,
    "quiz": [
     {
      "a": 1,
@@ -852,7 +860,7 @@
     "9 Hari Cuti Jadi 47 Hari: Rancang Cuti 2027",
     "Surprise Hour AirAsia 12–2 Petang: Berbaloi?"
    ],
-   "prev_score": 92,
+   "prev_score": 93,
    "quiz": [
     {
      "a": 1,
@@ -882,7 +890,7 @@
      "q": "Surprise Hour Sale AirAsia berlangsung pukul…"
     }
    ],
-   "score": 93,
+   "score": 94,
    "script": {
     "cta": "Share video ni dengan geng yang nak bercuti tahun depan, dan subscribe untuk tips jimat yang lain!",
     "hook": "Korang dah plan cuti 2027? AirAsia bagi potongan 25% untuk semua penerbangan, tapi esok 8 Disember hari terakhir tempah. Jom tengok cara tempah supaya betul-betul jimat.",
@@ -950,17 +958,21 @@
     {
      "name": "RinggitPlus (4 Dis 2026): 9 hari cuti jadi 47 hari",
      "url": "https://ringgitplus.com/en/blog/the-experts-corner/how-to-turn-9-days-of-annual-leave-into-47-days-off-in-2027.html"
+    },
+    {
+     "name": "The Star (4 Dis 2026): surcaj karbon AirAsia",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/airasia-to-impose-rm2-rm15-carbon-surcharge-on-international-flights-from-jan-15"
     }
    ],
    "status": "panas",
    "title": "Diskaun 25% semua tiket AirAsia untuk 2027: tempah sebelum 8 Dis",
-   "why": "RinggitPlus (3 Dis 2026) lapor AirAsia beri potongan 25% tambang asas untuk setiap tempat duduk di semua penerbangan domestik dan antarabangsa, termasuk Premium Flatbed, jika ditempah sebelum 8 Disember untuk perjalanan 11 Jan hingga 23 Okt 2027. Diskaun hanya untuk tambang asas sehala (cukai, yuran dan bagasi tetap harga penuh), boleh tukar penerbangan sekali tanpa yuran (bayar beza tambang), dan Hot Seat atau Standard Seat hanya dapat 25% jika dipilih semasa tempahan dalam app AirAsia MOVE. Ada juga Surprise Hour Sale setiap hari 12 tengah hari hingga 2 petang, tetapi tempahan yang dibatalkan mungkin tidak dikembalikan wang. RinggitPlus (4 Dis) pula kira 9 hari cuti tahunan boleh jadi 47 hari cuti pada 2027 dengan menyambung cuti umum, jadi ramai sedang merancang tarikh cuti tahun depan sebelum promosi tamat."
+   "why": "RinggitPlus (3 Dis 2026) lapor AirAsia beri potongan 25% tambang asas untuk setiap tempat duduk di semua penerbangan domestik dan antarabangsa, termasuk Premium Flatbed, jika ditempah sebelum 8 Disember untuk perjalanan 11 Jan hingga 23 Okt 2027. Diskaun hanya untuk tambang asas sehala (cukai, yuran dan bagasi tetap harga penuh), boleh tukar penerbangan sekali tanpa yuran (bayar beza tambang), dan Hot Seat atau Standard Seat hanya dapat 25% jika dipilih semasa tempahan dalam app AirAsia MOVE. Ada juga Surprise Hour Sale setiap hari 12 tengah hari hingga 2 petang, tetapi tempahan yang dibatalkan mungkin tidak dikembalikan wang. RinggitPlus (4 Dis) pula kira 9 hari cuti tahunan boleh jadi 47 hari cuti pada 2027 dengan menyambung cuti umum, jadi ramai sedang merancang tarikh cuti tahun depan sebelum promosi tamat. Pada 4 Dis pula AirAsia umum surcaj karbon RM2–RM15 seorang untuk penerbangan antarabangsa yang berlepas mulai 15 Jan 2027 (The Star, Lowyat.NET), jadi tiket antarabangsa 2027 yang ditempah sekarang juga perlu ambil kira caj baharu ini."
   },
   {
    "id": "ecrl-tiket-online",
    "cat": "tutorial",
    "status": "panas",
-   "score": 91,
+   "score": 92,
    "icon": "map",
    "app": {
     "name": "Laman rasmi ECRL",
@@ -968,7 +980,7 @@
    },
    "deadline": "ECRL mula beroperasi 12 Dis 2026; diskaun 30% Ekonomi untuk perjalanan hingga 12 Jan 2027",
    "title": "Tiket ECRL dah dijual: cara beli online & dapat diskaun 30%",
-   "why": "Tiket ECRL laluan Gombak–Kota Bharu (523km, 16 stesen merentasi Selangor, Pahang, Terengganu dan Kelantan) mula dijual online di ecrl.com.my pada 5 Dis 2026 jam 12.01 tengah hari, dan operasi komersial bermula Sabtu 12 Dis dengan hanya tiga perkhidmatan pada hari pertama (RinggitPlus 3 Dis, SoyaCincau 5 Dis). Tambang Ekonomi sehala bermula RM125 (Transit, sehingga 5 jam) atau RM147 (Ekspres, kira-kira 4 jam) dan bersifat dinamik; dewasa warganegara dapat diskaun 30% Kelas Ekonomi untuk perjalanan 12 Dis 2026 hingga 12 Jan 2027, menjadikan tambang serendah kira-kira RM88. Laman tiket guna barisan menunggu dalam talian dan wartawan SoyaCincau diberi anggaran menunggu 3 jam 29 minit; kaunter stesen hanya dibuka 12 Dis dan jualan melalui app akan menyusul kemudian.",
+   "why": "Tiket ECRL laluan Gombak–Kota Bharu (523km, 16 stesen merentasi Selangor, Pahang, Terengganu dan Kelantan) mula dijual online di ecrl.com.my pada 5 Dis 2026 jam 12.01 tengah hari, dan operasi komersial bermula Sabtu 12 Dis dengan hanya tiga perkhidmatan pada hari pertama (RinggitPlus 3 Dis, SoyaCincau 5 Dis). Tambang Ekonomi sehala bermula RM125 (Transit, sehingga 5 jam) atau RM147 (Ekspres, kira-kira 4 jam) dan bersifat dinamik; dewasa warganegara dapat diskaun 30% Kelas Ekonomi untuk perjalanan 12 Dis 2026 hingga 12 Jan 2027, menjadikan tambang serendah kira-kira RM88. Laman tiket guna barisan menunggu dalam talian dan wartawan SoyaCincau diberi anggaran menunggu 3 jam 29 minit; kaunter stesen hanya dibuka 12 Dis dan jualan melalui app akan menyusul kemudian. Ringkasan ecentral.my (7 Dis) turut senaraikan tambang sehala Gombak–Kuala Terengganu RM95 (Transit) atau RM110 (Ekspres) dan Gombak–KotaSAS RM60 atau RM68, serta diskaun 50% untuk kanak-kanak 2–12 tahun, OKU, warga emas dan pesara kerajaan, dan 40% untuk pelajar 13–24 tahun.",
    "angle": "Tutorial skrin penuh cara beli tiket ECRL di ecrl.com.my: masuk barisan, pilih Transit vs Ekspres, guna IC sendiri untuk diskaun 30%, dan elak ejen atau pautan tidak rasmi. Tambah perbandingan kos dengan memandu atau bas ke Pantai Timur.",
    "ideas": [
     "Cara Beli Tiket ECRL Online Step by Step",
@@ -1112,9 +1124,13 @@
     {
      "name": "Lowyat.NET",
      "url": "https://www.lowyat.net/2026/410825/ecrl-tickets-sale-starting-5-december/"
+    },
+    {
+     "name": "ecentral.my – Harga tambang ECRL & cara beli tiket",
+     "url": "https://ecentral.my/harga-tambang-ecrl/"
     }
    ],
-   "prev_score": null
+   "prev_score": 91
   },
   {
    "angle": "Tutorial skrin semak status di SSPI Imigresen, kemudian terangkan langkah tarik sekatan ikut agensi (MyTax untuk cukai, app myPTPTN untuk PTPTN). Tekankan semak sebelum bayar tiket tak boleh refund.",
@@ -1160,7 +1176,7 @@
     "PTPTN Boleh Sekat Ke Luar Negara? Ini Syaratnya",
     "5 Sebab Korang Boleh Ditahan di Airport"
    ],
-   "prev_score": 89,
+   "prev_score": 88,
    "quiz": [
     {
      "a": 1,
@@ -1190,7 +1206,7 @@
      "q": "Sekatan sebab cukai boleh dimohon batal melalui…"
     }
    ],
-   "score": 88,
+   "score": 87,
    "seo": {
     "hashtags": [
      "#sekatanperjalanan",
@@ -1460,7 +1476,7 @@
     "Dah Terklik Link Scam? Buat 4 Benda Ni Segera",
     "'Polis' Suruh Tinggal Kad ATM? Ini Scam RM1 Juta"
    ],
-   "prev_score": 85,
+   "prev_score": 84,
    "quiz": [
     {
      "a": 0,
@@ -1637,7 +1653,7 @@
    "id": "elaun-pasca-cuti-bersalin-perkeso",
    "cat": "kewangan",
    "status": "naik",
-   "score": 84,
+   "score": 83,
    "icon": "aid",
    "app": {
     "name": "PERKESO",
@@ -1776,7 +1792,7 @@
      "url": "https://theedgemalaysia.com/node/828398"
     }
    ],
-   "prev_score": null
+   "prev_score": 84
   },
   {
    "angle": "Video panduan 'selesaikan tunggakan PTPTN sebelum 15 Dis': siapa patut guna BMP, kira bayaran 20% atau RM1,000, beza penstrukturan semula vs penyatuan pinjaman, dan kaitan dengan sekatan perjalanan sebelum cuti.",
@@ -1822,7 +1838,7 @@
     "Kena Sekat Ke Luar Negara Sebab PTPTN? Tonton Ni",
     "Penstrukturan Semula vs Penyatuan Pinjaman PTPTN"
    ],
-   "prev_score": 81,
+   "prev_score": 82,
    "quiz": [
     {
      "a": 1,
@@ -1852,7 +1868,7 @@
      "q": "Kaunter terpilih PTPTN buka pada Sabtu…"
     }
    ],
-   "score": 82,
+   "score": 83,
    "seo": {
     "hashtags": [
      "#PTPTN",
@@ -1916,6 +1932,143 @@
    "why": "PTPTN jalankan Bulan Mesra Peminjam (BMP) 2026 dari 1 Nov hingga 15 Dis 2026 untuk rundingan dan penstrukturan semula pinjaman, terutama bagi peminjam yang ada tunggakan (Bernama, 17 Nov). Peminjam boleh mula dengan bayar serendah 20% daripada jumlah tunggakan atau RM1,000, mana lebih tinggi, untuk penstrukturan semula, penyatuan pinjaman dan tukaran Ujrah. Sepanjang 1–15 Dis, kaunter pejabat negeri dan cawangan buka 8.30 pagi–6 petang (Terengganu, Kedah, Kelantan dan Sabah ikut Ahad–Khamis), dan kaunter terpilih buka 5 dan 12 Dis, 9 pagi–5 petang; tunggakan PTPTN juga antara sebab rakyat disekat ke luar negara (RinggitPlus, 25 Nov)."
   },
   {
+   "angle": "Tutorial praktikal hujung tahun: senarai pelepasan yang masih sempat digunakan sebelum 31 Dis, beza TP1, TP2 dan TP3, dan bila hantar TP1 kepada HR supaya sempat gaji Disember. Ingatkan tuntut yang benar sahaja, simpan resit 7 tahun, dan e-Filing tetap wajib.",
+   "cat": "kewangan",
+   "competition": {
+    "checked": "6 Dis 2026",
+    "level": "tinggi",
+    "note": "Carian 6 Dis tiada video BM terkini cara isi borang TP1 untuk kurangkan PCB; kebanyakan hasil tidak berkaitan. Sudut tutorial TP1 sebelum gaji Disember masih kosong."
+   },
+   "deadline": "Belanja pelepasan YA2026 sebelum 31 Dis; TP1 ikut cut-off gaji Disember",
+   "faq": [
+    {
+     "a": "Hantar kepada HR atau bahagian gaji majikan, bukan kepada LHDN.",
+     "q": "TP1 tu hantar dekat siapa?"
+    },
+    {
+     "a": "Tiada tarikh akhir tetap, tetapi borang yang sampai selepas cut-off payroll hanya berkuat kuasa bulan berikutnya, jadi tanya HR.",
+     "q": "Ada tarikh akhir hantar TP1?"
+    },
+    {
+     "a": "Contohnya gaya hidup sehingga RM2,500, sukan RM1,000, perubatan diri/pasangan/anak sehingga RM10,000 dan perubatan ibu bapa RM8,000.",
+     "q": "Pelepasan apa yang boleh dituntut?"
+    },
+    {
+     "a": "Perlu, TP1 tidak menggantikan e-Filing dan pelepasan yang sama mesti diisi semula di sana.",
+     "q": "Dah hantar TP1, perlu e-Filing lagi tak?"
+    },
+    {
+     "a": "LHDN kata pengecualian penalti CP500 kekal untuk YA2026, yang hanya ada gaji boleh abaikan e-mel itu, manakala yang ada pendapatan lain tidak didenda tetapi digalakkan bayar sukarela.",
+     "q": "Dapat e-mel CP500 dari LHDN, kena bayar ke?"
+    }
+   ],
+   "icon": "tax",
+   "id": "tp1-pcb-hujung-tahun",
+   "ideas": [
+    "Borang TP1: Cara Dapat Gaji Lebih Sebelum Dis",
+    "PCB Tinggi? Isi TP1 Ni Sebelum Hujung Tahun",
+    "Belanja Ni Sebelum 31 Dis Untuk Pelepasan Cukai",
+    "Beli Phone & Laptop, Boleh Kurangkan PCB?",
+    "Dapat E-mel CP500? Ini Penjelasan LHDN"
+   ],
+   "prev_score": 80,
+   "quiz": [
+    {
+     "a": 1,
+     "o": [
+      "LHDN",
+      "HR/majikan",
+      "Bank"
+     ],
+     "q": "Borang TP1 diserahkan kepada…"
+    },
+    {
+     "a": 0,
+     "o": [
+      "RM2,500",
+      "RM1,000",
+      "RM10,000"
+     ],
+     "q": "Had pelepasan gaya hidup dalam contoh TP1 ialah…"
+    },
+    {
+     "a": 2,
+     "o": [
+      "TP2",
+      "TP1",
+      "TP3"
+     ],
+     "q": "Borang untuk pekerja yang tukar kerja pertengahan tahun ialah…"
+    }
+   ],
+   "score": 81,
+   "seo": {
+    "hashtags": [
+     "#PCB",
+     "#BorangTP1",
+     "#CukaiPendapatan",
+     "#LHDN",
+     "#TipsJimat"
+    ],
+    "keywords": [
+     "borang tp1 pcb",
+     "cara kurangkan pcb",
+     "tp1 lhdn 2026",
+     "pelepasan cukai gaya hidup 2026",
+     "tp3 tukar kerja"
+    ],
+    "tags": [
+     "tp1",
+     "pcb",
+     "potongan cukai bulanan",
+     "lhdn",
+     "pelepasan cukai",
+     "e-filing",
+     "cukai pendapatan",
+     "tips jimat"
+    ],
+    "thumbs": [
+     "GAJI NAIK GUNA TP1?",
+     "PCB TURUN RM70",
+     "ISI SEBELUM DIS"
+    ]
+   },
+   "shorts": [
+    {
+     "beat": "Contoh RinggitPlus: gaji RM5,000, tuntut RM3,500 pelepasan melalui TP1, PCB turun dari RM110 ke RM40 sebulan, jimat RM210 Okt–Dis.",
+     "hook": "Satu borang ni boleh turunkan potongan cukai gaji korang.",
+     "title": "Jimat RM210 Dengan Satu Borang"
+    },
+    {
+     "beat": "Tunjuk ruangan TP1: isi jumlah pelepasan gaya hidup, sukan dan perubatan, serah kepada HR (bukan LHDN), simpan resit asal 7 tahun.",
+     "hook": "Ada resit beli laptop atau gym? Jangan simpan je.",
+     "title": "Cara Isi TP1 Dalam 30 Saat"
+    },
+    {
+     "beat": "TP1 cuma laraskan PCB bulanan; pelepasan sama mesti diisi dalam e-Filing, dan tuntutan berlebihan akan jadi baki cukai yang perlu dibayar.",
+     "hook": "Dah hantar TP1, boleh skip e-Filing? Salah.",
+     "title": "Mitos: Dah Isi TP1, Tak Payah e-Filing"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Star (30 Nov 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/11/30/lhdn-cp500-penalty-exemption-remains-in-force-for-year-of-assessment-2026"
+    },
+    {
+     "name": "Sin Chew JiuzYoung (30 Nov 2026)",
+     "url": "https://www.jiuzyoung.com/latest/things-you-must-know-in-december-2026/"
+    },
+    {
+     "name": "RinggitPlus (24 Nov 2026)",
+     "url": "https://ringgitplus.com/ms/blog/cukai-pendapatan/cara-kemas-kini-pcb-dengan-majikan-menggunakan-borang-tp1-dan-tp3.html"
+    }
+   ],
+   "status": "naik",
+   "title": "Pelepasan cukai 2026: hantar TP1 sebelum 31 Dis, e-mel CP500 jangan panik",
+   "why": "RinggitPlus (24 Nov 2026) ingatkan pekerja boleh hantar borang TP1 kepada HR atau bahagian gaji (bukan LHDN) untuk tuntut pelepasan yang belum dikira dalam gaji, seperti gaya hidup sehingga RM2,500, sukan RM1,000 dan perubatan diri/keluarga sehingga RM10,000, supaya potongan PCB baki bulan tahun ini lebih rendah. Dalam contoh artikel, pekerja bergaji RM5,000 yang tuntut RM3,500 pelepasan melalui TP1 jimat RM210 dari Okt hingga Dis (PCB turun dari RM110 ke RM40 sebulan). Tiada tarikh akhir tetap, tetapi borang yang sampai selepas cut-off payroll hanya berkuat kuasa bulan berikutnya, dan pelepasan yang sama masih perlu diisi dalam e-Filing. Sin Chew (30 Nov) pula ingatkan perbelanjaan pelepasan cukai Tahun Taksiran 2026 seperti perubatan, pendidikan, insurans, gaya hidup dan sukan secara umumnya mesti berlaku antara 1 Jan hingga 31 Dis 2026, dan bayaran pada 2027 biasanya tidak boleh dituntut untuk 2026. Dalam masa sama, LHDN (The Star, 30 Nov) mohon maaf selepas e-mel peringatan CP500 dihantar dan mengelirukan pembayar cukai: pengecualian penalti ansuran CP500 untuk individu berpendapatan penggajian kekal bagi Tahun Taksiran 2026, mereka yang hanya ada gaji boleh abaikan notis dan e-mel itu, manakala yang ada pendapatan lain (sewa, faedah, royalti) tidak akan didenda tetapi digalakkan bayar secara sukarela."
+  },
+  {
    "angle": "Video 'emas melantun semula, patut kejar atau tunggu?': terangkan kenapa harga jatuh kemudian naik, beza harga beli dan jual balik, dan beli berperingkat berbanding sekali gus. Tegaskan harga emas boleh terus turun naik, ini bukan nasihat pelaburan, dan jangan guna duit kecemasan.",
    "cat": "kewangan",
    "competition": {
@@ -1954,7 +2107,7 @@
     "Harga Beli vs Jual Balik Emas: Jangan Tertipu",
     "Akaun Emas Bank vs Emas Fizikal: Mana Sesuai?"
    ],
-   "prev_score": 82,
+   "prev_score": 81,
    "quiz": [
     {
      "a": 2,
@@ -1984,7 +2137,7 @@
      "q": "Saiz bar emas yang popular dalam kalangan pembeli muda?"
     }
    ],
-   "score": 81,
+   "score": 80,
    "seo": {
     "hashtags": [
      "#HargaEmas",
@@ -2111,7 +2264,7 @@
     "5 Silap Gambar Pasport Yang Buat Permohonan Gagal",
     "Renew Awal Hilang Baki Bulan? Ni Peraturan Baru"
    ],
-   "prev_score": 82,
+   "prev_score": 81,
    "quiz": [
     {
      "a": 0,
@@ -2141,7 +2294,7 @@
      "q": "Buat masa ini pasport via MyGOV diambil di mana?"
     }
    ],
-   "score": 81,
+   "score": 80,
    "seo": {
     "hashtags": [
      "#RenewPasport",
@@ -2256,7 +2409,7 @@
     "Cashback 3% YouTrip: Had RM25 Sebulan, Berbaloi?",
     "Keluarkan Duit ATM Luar Negara Percuma RM2,000"
    ],
-   "prev_score": 82,
+   "prev_score": 81,
    "quiz": [
     {
      "a": 1,
@@ -2286,7 +2439,7 @@
      "q": "Had cashback 3% akses awal YouTrip sebulan?"
     }
    ],
-   "score": 81,
+   "score": 80,
    "seo": {
     "hashtags": [
      "#YouTrip",
@@ -2358,143 +2511,6 @@
    "why": "Pada 2 Dis 2026, YouTrip, fintech Singapura yang tawar kad pelancongan pelbagai mata wang, mendapat kelulusan BNM untuk beroperasi di Malaysia, iaitu pasaran rasmi keempatnya selepas Singapura, Thailand dan Australia (Lowyat.NET, HardwareZone). Akses awal mula dibuka untuk 5,000 pengguna pertama dan digandakan kepada 10,000 slot pada 4 Dis kerana permintaan tinggi (Lowyat.NET), dengan cashback 3% atas belanja kedai luar negara selama enam bulan pertama tetapi terhad RM25 sebulan; ia tawar kadar pertengahan pasaran tanpa caj FX untuk lebih 150 mata wang, sehingga 18 dompet mata wang (termasuk dompet Yuan China), dan pengeluaran ATM luar negara percuma sehingga RM2,000 sebulan. Top-up melalui DuitNow QR, FPX, kad debit dan kad kredit Mastercard, kad fizikal dihantar dalam 5–10 hari bekerja, dan pendaftaran guna MyKad atau MyTentera; tarikh buka kepada semua pengguna belum diumumkan. RinggitPlus (4 Dis) tambah had dompet ialah RM20,000, baki tiada faedah dan tidak dilindungi PIDM, top-up kad kredit dikenakan 1%, dan cashback 3% hanya untuk belanja kedai fizikal luar negara dalam mata wang asing (maksimum RM175 sepanjang enam bulan)."
   },
   {
-   "angle": "Tutorial praktikal hujung tahun: senarai pelepasan yang masih sempat digunakan sebelum 31 Dis, beza TP1, TP2 dan TP3, dan bila hantar TP1 kepada HR supaya sempat gaji Disember. Ingatkan tuntut yang benar sahaja, simpan resit 7 tahun, dan e-Filing tetap wajib.",
-   "cat": "kewangan",
-   "competition": {
-    "checked": "6 Dis 2026",
-    "level": "tinggi",
-    "note": "Carian 6 Dis tiada video BM terkini cara isi borang TP1 untuk kurangkan PCB; kebanyakan hasil tidak berkaitan. Sudut tutorial TP1 sebelum gaji Disember masih kosong."
-   },
-   "deadline": "Belanja pelepasan YA2026 sebelum 31 Dis; TP1 ikut cut-off gaji Disember",
-   "faq": [
-    {
-     "a": "Hantar kepada HR atau bahagian gaji majikan, bukan kepada LHDN.",
-     "q": "TP1 tu hantar dekat siapa?"
-    },
-    {
-     "a": "Tiada tarikh akhir tetap, tetapi borang yang sampai selepas cut-off payroll hanya berkuat kuasa bulan berikutnya, jadi tanya HR.",
-     "q": "Ada tarikh akhir hantar TP1?"
-    },
-    {
-     "a": "Contohnya gaya hidup sehingga RM2,500, sukan RM1,000, perubatan diri/pasangan/anak sehingga RM10,000 dan perubatan ibu bapa RM8,000.",
-     "q": "Pelepasan apa yang boleh dituntut?"
-    },
-    {
-     "a": "Perlu, TP1 tidak menggantikan e-Filing dan pelepasan yang sama mesti diisi semula di sana.",
-     "q": "Dah hantar TP1, perlu e-Filing lagi tak?"
-    },
-    {
-     "a": "LHDN kata pengecualian penalti CP500 kekal untuk YA2026, yang hanya ada gaji boleh abaikan e-mel itu, manakala yang ada pendapatan lain tidak didenda tetapi digalakkan bayar sukarela.",
-     "q": "Dapat e-mel CP500 dari LHDN, kena bayar ke?"
-    }
-   ],
-   "icon": "tax",
-   "id": "tp1-pcb-hujung-tahun",
-   "ideas": [
-    "Borang TP1: Cara Dapat Gaji Lebih Sebelum Dis",
-    "PCB Tinggi? Isi TP1 Ni Sebelum Hujung Tahun",
-    "Belanja Ni Sebelum 31 Dis Untuk Pelepasan Cukai",
-    "Beli Phone & Laptop, Boleh Kurangkan PCB?",
-    "Dapat E-mel CP500? Ini Penjelasan LHDN"
-   ],
-   "prev_score": 80,
-   "quiz": [
-    {
-     "a": 1,
-     "o": [
-      "LHDN",
-      "HR/majikan",
-      "Bank"
-     ],
-     "q": "Borang TP1 diserahkan kepada…"
-    },
-    {
-     "a": 0,
-     "o": [
-      "RM2,500",
-      "RM1,000",
-      "RM10,000"
-     ],
-     "q": "Had pelepasan gaya hidup dalam contoh TP1 ialah…"
-    },
-    {
-     "a": 2,
-     "o": [
-      "TP2",
-      "TP1",
-      "TP3"
-     ],
-     "q": "Borang untuk pekerja yang tukar kerja pertengahan tahun ialah…"
-    }
-   ],
-   "score": 80,
-   "seo": {
-    "hashtags": [
-     "#PCB",
-     "#BorangTP1",
-     "#CukaiPendapatan",
-     "#LHDN",
-     "#TipsJimat"
-    ],
-    "keywords": [
-     "borang tp1 pcb",
-     "cara kurangkan pcb",
-     "tp1 lhdn 2026",
-     "pelepasan cukai gaya hidup 2026",
-     "tp3 tukar kerja"
-    ],
-    "tags": [
-     "tp1",
-     "pcb",
-     "potongan cukai bulanan",
-     "lhdn",
-     "pelepasan cukai",
-     "e-filing",
-     "cukai pendapatan",
-     "tips jimat"
-    ],
-    "thumbs": [
-     "GAJI NAIK GUNA TP1?",
-     "PCB TURUN RM70",
-     "ISI SEBELUM DIS"
-    ]
-   },
-   "shorts": [
-    {
-     "beat": "Contoh RinggitPlus: gaji RM5,000, tuntut RM3,500 pelepasan melalui TP1, PCB turun dari RM110 ke RM40 sebulan, jimat RM210 Okt–Dis.",
-     "hook": "Satu borang ni boleh turunkan potongan cukai gaji korang.",
-     "title": "Jimat RM210 Dengan Satu Borang"
-    },
-    {
-     "beat": "Tunjuk ruangan TP1: isi jumlah pelepasan gaya hidup, sukan dan perubatan, serah kepada HR (bukan LHDN), simpan resit asal 7 tahun.",
-     "hook": "Ada resit beli laptop atau gym? Jangan simpan je.",
-     "title": "Cara Isi TP1 Dalam 30 Saat"
-    },
-    {
-     "beat": "TP1 cuma laraskan PCB bulanan; pelepasan sama mesti diisi dalam e-Filing, dan tuntutan berlebihan akan jadi baki cukai yang perlu dibayar.",
-     "hook": "Dah hantar TP1, boleh skip e-Filing? Salah.",
-     "title": "Mitos: Dah Isi TP1, Tak Payah e-Filing"
-    }
-   ],
-   "sources": [
-    {
-     "name": "The Star (30 Nov 2026)",
-     "url": "https://www.thestar.com.my/news/nation/2026/11/30/lhdn-cp500-penalty-exemption-remains-in-force-for-year-of-assessment-2026"
-    },
-    {
-     "name": "Sin Chew JiuzYoung (30 Nov 2026)",
-     "url": "https://www.jiuzyoung.com/latest/things-you-must-know-in-december-2026/"
-    },
-    {
-     "name": "RinggitPlus (24 Nov 2026)",
-     "url": "https://ringgitplus.com/ms/blog/cukai-pendapatan/cara-kemas-kini-pcb-dengan-majikan-menggunakan-borang-tp1-dan-tp3.html"
-    }
-   ],
-   "status": "naik",
-   "title": "Pelepasan cukai 2026: hantar TP1 sebelum 31 Dis, e-mel CP500 jangan panik",
-   "why": "RinggitPlus (24 Nov 2026) ingatkan pekerja boleh hantar borang TP1 kepada HR atau bahagian gaji (bukan LHDN) untuk tuntut pelepasan yang belum dikira dalam gaji, seperti gaya hidup sehingga RM2,500, sukan RM1,000 dan perubatan diri/keluarga sehingga RM10,000, supaya potongan PCB baki bulan tahun ini lebih rendah. Dalam contoh artikel, pekerja bergaji RM5,000 yang tuntut RM3,500 pelepasan melalui TP1 jimat RM210 dari Okt hingga Dis (PCB turun dari RM110 ke RM40 sebulan). Tiada tarikh akhir tetap, tetapi borang yang sampai selepas cut-off payroll hanya berkuat kuasa bulan berikutnya, dan pelepasan yang sama masih perlu diisi dalam e-Filing. Sin Chew (30 Nov) pula ingatkan perbelanjaan pelepasan cukai Tahun Taksiran 2026 seperti perubatan, pendidikan, insurans, gaya hidup dan sukan secara umumnya mesti berlaku antara 1 Jan hingga 31 Dis 2026, dan bayaran pada 2027 biasanya tidak boleh dituntut untuk 2026. Dalam masa sama, LHDN (The Star, 30 Nov) mohon maaf selepas e-mel peringatan CP500 dihantar dan mengelirukan pembayar cukai: pengecualian penalti ansuran CP500 untuk individu berpendapatan penggajian kekal bagi Tahun Taksiran 2026, mereka yang hanya ada gaji boleh abaikan notis dan e-mel itu, manakala yang ada pendapatan lain (sewa, faedah, royalti) tidak akan didenda tetapi digalakkan bayar secara sukarela."
-  },
-  {
    "angle": "Video tenang dan praktikal: apa yang berlaku (gangguan + rancangan jual pegangan BigPay), apa yang masih boleh guna, cara minta keluarkan wang secara rasmi, dan amaran scammer yang menyamar 'support BigPay'. Ingatkan jangan simpan semua duit dalam satu e-wallet dan jangan panik ikut khabar angin.",
    "app": {
     "name": "BigPay"
@@ -2505,7 +2521,7 @@
     "level": "tinggi",
     "note": "Carian 6 Dis hanya jumpa tutorial lama cara reload dan withdraw BigPay; tiada video BM terkini terangkan gangguan dan langkah selamat. Sudut 'apa nak buat sekarang' masih kosong."
    },
-   "deadline": "Tiada tarikh pemulihan penuh lagi (7 Dis 2026, pagi)",
+   "deadline": "Tiada tarikh pemulihan penuh lagi (7 Dis 2026, petang)",
    "faq": [
     {
      "a": "BigPay sekat sementara top-up dompet termasuk DuitNow masuk sambil membaiki masalah pada saluran top-up (Lowyat.NET, 2 Dis).",
@@ -2537,7 +2553,7 @@
     "Amaran: Scammer Menyamar Support BigPay",
     "Jangan Simpan Semua Duit Dalam Satu E-Wallet"
    ],
-   "prev_score": 80,
+   "prev_score": 79,
    "quiz": [
     {
      "a": 0,
@@ -2567,7 +2583,7 @@
      "q": "Apa jadi pada pengeluaran dari Stash?"
     }
    ],
-   "score": 79,
+   "score": 80,
    "seo": {
     "hashtags": [
      "#BigPay",
@@ -2664,164 +2680,164 @@
     {
      "name": "The Edge (Dis 2026)",
      "url": "https://theedgemalaysia.com/node/828215"
+    },
+    {
+     "name": "ecentral.my – Senarai bantuan & pengumuman minggu ini (7 Dis 2026)",
+     "url": "https://ecentral.my/senarai-bantuan-kerajaan-pengumuman-minggu-ini-7-dis-2026/"
     }
    ],
    "status": "naik",
    "title": "BigPay sekat top-up & pengeluaran Stash lambat: apa nak buat",
-   "why": "BigPay mengesahkan pada 1 Dis 2026 bahawa gangguan sejak minggu lalu menyebabkan top-up dompet, termasuk pindahan DuitNow masuk, disekat sementara dan pengeluaran dari simpanan Stash lambat; dana pengguna dikatakan kekal selamat dan belanja guna kad tidak terjejas (Lowyat.NET, 2 Dis). NST melaporkan Bank Negara mengarahkan BigPay menjelaskan gangguan itu dan mempercepatkan penyelesaian, manakala Fintech News Malaysia (3 Dis) lapor pengeluaran kini hanya diproses untuk pelanggan yang butiran akaun banknya sudah disahkan, dan masih tiada tarikh perkhidmatan pulih. Kemas kini Fintech News Malaysia dan Malaysian Review (4 Dis), yang juga dilaporkan Berita Harian, menyatakan akses akaun, bayaran kad, pemindahan antarabangsa dan bayaran DuitNow QR masih berfungsi, manakala top-up dan DuitNow masuk masih digantung dan pengeluaran Stash masih lambat, tanpa tarikh pemulihan; BNM minta BigPay perincikan langkah pembetulan, pulihkan perkhidmatan lebih cepat dan terus maklumkan pelanggan. Syarikat induk Move Digital (pegang 99.56%, di bawah Capital A) sedang menimbang jual semua atau sebahagian besar pegangannya, dan pada 18 Nov Mahkamah Tinggi beri perintah sekatan tiga bulan ke atas tindakan undang-undang tertentu terhadap Move Digital; pengguna boleh e-mel support.my@bigpayme.com. Setakat pagi 7 Dis, tiada laporan baharu bahawa top-up telah dipulihkan; kemas kini rasmi terakhir yang dilaporkan ialah kenyataan BigPay pada 3 Dis (Malaysian Review), dan BigPay kata ia hanya akan hubungi pelanggan dari alamat @bigpayme.com atau akaun media sosial yang disahkan (Lowyat.NET)."
+   "why": "BigPay mengesahkan pada 1 Dis 2026 bahawa gangguan sejak minggu lalu menyebabkan top-up dompet, termasuk pindahan DuitNow masuk, disekat sementara dan pengeluaran dari simpanan Stash lambat; dana pengguna dikatakan kekal selamat dan belanja guna kad tidak terjejas (Lowyat.NET, 2 Dis). NST melaporkan Bank Negara mengarahkan BigPay menjelaskan gangguan itu dan mempercepatkan penyelesaian, manakala Fintech News Malaysia (3 Dis) lapor pengeluaran kini hanya diproses untuk pelanggan yang butiran akaun banknya sudah disahkan, dan masih tiada tarikh perkhidmatan pulih. Kemas kini Fintech News Malaysia dan Malaysian Review (4 Dis), yang juga dilaporkan Berita Harian, menyatakan akses akaun, bayaran kad, pemindahan antarabangsa dan bayaran DuitNow QR masih berfungsi, manakala top-up dan DuitNow masuk masih digantung dan pengeluaran Stash masih lambat, tanpa tarikh pemulihan; BNM minta BigPay perincikan langkah pembetulan, pulihkan perkhidmatan lebih cepat dan terus maklumkan pelanggan. Syarikat induk Move Digital (pegang 99.56%, di bawah Capital A) sedang menimbang jual semua atau sebahagian besar pegangannya, dan pada 18 Nov Mahkamah Tinggi beri perintah sekatan tiga bulan ke atas tindakan undang-undang tertentu terhadap Move Digital; pengguna boleh e-mel support.my@bigpayme.com. Setakat petang 7 Dis, tiada laporan baharu bahawa top-up telah dipulihkan, dan ringkasan mingguan ecentral.my (7 Dis) ingatkan pengguna yang mahu keluarkan wang dari Stash supaya e-mel support.my@bigpayme.com dengan menyatakan permintaan pengeluaran Stash dan butiran bank untuk pengesahan; kemas kini rasmi terakhir yang dilaporkan ialah kenyataan BigPay pada 3 Dis (Malaysian Review), dan BigPay kata ia hanya akan hubungi pelanggan dari alamat @bigpayme.com atau akaun media sosial yang disahkan (Lowyat.NET)."
   },
   {
-   "angle": "Tutorial langkah demi langkah aktifkan dan beli pas dalam app KTM Mobile, dengan kiraan jimat ikut laluan sebenar. Pas dah mula sah sejak 1 Dis, dan kelulusan app boleh ambil sehingga 3 hari bekerja, jadi tekankan pilihan kiosk stesen untuk lulus serta-merta.",
+   "id": "surcaj-karbon-airasia-2027",
+   "cat": "kewangan",
+   "status": "naik",
+   "score": 79,
+   "prev_score": null,
+   "icon": "map",
    "app": {
-    "name": "KTM Mobile (KTMB)",
-    "url": "https://www.ktmb.com.my"
+    "name": "AirAsia MOVE",
+    "url": "https://www.airasia.com"
    },
-   "cat": "tutorial",
-   "competition": {
-    "checked": "6 Dis 2026",
-    "level": "tinggi",
-    "note": "Carian 6 Dis jumpa satu Shorts berita BM tentang Komuter50 diperkenalkan dan video My50 Rapid yang lama; tiada tutorial BM aktifkan dan guna pas MyKomuter50. Sudut tutorial skrin masih kosong."
-   },
-   "deadline": "Pas sah sejak 1 Dis 2026",
-   "faq": [
-    {
-     "a": "Pengaktifan dibuka 16 November 2026 dan pas mula berkuat kuasa 1 Disember 2026.",
-     "q": "MyKomuter50 boleh mula guna bila?"
-    },
-    {
-     "a": "RM50 untuk 30 hari, naik tanpa had dalam kategori laluan yang dipilih.",
-     "q": "Berapa harga dan berapa lama sah?"
-    },
-    {
-     "a": "Warganegara Malaysia 7 tahun ke atas dengan MyKad atau MyKid, yang tidak memegang pas MyRailLife.",
-     "q": "Siapa boleh mohon?"
-    },
-    {
-     "a": "Tak semestinya; boleh muat naik MyKad dalam app KTM Mobile atau KITS Style (sehingga 3 hari bekerja), atau imbas MyKad di kiosk stesen untuk lulus segera.",
-     "q": "Kena pergi stesen ke?"
-    },
-    {
-     "a": "Selangor umum SEL 30 (RM30 sebulan untuk tren dan bas) mulai 2027, tapi syarat dan cara daftar belum diumumkan.",
-     "q": "Ada bantuan lain untuk tambang tren di Selangor?"
-    }
-   ],
-   "icon": "card",
-   "id": "mykomuter50-ktm",
+   "deadline": "Berkuat kuasa untuk penerbangan antarabangsa berlepas mulai 15 Jan 2027",
+   "title": "AirAsia kenakan surcaj karbon RM2–RM15 untuk penerbangan antarabangsa mulai 15 Jan 2027",
+   "why": "Pada 4 Dis 2026, AirAsia umum surcaj karbon untuk semua penerbangan antarabangsa yang dijual dan dikendalikan AirAsia, AirAsia X, Thai AirAsia, Thai AirAsia X dan Indonesia AirAsia, bagi penerbangan berlepas mulai 15 Jan 2027 (The Star, Malay Mail). Kadarnya RM2–RM6 seorang untuk penerbangan jarak dekat AirAsia dan RM5–RM15 untuk jarak jauh AirAsia X, manakala tempat duduk Premium Flatbed dikenakan dua kali ganda; ia dipaparkan sebagai caj berasingan semasa tempahan dan Lowyat.NET lapor ia terpakai tanpa mengira bila tiket dibeli. Caj ini untuk memenuhi kewajipan skim CORSIA (ICAO) yang fasa wajibnya bermula 1 Jan 2027, dengan dana digunakan untuk kredit karbon dan/atau bahan api penerbangan mampan (SAF).",
+   "angle": "Terangkan dengan contoh kira berapa tambahan untuk satu keluarga ke luar negara, dan kaitkan dengan promosi 25% yang tamat 8 Dis supaya penonton kira kos sebenar tiket 2027. Nyatakan setakat ini ia disebut hanya untuk penerbangan antarabangsa.",
    "ideas": [
-    "Cara Aktifkan Pas MyKomuter50 dalam App KTM Mobile",
-    "RM416 Jadi RM50? Kira Jimat Pas MyKomuter50",
-    "MyKomuter50 vs My50: Mana Sesuai Untuk Korang?",
-    "Kiosk vs App: Cara Paling Cepat Dapat MyKomuter50",
-    "5 Kesilapan Bila Daftar Pas MyKomuter50"
+    "Caj Baru AirAsia 2027: Berapa Korang Kena Bayar?",
+    "Surcaj Karbon RM2–RM15: Apa Sebenarnya Ni?",
+    "Tiket Dah Beli Pun Kena Caj Karbon?",
+    "Kira Kos Cuti Keluarga ke Luar Negara 2027",
+    "Domestik vs Antarabangsa: Siapa Kena Surcaj?"
    ],
-   "prev_score": 81,
-   "quiz": [
-    {
-     "a": 1,
-     "o": [
-      "RM30",
-      "RM50",
-      "RM100"
-     ],
-     "q": "Berapa harga pas MyKomuter50 untuk 30 hari?"
-    },
-    {
-     "a": 1,
-     "o": [
-      "16 November 2026",
-      "1 Disember 2026",
-      "1 Januari 2027"
-     ],
-     "q": "Pas MyKomuter50 mula berkuat kuasa bila?"
-    },
-    {
-     "a": 0,
-     "o": [
-      "Pemegang pas MyRailLife",
-      "Pelajar 7 tahun ke atas",
-      "Pekerja yang ulang-alik"
-     ],
-     "q": "Siapa TAK layak mohon MyKomuter50?"
-    }
-   ],
-   "score": 78,
+   "competition": {
+    "level": "tinggi",
+    "note": "Carian YouTube 7 Dis hanya jumpa video lama tutorial tempah dan reschedule tiket AirAsia; tiada video BM tentang surcaj karbon 2027. Sudut kira kos sebenar untuk keluarga masih kosong.",
+    "checked": "7 Dis 2026"
+   },
    "seo": {
-    "hashtags": [
-     "#MyKomuter50",
-     "#KTMKomuter",
-     "#TipsJimat",
-     "#PasRM50",
-     "#ImranWafi"
-    ],
     "keywords": [
-     "mykomuter50 cara aktifkan",
-     "pas komuter rm50",
-     "ktm mobile mykomuter50",
-     "mykomuter50 daftar",
-     "pas bulanan ktm komuter"
+     "surcaj karbon airasia",
+     "caj karbon airasia 2027",
+     "airasia caj baru 15 januari",
+     "harga tiket airasia 2027",
+     "corsia airasia malaysia"
     ],
     "tags": [
-     "mykomuter50",
-     "ktm komuter",
-     "pas rm50",
-     "ktmb",
-     "ktm mobile",
-     "kits style",
+     "airasia",
+     "surcaj karbon",
+     "caj tiket",
+     "airasia x",
+     "travel 2027",
      "tips jimat",
-     "pengangkutan awam"
+     "tiket kapal terbang",
+     "imran wafi"
+    ],
+    "hashtags": [
+     "#AirAsia",
+     "#SurcajKarbon",
+     "#Cuti2027",
+     "#TipsJimat",
+     "#ImranWafi"
     ],
     "thumbs": [
-     "KOMUTER RM50 SEBULAN",
-     "JIMAT RM366?",
-     "CARA AKTIFKAN"
+     "CAJ BARU AIRASIA!",
+     "RM2–RM15 SEORANG",
+     "MULA 15 JANUARI"
     ]
    },
    "shorts": [
     {
-     "beat": "Tunjuk kiraan tambang sebulan berbanding pas RM50, dan sebut penjimatan sehingga 88% bergantung laluan.",
-     "hook": "Kalau korang ulang-alik Tanjung Malim–KL Sentral, korang mungkin bayar RM416 sebulan.",
-     "title": "RM416 Jadi RM50? Kira Jimat Komuter"
+     "title": "Caj Baru AirAsia Mula 15 Januari",
+     "hook": "Tiket AirAsia ke luar negara akan ada caj baru tahun depan.",
+     "beat": "Terangkan surcaj karbon RM2–RM6 untuk jarak dekat dan RM5–RM15 untuk AirAsia X, bagi penerbangan antarabangsa berlepas mulai 15 Jan 2027."
     },
     {
-     "beat": "Rakaman skrin KTM Mobile: muat naik MyKad, tunggu kelulusan sehingga 3 hari bekerja, kemudian beli pas 30 hari.",
-     "hook": "Tak payah beratur kat kaunter, korang boleh buat dalam app.",
-     "title": "Aktifkan MyKomuter50 Guna Phone"
+     "title": "Kira: Keluarga 4 Orang Kena Berapa?",
+     "hook": "Korang ingat RM2 sikit je? Jom kira untuk satu keluarga.",
+     "beat": "Darab kadar minimum dan maksimum dengan 4 orang dan dua hala di skrin, dan ingatkan Premium Flatbed kena dua kali ganda."
     },
     {
-     "beat": "Ingatkan kelulusan dalam app boleh ambil 3 hari bekerja; kalau nak segera, imbas MyKad di kiosk stesen. Pemegang pas MyRailLife pula tak layak.",
-     "hook": "Pas dah boleh guna, tapi jangan buat silap ni.",
-     "title": "Silap Ni Buat Pas Korang Lambat"
+     "title": "Dah Beli Tiket Pun Kena Caj?",
+     "hook": "Dah beli tiket 2027? Jangan terkejut nanti.",
+     "beat": "Lowyat.NET lapor surcaj terpakai untuk penerbangan berlepas mulai 15 Jan 2027 tanpa mengira bila tiket dibeli; semak jumlah caj dalam app AirAsia MOVE."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Surcaj karbon AirAsia ni berapa?",
+     "a": "RM2–RM6 seorang untuk penerbangan jarak dekat AirAsia dan RM5–RM15 untuk jarak jauh AirAsia X, dua kali ganda untuk Premium Flatbed."
+    },
+    {
+     "q": "Bila mula kena?",
+     "a": "Untuk penerbangan antarabangsa yang berlepas mulai 15 Januari 2027."
+    },
+    {
+     "q": "Flight domestik pun kena ke?",
+     "a": "Pengumuman setakat ini hanya menyebut penerbangan antarabangsa; tiada butiran untuk penerbangan domestik."
+    },
+    {
+     "q": "Tiket yang dah beli awal pun kena?",
+     "a": "Lowyat.NET lapor ia terpakai tanpa mengira bila tiket dibeli, selagi penerbangan berlepas mulai 15 Jan 2027."
+    },
+    {
+     "q": "Duit surcaj ni pergi mana?",
+     "a": "AirAsia kata ia untuk kewajipan CORSIA, iaitu membeli kredit karbon dan/atau bahan api penerbangan mampan (SAF)."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Surcaj karbon AirAsia berkuat kuasa untuk penerbangan berlepas mulai…",
+     "o": [
+      "1 Januari 2027",
+      "15 Januari 2027",
+      "8 Disember 2026"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Berapa surcaj untuk penerbangan jarak jauh AirAsia X?",
+     "o": [
+      "RM5–RM15",
+      "RM20–RM50",
+      "RM1–RM3"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Tempat duduk mana dikenakan surcaj dua kali ganda?",
+     "o": [
+      "Hot Seat",
+      "Standard Seat",
+      "Premium Flatbed"
+     ],
+     "a": 2
     }
    ],
    "sources": [
     {
-     "name": "The Star / Bernama (1 Dis 2026)",
-     "url": "https://www.thestar.com.my/news/nation/2026/12/01/commuters-call-mykomuter50-a-lifeline-saving-up-to-rm400-monthly"
+     "name": "The Star (4 Dis 2026)",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/airasia-to-impose-rm2-rm15-carbon-surcharge-on-international-flights-from-jan-15"
     },
     {
-     "name": "RinggitPlus (16 Nov 2026)",
-     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/naik-komuter-tanpa-had-dengan-rm50-mykomuter50-dibuka-16-november-ini.html"
+     "name": "Malay Mail (4 Dis 2026)",
+     "url": "https://malaymail.com/news/money/2026/12/04/airasia-to-impose-rm2-rm15-carbon-surcharge-on-international-flights-from-january-2027/245896"
     },
     {
-     "name": "Lowyat.NET (12 Nov 2026)",
-     "url": "https://www.lowyat.net/2026/409695/ktmb-mykomuter50-pass/"
+     "name": "Lowyat.NET (4 Dis 2026)",
+     "url": "https://www.lowyat.net/2026/410927/airasia-carbon-surcharge-int-flights/"
     },
     {
-     "name": "RinggitPlus",
-     "url": "https://ringgitplus.com/en/blog/budget-2027/budget-2027-my50-stays-new-mykomuter50-pass-for-ktm-komuter-riders.html"
+     "name": "AirAsia Newsroom",
+     "url": "https://newsroom.airasia.com/news/airasia-perkenal-surcaj-karbon-bagi-penerbangan-antarabangsa-mulai-15-januari-2027"
     },
     {
-     "name": "Malay Mail",
-     "url": "https://www.malaymail.com/news/malaysia/2026/10/12/mykomuter50-pass-for-unlimited-ktm-rides-could-land-by-dec-1-loke-says/238786"
-    },
-    {
-     "name": "RinggitPlus (16 Nov 2026) – SEL 30",
-     "url": "https://ringgitplus.com/en/blog/personal-finance-news/selangor-commuters-could-get-rm30-a-month-toward-trains-and-buses-in-2027.html"
+     "name": "ecentral.my – Pengumuman minggu ini (7 Dis 2026)",
+     "url": "https://ecentral.my/senarai-bantuan-kerajaan-pengumuman-minggu-ini-7-dis-2026/"
     }
-   ],
-   "status": "stabil",
-   "title": "Pas MyKomuter50: RM50 sebulan naik KTM Komuter tanpa had",
-   "why": "Pas MyKomuter50 (RM50 untuk 30 hari, naik tanpa had) mula berkuat kuasa 1 Disember 2026, selepas pengaktifan dibuka sejak 16 November. Penjimatan sehingga 88% bergantung laluan, contohnya Tanjung Malim–KL Sentral daripada kira-kira RM416 sebulan kepada RM50 (Lowyat.NET, 12 Nov). Layak untuk warganegara 7 tahun ke atas yang tiada pas MyRailLife; pengesahan dalam app KTM Mobile/KITS Style ambil sehingga 3 hari bekerja, atau segera di kiosk stesen. Dalam tinjauan Bernama pada hari pertama (The Star, 1 Dis), seorang penumpang Tiroi–KL Sentral jangka kos bulanan turun kira-kira RM392 (dari RM442 ke RM50), manakala yang lain anggar jimat RM50–RM250 sebulan; ada juga yang minta KTMB atasi kelewatan tren waktu puncak. Untuk penduduk Selangor, Bajet Selangor 2027 (dibentang 13 Nov) umum subsidi SEL 30, iaitu RM30 sebulan untuk tambang tren dan bas mulai 2027 dengan peruntukan RM5 juta untuk kira-kira 13,000 komuter; syarat dan cara daftar belum diumumkan (RinggitPlus, 16 Nov)."
+   ]
   },
   {
    "angle": "Video kira jimat sebenar ikut harga rumah, syarat layak (warganegara, belum pernah ada rumah termasuk rumah warisan atau hadiah) dan kenapa tarikh tandatangan SPA penting. Ingatkan perintah belum diwarta dan tunggu garis panduan atau FAQ rasmi LHDN.",
@@ -2863,7 +2879,7 @@
     "Tandatangan SPA Dis Atau Jan? Ini Bezanya",
     "Ada Rumah Warisan? Korang Mungkin Tak Layak"
    ],
-   "prev_score": 77,
+   "prev_score": 76,
    "quiz": [
     {
      "a": 1,
@@ -2983,21 +2999,14 @@
    "when": "2026-12-12",
    "lead": 5,
    "topic": "ecrl-tiket-online",
-   "label": "ECRL mula operasi komersial (Gombak–Kota Bharu)",
-   "note": "Hanya 3 perkhidmatan hari pertama; diskaun 30% Kelas Ekonomi untuk perjalanan hingga 12 Jan 2027 (SoyaCincau, 5 Dis)."
-  },
-  {
-   "date": "12 Dis 2026",
-   "label": "Jualan 12.12",
-   "lead": 5,
-   "note": "Tips belanja, baucar dan cashback e-wallet.",
-   "when": "2026-12-12"
+   "label": "ECRL mula operasi komersial (Gombak–Kota Bharu) & jualan 12.12",
+   "note": "Hanya 3 perkhidmatan hari pertama; diskaun 30% Kelas Ekonomi untuk perjalanan hingga 12 Jan 2027 (SoyaCincau, 5 Dis). Jualan 12.12 hari sama: tips belanja, baucar dan cashback e-wallet."
   },
   {
    "date": "15 Dis 2026",
-   "label": "Bulan Mesra Peminjam PTPTN tamat",
+   "label": "Bulan Mesra Peminjam PTPTN tamat; BSN henti SMS OTP untuk belian online",
    "lead": 7,
-   "note": "Bayar 20% tunggakan atau RM1,000 untuk susun semula; kaunter terpilih buka lagi 12 Dis, 9 pagi–5 petang (Bernama, 17 Nov).",
+   "note": "Bayar 20% tunggakan atau RM1,000 untuk susun semula; kaunter terpilih buka lagi 12 Dis, 9 pagi–5 petang (Bernama, 17 Nov). Mulai 15 Dis juga, pemegang kad BSN mesti guna BSNSecure dalam app BSN eWallet untuk luluskan transaksi e-dagang (The Star, 11 Nov).",
    "topic": "ptptn-bulan-mesra-peminjam",
    "when": "2026-12-15"
   },
@@ -3025,7 +3034,15 @@
    "note": "LHDN jangka perintah duti setem diwarta sebelum 31 Dis untuk kuat kuasa 1 Jan (Malay Mail, 3 Dis); Simpanan Asas KWSP umur 60 naik ke RM300,000 pada 1 Jan 2027 (RinggitPlus, 4 Dis); MediAsas dijadual dibuka kepada orang ramai Januari 2027 (BNM).",
    "topic": "duti-setem-rumah-pertama-2027",
    "when": "2027-01-01"
+  },
+  {
+   "date": "15 Jan 2027",
+   "when": "2027-01-15",
+   "lead": 10,
+   "topic": "surcaj-karbon-airasia-2027",
+   "label": "Surcaj karbon AirAsia RM2–RM15 untuk penerbangan antarabangsa bermula",
+   "note": "Untuk penerbangan berlepas mulai 15 Jan 2027; Premium Flatbed dua kali ganda (The Star, 4 Dis)."
   }
  ],
- "updated_label": "7 Dis 2026, 7 pagi"
+ "updated_label": "7 Dis 2026, 7 petang"
 }
