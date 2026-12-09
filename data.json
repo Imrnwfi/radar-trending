@@ -3,13 +3,17 @@
   {
    "id": "mae",
    "ideas": [
+    "Buka M2U Savers Dalam MAE: Faham Syarat Misi",
     "Semak Laporan Kredit Experian Dalam MAE (RM9.90)",
-    "Buka Akaun ASNB Dalam MAE: Tutorial Penuh",
-    "Cara Kemas Kini Alamat & Kerja Dalam MAE"
+    "Buka Akaun ASNB Dalam MAE: Tutorial Penuh"
    ],
    "name": "MAE by Maybank",
    "seg": "bank",
    "sources": [
+    {
+     "name": "RinggitPlus (9 Dis 2026): M2U Savers",
+     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/bonus-m2u-savers-kini-sehingga-6-setahun-mula-dengan-deposit-rm1500-sebulan.html"
+    },
     {
      "name": "Fintech News Malaysia (8 Dis 2026)",
      "url": "https://fintechnews.my/62877/digital-banking-news-malaysia/experian-credit-report-maybank/"
@@ -33,7 +37,7 @@
    ],
    "url": "https://www.maybank2u.com.my",
    "what": "App perbankan dan e-wallet Maybank untuk pindahan, bayar QR dan simpanan.",
-   "why": "Maybank kata MAE ada 10.7 juta pengguna dan memegang 48% volum transaksi perbankan mudah alih di Malaysia. Mulai 4 Nov 2026, pelabur baharu boleh buka akaun ASNB terus dalam MAE dari RM10, dengan cashback RM3/RM5 untuk 15,000 terawal hingga 31 Jan 2027. Pada awal Dis 2026, Maybank benarkan pengguna kemas kini nombor telefon, alamat, e-mel dan butiran pekerjaan terus dalam MAE melalui Settings dengan kelulusan Secure2u, tetapi tukar nombor penerima TAC masih perlu di cawangan atau ATM (Lowyat.NET, 4 Dis). Pada 8 Dis 2026, Fintech News Malaysia lapor pengguna MAE kini boleh beli laporan kredit Experian (Personal Credit Report Plus) terus melalui ikon di Quick Actions tab Banking; harga promosi RM9.90 berbanding RM23.90 dengan kod MAECHM26 hingga 15 Dis 2026, dibayar melalui Maybank2u dan dihantar melalui e-mel (pelanggan baharu Experian perlu lalui eKYC)."
+   "why": "Maybank kata MAE ada 10.7 juta pengguna dan memegang 48% volum transaksi perbankan mudah alih di Malaysia. Mulai 4 Nov 2026, pelabur baharu boleh buka akaun ASNB terus dalam MAE dari RM10, dengan cashback RM3/RM5 untuk 15,000 terawal hingga 31 Jan 2027. Pada awal Dis 2026, Maybank benarkan pengguna kemas kini nombor telefon, alamat, e-mel dan butiran pekerjaan terus dalam MAE melalui Settings dengan kelulusan Secure2u, tetapi tukar nombor penerima TAC masih perlu di cawangan atau ATM (Lowyat.NET, 4 Dis). Pada 8 Dis 2026, Fintech News Malaysia lapor pengguna MAE kini boleh beli laporan kredit Experian (Personal Credit Report Plus) terus melalui ikon di Quick Actions tab Banking; harga promosi RM9.90 berbanding RM23.90 dengan kod MAECHM26 hingga 15 Dis 2026, dibayar melalui Maybank2u dan dihantar melalui e-mel (pelanggan baharu Experian perlu lalui eKYC). Pada 8 Dis 2026, Maybank umum M2U Savers/Savers-i dengan kadar sehingga 6.00% setahun (kadar tertinggi hanya untuk Wealth Premier yang lengkap semua misi); akaun boleh dibuka dalam MAE dengan deposit permulaan RM30, dan misi wajibnya deposit sekurang-kurangnya RM1,500 sebulan melalui gaji atau DuitNow dari bank lain (RinggitPlus, 9 Dis)."
   },
   {
    "id": "ryt-bank",
@@ -100,7 +104,7 @@
    "seg": "bank",
    "name": "BSN eWallet & myBSN",
    "what": "Dua app BSN: BSN eWallet untuk urus kad dan luluskan bayaran online, myBSN untuk perbankan harian seperti DuitNow, bayar pinjaman dan beli e-SSP.",
-   "why": "Mulai 15 Dis 2026 (tinggal 7 hari), BSN berhenti guna SMS OTP untuk transaksi e-dagang dengan kad debit dan kredit BSN; pemegang kad mesti muat turun dan daftar BSN eWallet untuk luluskan bayaran melalui BSNSecure, jika tidak pembelian online akan gagal (The Star, 11 Nov 2026; eCentral). BSNSecure dalam myBSN pula meluluskan transaksi perbankan internet seperti pindahan dana dan pembelian e-SSP, dan satu IC hanya boleh dipautkan pada satu peranti pada satu masa (eCentral, FAQ BSN).",
+   "why": "Mulai 15 Dis 2026 (tinggal 5 hari), BSN berhenti guna SMS OTP untuk transaksi e-dagang dengan kad debit dan kredit BSN; pemegang kad mesti muat turun dan daftar BSN eWallet untuk luluskan bayaran melalui BSNSecure, jika tidak pembelian online akan gagal (The Star, 11 Nov 2026; eCentral). BSNSecure dalam myBSN pula meluluskan transaksi perbankan internet seperti pindahan dana dan pembelian e-SSP, dan satu IC hanya boleh dipautkan pada satu peranti pada satu masa (eCentral, FAQ BSN).",
    "ideas": [
     "SMS OTP BSN Tamat 15 Dis: Cara Daftar BSNSecure",
     "BSN eWallet vs myBSN: Mana Satu Untuk Apa?",
@@ -366,11 +370,15 @@
    "ideas": [
     "Boost vs TNG: Mana Lebih Banyak Cashback?",
     "Cara Bayar Bil Guna Boost Supaya Dapat Ganjaran",
-    "Boost Bank 4% Setahun: Syarat Belanja RM500 Berbaloi?"
+    "TimeJar 6% Boost Bank: Kira Untung 90 Hari"
    ],
    "name": "Boost",
    "seg": "ewallet",
    "sources": [
+    {
+     "name": "RinggitPlus (9 Dis 2026): TimeJar 6%",
+     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/timejar-boost-bank-kini-beri-6-untuk-simpanan-rm5000-ke-atas.html"
+    },
     {
      "name": "Rates.my (4 Dis 2026)",
      "url": "https://rates.my/e-wallet"
@@ -385,7 +393,7 @@
     }
    ],
    "what": "E-wallet milik Axiata yang terkenal dengan cashback dan bayar bil.",
-   "why": "Boost dikenali sebagai e-wallet pilihan pemburu cashback dan bayar bil. Pada Sept 2026, Boost bekerjasama dengan Tencent Cloud untuk ciri AI dan rancangan super app. Rates.my (4 Dis 2026) senaraikan simpanan Boost Bank sehingga 4.00% setahun hingga 31 Dis 2026 untuk RM3,000 pertama jika belanja RM500 sebulan guna Boost Wallet, manakala Unlimited Jar beri 3.3% tanpa had."
+   "why": "Boost dikenali sebagai e-wallet pilihan pemburu cashback dan bayar bil. Pada Sept 2026, Boost bekerjasama dengan Tencent Cloud untuk ciri AI dan rancangan super app. Rates.my (4 Dis 2026) senaraikan simpanan Boost Bank sehingga 4.00% setahun hingga 31 Dis 2026 untuk RM3,000 pertama jika belanja RM500 sebulan guna Boost Wallet, manakala Unlimited Jar beri 3.3% tanpa had. Boost Bank pula buka TimeJar 6% (2.50% faedah + 3.50% bonus sekali, tempoh 90 hari) dari 7 Dis 2026 hingga 28 Feb 2027 untuk duit baharu minimum RM5,000, satu TimeJar setiap pelanggan dan had kempen RM200 juta (RinggitPlus, 9 Dis)."
   },
   {
    "id": "merchantrade",
@@ -598,11 +606,15 @@
    "ideas": [
     "Cara Buka Akaun Tabung Haji Anak Guna THiJARI",
     "TH 3.5% vs Akaun Bank: Mana Lebih Berbaloi?",
-    "Duit TH Dilabur Ke Mana? Ini Pecahannya"
+    "Seruan Istito'ah: Cara Pindah Ke Tabung Istito'ah"
    ],
    "name": "THiJARI (Tabung Haji)",
    "seg": "syariah",
    "sources": [
+    {
+     "name": "eCentral.my: Seruan Istito'ah",
+     "url": "https://ecentral.my/seruan-istitoah/"
+    },
     {
      "name": "Bernama (4 Nov 2026)",
      "url": "https://bernama.com/en/news.php?id=2629867"
@@ -625,7 +637,7 @@
     }
    ],
    "what": "App Tabung Haji untuk semak baki, simpan, pindah wang dan buka akaun anak.",
-   "why": "THiJARI membolehkan pendeposit urus akaun TH dan buka akaun amanah untuk bawah 18 tahun. TH beri agihan 3.50% bagi 2025 (tertinggi dalam 8 tahun), dan pada 18 Nov 2026 Timbalan Menteri JPM (Hal Ehwal Agama) Marhamah Rosli beritahu Dewan Rakyat kira-kira 90% aset TH dilabur dalam negara (54% pendapatan tetap, 29% ekuiti, 12% hartanah) dan TH akan teliti cadangan panel khas strategi pelaburan (NST). Kadar agihan tidak dijamin dan boleh berubah setiap tahun."
+   "why": "THiJARI membolehkan pendeposit urus akaun TH dan buka akaun amanah untuk bawah 18 tahun. TH beri agihan 3.50% bagi 2025 (tertinggi dalam 8 tahun), dan pada 18 Nov 2026 Timbalan Menteri JPM (Hal Ehwal Agama) Marhamah Rosli beritahu Dewan Rakyat kira-kira 90% aset TH dilabur dalam negara (54% pendapatan tetap, 29% ekuiti, 12% hartanah) dan TH akan teliti cadangan panel khas strategi pelaburan (NST). Kadar agihan tidak dijamin dan boleh berubah setiap tahun. eCentral.my (dipaparkan di halaman utamanya pada 10 Dis) terangkan Seruan Istito'ah TH: pendeposit yang mengekalkan simpanan sekurang-kurangnya RM15,000 layak giliran haji secara automatik, setiap pendeposit ada Tabung Am dan Tabung Istito'ah yang boleh dipindah melalui THiJARI, dan pendaftar sedia ada diberi sehingga 31 Dis 2028 untuk capai RM15,000 bagi kekalkan giliran; sahkan butiran dengan TH sebelum bertindak."
   },
   {
    "id": "luno",
@@ -674,19 +686,19 @@
    "why": "Pada 17 Nov 2026, CIMB Islamic lancar Islamic Wealth Management dengan pemilih MyWealth Shariah untuk 57 dana patuh Syariah dan Zakat365 Lite (tiba Dis 2026) dalam app CIMB OCTO, serta simulator Faraid360 di laman CIMB (Lowyat.NET). Nilai pelaburan dalam dana boleh turun dan naik."
   }
  ],
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "items": [
   {
    "id": "ecrl-tiket-online",
    "cat": "tutorial",
    "status": "panas",
-   "score": 97,
+   "score": 98,
    "icon": "map",
    "app": {
     "name": "Laman rasmi ECRL",
     "url": "https://www.ecrl.com.my"
    },
-   "deadline": "ECRL mula beroperasi Sabtu 12 Dis 2026 (3 hari lagi); diskaun 30% Ekonomi untuk perjalanan hingga 12 Jan 2027",
+   "deadline": "ECRL mula beroperasi Sabtu 12 Dis 2026 (2 hari lagi); diskaun 30% Ekonomi untuk perjalanan hingga 12 Jan 2027",
    "title": "Tiket ECRL dah dijual: cara beli online & dapat diskaun 30%",
    "why": "Tiket ECRL laluan Gombak–Kota Bharu (523km, 16 stesen merentasi Selangor, Pahang, Terengganu dan Kelantan) mula dijual online di ecrl.com.my pada 5 Dis 2026 jam 12.01 tengah hari, dan operasi komersial bermula Sabtu 12 Dis dengan hanya tiga perkhidmatan pada hari pertama (RinggitPlus 3 Dis, SoyaCincau 5 Dis). Tambang Ekonomi sehala bermula RM125 (Transit, sehingga 5 jam) atau RM147 (Ekspres, kira-kira 4 jam) dan bersifat dinamik; dewasa warganegara dapat diskaun 30% Kelas Ekonomi untuk perjalanan 12 Dis 2026 hingga 12 Jan 2027, menjadikan tambang serendah kira-kira RM88. Laman tiket guna barisan menunggu dalam talian dan wartawan SoyaCincau diberi anggaran menunggu 3 jam 29 minit; kaunter stesen hanya dibuka 12 Dis dan jualan melalui app akan menyusul kemudian. Ringkasan ecentral.my (7 Dis) turut senaraikan tambang sehala Gombak–Kuala Terengganu RM95 (Transit) atau RM110 (Ekspres) dan Gombak–KotaSAS RM60 atau RM68, serta diskaun 50% untuk kanak-kanak 2–12 tahun, OKU, warga emas dan pesara kerajaan, dan 40% untuk pelajar 13–24 tahun. Business Today (4 Dis) lapor Perdana Menteri Anwar Ibrahim dijadual merasmikan ECRL bernilai RM75 bilion pada 12 Dis; fasa pertama 523km ini sebahagian daripada projek 665km, dan perjalanan Gombak–Kota Bharu kira-kira empat jam berbanding tujuh jam ikut jalan raya. Bernama (5 Dis) lapor pembeli di ecrl.com.my diletakkan dalam barisan maya dengan anggaran menunggu sehingga 4 jam pada hari pertama jualan, dan APAD sudah mengeluarkan lesen operasi kepada ECRL Operation Sdn Bhd, anak syarikat MRL. Ketua Setiausaha Negara Shamsul Azri Abu Bakar, yang juga pengerusi MRL, berkata lebih 70,000 tiket terjual sejak jualan dibuka tengah hari 5 Dis (Malaysiakini, 6 Dis).",
    "angle": "Tutorial skrin penuh cara beli tiket ECRL di ecrl.com.my: masuk barisan, pilih Transit vs Ekspres, guna IC sendiri untuk diskaun 30%, dan elak ejen atau pautan tidak rasmi. Tambah perbandingan kos dengan memandu atau bas ke Pantai Timur.",
@@ -850,17 +862,17 @@
      "url": "https://www.malaysiakini.com/news/890619-ksn-menjelang-operasi-ecrl-jualan-tiket-lepasi-70000"
     }
    ],
-   "prev_score": 96
+   "prev_score": 97
   },
   {
    "angle": "Video peringatan praktikal: semak baki SARA dalam MyKad sekarang, cari kedai SARA terdekat (termasuk kedai runcit kampung) dalam app MyKasih, dan rancang belanja barang keperluan sebelum kredit hangus 31 Disember.",
    "cat": "kewangan",
    "competition": {
-    "checked": "6 Dis 2026",
     "level": "tinggi",
-    "note": "Carian 6 Dis hanya jumpa Shorts lama tentang cara guna SARA dan apa jadi jika tak guna; tiada video BM baharu kira detik 31 Dis bersama cara cari kedai runcit kampung rakan SARA. Sudut peringatan + cari kedai masih kosong."
+    "note": "Carian 10 Dis hanya jumpa video SARA lama (Feb–Ogos 2026) dan satu Shorts cara guna RM100; tiada video BM baharu kira detik baki luput 31 Dis. Sudut peringatan + cari kedai runcit rakan SARA masih kosong.",
+    "checked": "10 Dis 2026"
    },
-   "deadline": "Baki kredit SARA 2026 luput 31 Dis 2026 (tinggal 22 hari)",
+   "deadline": "Baki kredit SARA 2026 luput 31 Dis 2026 (tinggal 21 hari)",
    "faq": [
     {
      "a": "Baki kredit SARA bulanan dan SARA Untuk Semua 2026 perlu digunakan sebelum 31 Disember 2026.",
@@ -1017,6 +1029,165 @@
    "why": "Timbalan Menteri Kewangan Liew Chin Tong kata setakat 15 Nov 2026 lebih 95% kredit SARA seluruh negara sudah digunakan, tetapi baki SARA bulanan dan SARA Untuk Semua tidak boleh dibawa ke tahun depan dan mesti dibelanjakan sebelum 31 Disember (Bernama, 17 Nov); di Sarawak penggunaan baru 93%. Pada 23 Nov, Timbalan Menteri KPDN Fuziah Salleh beritahu Dewan Rakyat kedai runcit kampung boleh sertai SARA dengan memohon terminal bayaran daripada MOF; kini ada kira-kira 15,000 premis rakan SARA termasuk 6,800 kedai runcit kecil dan koperasi, dengan sasaran 10,000 kedai runcit kecil menjelang hujung 2026 (RinggitPlus, 24 Nov). Baki boleh disemak di portal SARA (sara.gov.my) atau app MyKasih, dan untuk 2027 penerima STR akan dapat SARA sehingga RM150 sebulan, dengan peruntukan SARA naik dari RM8 bilion ke RM10 bilion; dewasa 18 tahun ke atas yang bukan penerima STR akan dapat RM100 SARA dua kali pada 2027 (RinggitPlus). Senarai perkara wajib tahu Disember oleh Sin Chew (30 Nov) turut ingatkan baki SARA tidak boleh ditukar kepada tunai. Panduan ecentral.my pula ingatkan baki SARA Bulanan yang tidak habis dibawa ke bulan berikutnya sepanjang 2026, tetapi luput secara automatik apabila program tamat pada 31 Disember, dan baki boleh disemak melalui app MyKasih atau sara.gov.my."
   },
   {
+   "id": "ringgit-lemah-fed-naik-kadar",
+   "cat": "kewangan",
+   "status": "panas",
+   "score": 88,
+   "prev_score": 85,
+   "icon": "chart",
+   "title": "Fed naik kadar ke 4.00%–4.25%: apa kesan pada ringgit & poket korang?",
+   "why": "Rizab Persekutuan AS (Fed) menaikkan kadar faedah 25 mata asas ke julat 4.00%–4.25% pada 9 Dis 2026 waktu AS (awal pagi 10 Dis waktu Malaysia) dengan undian sebulat suara 12-0, kenaikan kedua dalam kitaran ini selepas September; unjuran median Fed menunjukkan kenaikan 50 mata asas lagi pada 2027 (CoinDesk, 9 Dis). Sebelum keputusan, ringgit sempat mengukuh ke 4.1605/1645 setiap dolar AS pada 7 Dis berbanding 4.1855/1900 pada 4 Dis, selepas data gaji bukan ladang AS jatuh 6,000 pada November dan Fitch menaikkan tinjauan penarafan Malaysia dari stabil ke positif (Bernama, 7 Dis); pada 4 Dis ringgit mencecah paras terendah setahun RM4.1807 dan Indeks Dolar AS hampir 105, tertinggi bagi 2026 (The Star, Bernama). OPR Bank Negara kekal 2.75% selepas mesyuarat 5 Nov (The Star) dan BNM belum mengumumkan sebarang perubahan, jadi kesan segera paling terasa pada kadar tukaran untuk belanja luar negara, barang import dan langganan dalam USD.",
+   "angle": "Video 'Fed naik kadar lagi, kenapa korang kena ambil tahu': terangkan dengan contoh mudah kesan dolar kuat pada belanja cuti luar negara, barang import dan langganan app dalam USD, serta maksud jika OPR naik untuk pinjaman kadar terapung. Tegaskan unjuran Fed dan penganalisis bukan jaminan, OPR belum berubah, dan jangan buat keputusan tukar wang atau melabur secara panik.",
+   "ideas": [
+    "Fed Naik Kadar Lagi: Apa Kesan Pada Duit Korang?",
+    "Ringgit Naik Turun Minggu Ini: Kenapa Jadi Begini?",
+    "Langganan App Dalam USD Makin Mahal?",
+    "OPR Naik? Kesan Pada Pinjaman Rumah & Kereta",
+    "Tukar Duit Untuk Cuti: Sekarang Atau Tunggu?"
+   ],
+   "competition": {
+    "level": "sederhana",
+    "note": "Ada beberapa klip berita ringkas tentang unjuran ringgit mingguan, tetapi belum jumpa video BM yang terangkan kesan kenaikan kadar Fed pada belanja harian. Sudut 'apa jadi pada poket korang' masih kosong.",
+    "checked": "8 Dis 2026"
+   },
+   "seo": {
+    "keywords": [
+     "fed naik kadar disember 2026",
+     "ringgit hari ini dolar",
+     "kesan kadar faedah naik",
+     "opr naik pinjaman rumah",
+     "kadar tukaran ringgit dolar"
+    ],
+    "tags": [
+     "ringgit",
+     "kadar tukaran",
+     "fed",
+     "kadar faedah",
+     "opr",
+     "bank negara",
+     "ekonomi malaysia",
+     "tips kewangan"
+    ],
+    "hashtags": [
+     "#Ringgit",
+     "#KadarFaedah",
+     "#Fed",
+     "#TipsKewangan",
+     "#ImranWafi"
+    ],
+    "thumbs": [
+     "FED NAIK LAGI!",
+     "RINGGIT MACAM MANA?",
+     "POKET KORANG TERKESAN?"
+    ]
+   },
+   "shorts": [
+    {
+     "title": "Fed Naik Kadar, Ringgit Kena Tempias",
+     "hook": "Bank pusat Amerika naik kadar malam tadi, tapi korang kat Malaysia pun boleh rasa.",
+     "beat": "Terangkan ringkas: Fed naik 25 mata asas ke 4.00%–4.25% pada 9 Dis; kadar AS lebih tinggi buat dolar lebih menarik, jadi ringgit cenderung tertekan. OPR Malaysia masih 2.75%."
+    },
+    {
+     "title": "Kira: Belanja USD1,000, Beza Berapa?",
+     "hook": "Dalam 3 hari je, kos tukar 1,000 dolar dah berubah.",
+     "beat": "Kira atas skrin guna kadar Bernama: USD1,000 × 4.1855 (4 Dis) = RM4,185.50 berbanding × 4.1605 (7 Dis) = RM4,160.50, beza RM25. Kadar boleh berubah lagi selepas keputusan Fed."
+    },
+    {
+     "title": "3 Silap Bila Ringgit Bergoyang",
+     "hook": "Ringgit naik turun, jangan buat keputusan panik macam ni.",
+     "beat": "Jangan tukar semua duit sekali gus ikut khabar angin, jangan masuk skim forex yang janji untung tetap, dan semak kadar sebenar di app bank atau pengurup wang berlesen."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Fed buat apa sebenarnya?",
+     "a": "Fed menaikkan kadar faedah 25 mata asas ke julat 4.00%–4.25% pada 9 Dis 2026 dengan undian 12-0 (CoinDesk)."
+    },
+    {
+     "q": "Kenapa ringgit lemah sejak Oktober?",
+     "a": "Pasaran menjangka kadar faedah AS naik jadi dolar kukuh; ringgit susut kira-kira 2% sejak Oktober sebelum melantun sedikit ke 4.1605 pada 7 Dis (The Star, Bernama)."
+    },
+    {
+     "q": "OPR Malaysia akan naik ke?",
+     "a": "Belum diumumkan; OPR kekal 2.75% selepas mesyuarat BNM 5 Nov, jadi tunggu keputusan rasmi BNM."
+    },
+    {
+     "q": "Fed akan naik kadar lagi ke?",
+     "a": "Unjuran median Fed tunjuk kenaikan 50 mata asas lagi pada 2027, tetapi itu unjuran, bukan janji."
+    },
+    {
+     "q": "Patut tukar duit untuk cuti sekarang?",
+     "a": "Tiada masa paling tepat; tukar sedikit demi sedikit dan bandingkan kadar app bank, kad travel dan pengurup berlesen sebelum tukar."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Julat kadar faedah Fed selepas 9 Dis 2026?",
+     "o": [
+      "3.75%–4.00%",
+      "4.00%–4.25%",
+      "4.25%–4.50%"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Berapa OPR Bank Negara sekarang?",
+     "o": [
+      "2.75%",
+      "3.50%",
+      "2.00%"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Fitch ubah tinjauan penarafan Malaysia kepada…",
+     "o": [
+      "Negatif",
+      "Stabil",
+      "Positif"
+     ],
+     "a": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "CoinDesk (9 Dis 2026): Fed naikkan kadar 25 mata asas",
+     "url": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected"
+    },
+    {
+     "name": "Bernama (7 Dis 2026): ringgit ditutup lebih tinggi",
+     "url": "https://www.bernama.com/en/news.php?id=2645071"
+    },
+    {
+     "name": "The Star (7 Dis 2026)",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/07/ringgit-ends-higher-against-us-other-major-currencies"
+    },
+    {
+     "name": "The Star (5 Nov 2026): OPR kekal 2.75%",
+     "url": "https://www.thestar.com.my/business/business-news/2026/11/05/bank-negara-keeps-opr-steady-at-275"
+    },
+    {
+     "name": "The Star (4 Dis 2026): Looming Fed hike weighs on ringgit",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/looming-fed-hike-weighs-on-ringgit"
+    },
+    {
+     "name": "Bernama (4 Dis 2026)",
+     "url": "https://www.bernama.com/en/news.php?id=2643849"
+    }
+   ],
+   "script": {
+    "hook": "Malam tadi bank pusat Amerika naikkan kadar faedah lagi. Korang mungkin fikir itu hal orang US, tapi ia boleh kacau belanja cuti, harga barang import dan langganan app korang. Jom faham dalam 5 minit.",
+    "points": [
+     "Fed naikkan kadar 25 mata asas ke julat 4.00%–4.25% pada 9 Dis 2026 dengan undian 12-0, kenaikan kedua selepas September.",
+     "Unjuran median Fed tunjuk kenaikan 50 mata asas lagi pada 2027, jadi dolar AS mungkin terus kuat, tetapi itu unjuran sahaja.",
+     "Ringgit sempat cecah paras terendah setahun RM4.1807 pada 4 Dis, kemudian melantun ke 4.1605 pada 7 Dis selepas data pekerjaan AS lemah dan Fitch naikkan tinjauan Malaysia ke positif.",
+     "Contoh kira: USD1,000 pada kadar 4 Dis bersamaan RM4,185.50, pada kadar 7 Dis RM4,160.50, beza RM25 dalam tiga hari.",
+     "OPR Bank Negara masih 2.75% dan belum ada pengumuman perubahan, jadi jangan panik ubah pinjaman atau tukar semua duit sekali gus."
+    ],
+    "cta": "Kalau video ni bantu korang faham, share dengan kawan yang nak bercuti luar negara dan subscribe untuk update kewangan setiap minggu!"
+   }
+  },
+  {
    "angle": "Tutorial skrin semak status di SSPI Imigresen, kemudian terangkan langkah tarik sekatan ikut agensi (MyTax untuk cukai, app myPTPTN untuk PTPTN). Tekankan semak sebelum bayar tiket tak boleh refund.",
    "app": {
     "name": "SSPI Imigresen",
@@ -1090,7 +1261,7 @@
      "q": "Sekatan sebab cukai boleh dimohon batal melalui…"
     }
    ],
-   "score": 85,
+   "score": 84,
    "seo": {
     "hashtags": [
      "#sekatanperjalanan",
@@ -1155,18 +1326,7 @@
    ],
    "status": "panas",
    "title": "404,848 rakyat kena sekat ke luar negara: semak status sebelum cuti",
-   "why": "Ketua Pengarah Imigresen Datuk Zakaria Shaaban dilaporkan berkata 404,848 rakyat Malaysia telah dikenakan sekatan perjalanan sejak 2024, atas sebab seperti cukai LHDN tertunggak, tunggakan PTPTN, caruman KWSP, perintah mahkamah, kebankrapan dan isu kastam (RinggitPlus, 25 Nov 2026, memetik The Star). Bayar di pintu sempadan tidak terus menarik sekatan kerana Imigresen tidak kutip bayaran untuk agensi lain, jadi status perlu disemak di sspi.imi.gov.my dan diselesaikan dengan agensi terlibat lebih awal. Ia hangat kerana 59% responden tinjauan Versa (24 Nov) merancang bercuti Disember ini. Cuti sekolah akhir tahun bermula 4 Dis (Kedah, Kelantan, Terengganu) dan 5 Dis untuk negeri lain hingga 31 Dis (Sin Chew, 30 Nov), jadi ramai sedang bersiap ke luar negara sepanjang Disember.",
-   "script": {
-    "hook": "Cuti sekolah dah mula, tiket dah beli… tapi macam mana kalau korang kena tahan kat kaunter Imigresen? Lebih 400 ribu rakyat Malaysia dah kena sekat sejak 2024. Jom semak dalam masa 1 minit.",
-    "points": [
-     "Ketua Pengarah Imigresen dilaporkan berkata 404,848 rakyat Malaysia dikenakan sekatan perjalanan sejak 2024.",
-     "Sebab biasa: cukai LHDN tertunggak, tunggakan PTPTN, caruman KWSP, perintah mahkamah, kebankrapan dan isu kastam.",
-     "Cara semak: buka sspi.imi.gov.my, masukkan butiran dan lihat status sebelum bayar tiket atau hotel yang tak boleh refund.",
-     "Bayar di pintu sempadan tak terus tarik sekatan, sebab Imigresen tak kutip bayaran untuk agensi lain; selesaikan terus dengan agensi terlibat lebih awal.",
-     "Cuti sekolah berjalan hingga 31 Disember dan 59% responden tinjauan Versa rancang bercuti bulan ini, jadi semak sekarang sebelum musim puncak."
-    ],
-    "cta": "Share video ni dengan kawan atau family yang nak terbang cuti ni, dan subscribe untuk tutorial semakan online yang lain!"
-   }
+   "why": "Ketua Pengarah Imigresen Datuk Zakaria Shaaban dilaporkan berkata 404,848 rakyat Malaysia telah dikenakan sekatan perjalanan sejak 2024, atas sebab seperti cukai LHDN tertunggak, tunggakan PTPTN, caruman KWSP, perintah mahkamah, kebankrapan dan isu kastam (RinggitPlus, 25 Nov 2026, memetik The Star). Bayar di pintu sempadan tidak terus menarik sekatan kerana Imigresen tidak kutip bayaran untuk agensi lain, jadi status perlu disemak di sspi.imi.gov.my dan diselesaikan dengan agensi terlibat lebih awal. Ia hangat kerana 59% responden tinjauan Versa (24 Nov) merancang bercuti Disember ini. Cuti sekolah akhir tahun bermula 4 Dis (Kedah, Kelantan, Terengganu) dan 5 Dis untuk negeri lain hingga 31 Dis (Sin Chew, 30 Nov), jadi ramai sedang bersiap ke luar negara sepanjang Disember."
   },
   {
    "angle": "Video panduan 'selesaikan tunggakan PTPTN sebelum 15 Dis': siapa patut guna BMP, kira bayaran 20% atau RM1,000, beza penstrukturan semula vs penyatuan pinjaman, dan kaitan dengan sekatan perjalanan sebelum cuti.",
@@ -1180,7 +1340,7 @@
     "checked": "7 Dis 2026",
     "note": "Carian 7 Dis jumpa beberapa video/Shorts BM tentang tunggakan PTPTN dan sekatan perjalanan, tetapi hampir tiada yang khusus Bulan Mesra Peminjam 2026. Sudut kira detik 15 Dis + cara susun semula dengan 20% atau RM1,000 masih kurang."
    },
-   "deadline": "Bulan Mesra Peminjam tamat 15 Dis 2026 (tinggal 6 hari); kaunter terpilih buka Sabtu 12 Dis",
+   "deadline": "Bulan Mesra Peminjam tamat 15 Dis 2026 (tinggal 5 hari); kaunter terpilih buka Sabtu 12 Dis",
    "faq": [
     {
      "a": "Bulan Mesra Peminjam 2026 berjalan dari 1 Nov hingga 15 Dis 2026.",
@@ -1242,7 +1402,7 @@
      "q": "Kaunter terpilih PTPTN buka pada Sabtu…"
     }
    ],
-   "score": 85,
+   "score": 86,
    "seo": {
     "hashtags": [
      "#PTPTN",
@@ -1306,150 +1466,275 @@
    "why": "PTPTN jalankan Bulan Mesra Peminjam (BMP) 2026 dari 1 Nov hingga 15 Dis 2026 untuk rundingan dan penstrukturan semula pinjaman, terutama bagi peminjam yang ada tunggakan (Bernama, 17 Nov). Peminjam boleh mula dengan bayar serendah 20% daripada jumlah tunggakan atau RM1,000, mana lebih tinggi, untuk penstrukturan semula, penyatuan pinjaman dan tukaran Ujrah. Sepanjang 1–15 Dis, kaunter pejabat negeri dan cawangan buka 8.30 pagi–6 petang (Terengganu, Kedah, Kelantan dan Sabah ikut Ahad–Khamis), dan kaunter terpilih buka 5 dan 12 Dis, 9 pagi–5 petang; tunggakan PTPTN juga antara sebab rakyat disekat ke luar negara (RinggitPlus, 25 Nov)."
   },
   {
-   "id": "ringgit-lemah-fed-naik-kadar",
+   "id": "jualan-1212-baucar-bank",
    "cat": "kewangan",
    "status": "naik",
-   "score": 85,
-   "prev_score": 84,
-   "icon": "chart",
-   "title": "Keputusan Fed awal pagi 10 Dis: ringgit lemah, apa kesan pada poket?",
-   "why": "The Star (4 Dis 2026) lapor pasaran secara meluas menjangka Rizab Persekutuan AS (Fed) menaikkan kadar faedah 25 mata asas pada mesyuarat terakhirnya tahun ini, 8–9 Dis, selepas kenaikan 25 mata asas pada September ke julat 3.75%–4%; ringgit sudah susut kira-kira 2% berbanding dolar AS sejak Oktober. Ringgit mencecah paras terendah setahun RM4.1807 setiap dolar pada pagi 4 Dis dan ditutup sekitar 4.1855/4.1900 petang itu (The Star), manakala MBSB Research menjangka ringgit menutup tahun sekitar 4.10 dan iFast sekitar 4.15. OPR Bank Negara kini 2.75% dan seorang penganalisis yang dipetik menjangka kenaikan, tetapi BNM belum mengumumkan sebarang perubahan. Bernama (5 Dis) lapor ringgit ditutup minggu lalu pada 4.1855/1900 berbanding 4.1190/1230 seminggu sebelumnya, dan ketua ekonomi Bank Muamalat menjangka ringgit diniagakan sekitar RM4.16–RM4.20 setiap dolar minggu ini menjelang keputusan FOMC. Mesyuarat FOMC 8–9 Dis berakhir malam ini waktu AS, jadi keputusannya dijangka diketahui awal pagi 10 Dis waktu Malaysia; Bernama (4 Dis) turut lapor Indeks Dolar AS berada hampir paras 105, tertinggi bagi 2026.",
-   "angle": "Video 'Fed naik kadar, kenapa korang kena ambil tahu': terangkan dengan contoh mudah kesan dolar kuat pada belanja luar negara, barang import dan langganan dalam USD, serta maksud jika OPR naik untuk pinjaman kadar terapung. Tegaskan unjuran penganalisis bukan jaminan dan jangan buat keputusan tukar wang atau melabur secara panik.",
+   "score": 84,
+   "prev_score": 82,
+   "icon": "cart",
+   "app": {
+    "name": "Shopee",
+    "url": "https://shopee.com.my"
+   },
+   "deadline": "Jualan 12.12 Sabtu ini (12 Dis); baucar BSN: RM20 (1–13 Dis), RM5 (11–13 Dis), RM15 (14–31 Dis)",
+   "title": "Jualan 12.12: susun baucar bank & e-wallet supaya betul-betul jimat",
+   "why": "Jualan 12.12 jatuh pada Sabtu 12 Dis 2026 dan bank sudah keluarkan baucar: pemegang kad kredit BSN boleh guna baucar Shopee RM20 (belanja minimum RM150, 1–13 Dis), RM5 yang boleh disusun (minimum RM280, 11–13 Dis) dan RM15 (minimum RM150, 14–31 Dis), setiap satu terhad 100 tebusan ikut siapa cepat dan hanya dalam app Shopee untuk produk terpilih (laman BSN). Pada 7 Dis 2026, Lowyat.NET lapor Samsung Wallet di Malaysia mula sokong bayaran QR ShopeePay secara berperingkat, dengan Shopee Coins untuk pembelian layak. Musim jualan ini bertembung dengan belanja cuti sekolah dan hujung tahun, jadi ramai cari cara gabung baucar bank dan e-wallet tanpa terlebih belanja.",
+   "angle": "Tutorial skrin telefon: cara kumpul dan susun baucar bank + Shopee untuk 12.12, kira harga akhir sebenar di halaman bayaran, dan senarai semak 'perlu ke beli ni' supaya korang tak terlebih belanja hujung tahun.",
    "ideas": [
-    "Fed Naik Kadar: Apa Kesan Pada Duit Korang?",
-    "Ringgit Paras Terendah Setahun: Kenapa Jadi Begini?",
-    "Langganan App Dalam USD Makin Mahal?",
-    "OPR Naik? Kesan Pada Pinjaman Rumah & Kereta",
-    "Tukar Duit Untuk Cuti: Sekarang Atau Tunggu?"
+    "Cara Susun Baucar 12.12 Supaya Jimat Maksimum",
+    "Baucar Bank Shopee 12.12: Kad Mana Berbaloi?",
+    "Jangan Tertipu Diskaun 12.12: Kira Harga Sebenar",
+    "Bayar Guna ShopeePay Dalam Samsung Wallet",
+    "Senarai Semak Sebelum Checkout 12.12"
    ],
    "competition": {
-    "level": "sederhana",
-    "note": "Ada beberapa klip berita ringkas tentang unjuran ringgit mingguan, tetapi belum jumpa video BM yang terangkan kesan kenaikan kadar Fed pada belanja harian. Sudut 'apa jadi pada poket korang' masih kosong.",
-    "checked": "8 Dis 2026"
+    "level": "tinggi",
+    "checked": "9 Dis 2026",
+    "note": "Carian 9 Dis kebanyakannya video Shopee 12.12 Indonesia (flash sale Rp12) dan satu video promosi Jualan Hari Jadi dalam BM. Sudut tutorial susun baucar bank Malaysia dan kira harga akhir masih kosong."
    },
    "seo": {
     "keywords": [
-     "ringgit jatuh disember 2026",
-     "fed naik kadar faedah",
-     "kesan ringgit lemah",
-     "opr naik pinjaman rumah",
-     "kadar tukaran ringgit dolar hari ini"
+     "baucar shopee 12.12 2026",
+     "baucar bank shopee disember",
+     "cara guna baucar shopee",
+     "jualan 12.12 malaysia",
+     "samsung wallet shopeepay"
     ],
     "tags": [
-     "ringgit",
-     "kadar tukaran",
-     "fed",
-     "kadar faedah",
-     "opr",
-     "bank negara",
-     "ekonomi malaysia",
-     "tips kewangan"
+     "shopee 12.12",
+     "baucar shopee",
+     "jualan 12.12",
+     "tips belanja",
+     "shopeepay",
+     "baucar bank",
+     "jimat duit",
+     "belanja online"
     ],
     "hashtags": [
-     "#Ringgit",
-     "#KadarFaedah",
-     "#Fed",
-     "#TipsKewangan",
+     "#Shopee1212",
+     "#BaucarShopee",
+     "#TipsBelanja",
+     "#JimatDuit",
      "#ImranWafi"
     ],
     "thumbs": [
-     "RINGGIT JATUH LAGI?",
-     "FED NAIK KADAR!",
-     "POKET KORANG TERKESAN?"
+     "BAUCAR 12.12 TERSOROK!",
+     "JANGAN CHECKOUT DULU!",
+     "SUSUN BAUCAR BETUL"
     ]
    },
    "shorts": [
     {
-     "title": "Fed Naik Kadar, Ringgit Kena Tempias",
-     "hook": "Bank pusat Amerika naik kadar, tapi korang kat Malaysia pun boleh rasa.",
-     "beat": "Terangkan ringkas: kadar faedah AS lebih tinggi buat dolar lebih menarik, jadi ringgit cenderung tertekan; ringgit dah susut kira-kira 2% sejak Oktober (The Star)."
+     "title": "3 Baucar BSN Shopee Bulan Ni",
+     "hook": "Pakai kad kredit BSN? Ada tiga baucar Shopee bulan ni yang ramai tak perasan.",
+     "beat": "Senarai atas skrin: RM20 (min RM150, 1–13 Dis), RM5 boleh susun (min RM280, 11–13 Dis), RM15 (min RM150, 14–31 Dis); setiap satu terhad 100 tebusan."
     },
     {
-     "title": "Kira: Belanja USD1,000, Beza Berapa?",
-     "hook": "Nak belanja 1,000 dolar masa cuti? Kurs sekarang dah ubah jumlahnya.",
-     "beat": "Kira atas skrin: USD1,000 × 4.10 = RM4,100 berbanding × 4.19 = RM4,190, beza kira-kira RM90. Guna julat kadar yang dilaporkan, bukan ramalan."
+     "title": "Kira Harga Akhir Sebelum Checkout",
+     "hook": "Diskaun nampak besar, tapi harga akhir korang bayar berapa sebenarnya?",
+     "beat": "Tunjuk cara banding harga sebelum dan selepas baucar di halaman bayaran, dan semak syarat belanja minimum supaya tak tambah barang semata-mata nak cukup syarat."
     },
     {
-     "title": "3 Silap Bila Ringgit Jatuh",
-     "hook": "Ringgit jatuh, jangan buat keputusan panik macam ni.",
-     "beat": "Jangan tukar semua duit sekali gus ikut khabar angin, jangan masuk skim forex yang janji untung tetap, dan semak kadar sebenar di app bank atau pengurup wang berlesen."
+     "title": "ShopeePay Dalam Samsung Wallet",
+     "hook": "Telefon Samsung korang kini boleh bayar QR ShopeePay terus dari Samsung Wallet.",
+     "beat": "Tutorial pantas: buka Samsung Wallet, menu All > QR payments, pilih ShopeePay dan sahkan akaun; ciri ini dilancar berperingkat, jadi mungkin belum keluar untuk semua."
     }
    ],
    "faq": [
     {
-     "q": "Kenapa ringgit jatuh sekarang?",
-     "a": "Dolar AS kukuh kerana pasaran jangka Fed naik kadar faedah pada 8–9 Dis, jadi ringgit susut kira-kira 2% sejak Oktober (The Star, 4 Dis)."
+     "q": "Bila jualan 12.12 tahun ni?",
+     "a": "Jualan 12.12 jatuh pada Sabtu 12 Disember 2026, tetapi sesetengah baucar bank seperti BSN sudah boleh digunakan sejak 1 Disember."
     },
     {
-     "q": "Bila keputusan Fed keluar?",
-     "a": "Mesyuarat Fed berlangsung 8–9 Dis waktu AS, jadi keputusannya diketahui awal pagi 10 Dis waktu Malaysia."
+     "q": "Baucar BSN boleh guna kat Shopee web ke?",
+     "a": "Tidak, menurut laman BSN baucar ini hanya untuk app Shopee dan produk terpilih."
     },
     {
-     "q": "OPR Malaysia akan naik ke?",
-     "a": "Belum diumumkan; OPR kini 2.75% dan hanya seorang penganalisis yang dipetik menjangka kenaikan, jadi tunggu keputusan rasmi BNM."
+     "q": "Boleh guna baucar BSN banyak kali?",
+     "a": "Tidak, setiap baucar hanya sekali bagi setiap pemegang kad dan terhad 100 tebusan ikut siapa cepat."
     },
     {
-     "q": "Ringgit akan kukuh balik ke?",
-     "a": "Tiada jaminan; MBSB Research jangka sekitar 4.10 hujung tahun dan OCBC 4.0 hujung 2027, tetapi itu hanya unjuran."
+     "q": "Kenapa Samsung Wallet aku takde pilihan ShopeePay?",
+     "a": "Lowyat.NET lapor ciri ini dilancarkan secara berperingkat, jadi ia mungkin belum sampai ke semua pengguna."
     },
     {
-     "q": "Patut tukar duit untuk cuti sekarang?",
-     "a": "Tiada masa paling tepat; tukar sedikit demi sedikit dan bandingkan kadar app bank, kad travel dan pengurup berlesen sebelum tukar."
+     "q": "Macam mana nak elak terlebih belanja masa 12.12?",
+     "a": "Senaraikan barang yang memang perlu dulu, kira harga akhir selepas baucar, dan jangan tambah barang semata-mata untuk cukupkan belanja minimum."
     }
    ],
    "quiz": [
     {
-     "q": "Bila mesyuarat terakhir Fed untuk 2026?",
+     "q": "Baucar BSN Shopee RM20 perlukan belanja minimum berapa?",
      "o": [
-      "8–9 Dis",
-      "1–2 Dis",
-      "15–16 Dis"
-     ],
-     "a": 0
-    },
-    {
-     "q": "Berapa OPR Bank Negara sekarang?",
-     "o": [
-      "3.50%",
-      "2.75%",
-      "2.00%"
+      "RM100",
+      "RM150",
+      "RM280"
      ],
      "a": 1
     },
     {
-     "q": "Ringgit susut lebih kurang berapa berbanding USD sejak Oktober?",
+     "q": "12 Disember 2026 jatuh pada hari apa?",
      "o": [
-      "10%",
-      "0.5%",
-      "2%"
+      "Sabtu",
+      "Jumaat",
+      "Ahad"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Dalam Samsung Wallet, bayaran ShopeePay QR ada di menu mana?",
+     "o": [
+      "Settings",
+      "Rewards",
+      "All > QR payments"
      ],
      "a": 2
     }
    ],
    "sources": [
     {
-     "name": "Bernama (5 Dis 2026)",
-     "url": "https://bernama.com/en/news.php?id=2644019"
+     "name": "BSN – Promosi Shopee 12.12 (Dis 2026)",
+     "url": "https://www.bsn.com.my/page/Shopee1212"
     },
     {
-     "name": "The Star (4 Dis 2026): Looming Fed hike weighs on ringgit",
-     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/looming-fed-hike-weighs-on-ringgit"
+     "name": "Lowyat.NET (7 Dis 2026)",
+     "url": "https://www.lowyat.net/2026/410972/samsung-wallet-malaysia-shopeepay-qr/"
+    }
+   ]
+  },
+  {
+   "id": "simpanan-6-peratus-boost-m2u",
+   "cat": "kewangan",
+   "status": "naik",
+   "score": 83,
+   "prev_score": null,
+   "icon": "chart",
+   "app": {
+    "name": "Boost Bank / MAE (M2U Savers)"
+   },
+   "deadline": "TimeJar 6% Boost Bank dibuka 7 Dis 2026–28 Feb 2027 atau sehingga had kempen RM200 juta penuh",
+   "title": "Simpanan '6%' Boost Bank & M2U Savers: berbaloi atau banyak syarat?",
+   "why": "Pada 9 Dis 2026, RinggitPlus lapor dua tawaran simpanan '6%' serentak. Boost Bank buka TimeJar 6% dari 7 Dis 2026 hingga 28 Feb 2027 untuk duit baharu minimum RM5,000 selama 90 hari (2.50% faedah asas + 3.50% bonus sekali, dikreditkan hari ke-91), satu TimeJar setiap pelanggan dan had kempen RM200 juta; contohnya RM10,000 dapat kira-kira RM147.94 sebelum cukai, tetapi tutup awal hilang bonus. Maybank pula (kenyataan 8 Dis) tawarkan M2U Savers/Savers-i sehingga 6.00% setahun, tetapi kadar itu hanya untuk pelanggan Maybank Wealth Premier yang lengkapkan semua misi pada tier baki tertinggi; pelanggan biasa perlu deposit sekurang-kurangnya RM1,500 sebulan melalui gaji atau DuitNow dari bank lain untuk bonus berperingkat 0.20%–4.50%, dan contoh baki RM10,000 hanya dapat kira-kira RM20–RM110 setahun. Kedua-duanya deposit bank yang dilindungi PIDM sehingga RM250,000 setiap pendeposit.",
+   "angle": "Video 'kira betul-betul': bandingkan ringgit sebenar yang dapat dari RM5,000 dan RM10,000 dalam TimeJar 90 hari vs M2U Savers ikut tier, dan terangkan syarat yang buat kadar 6% sukar dicapai. Ingatkan kadar promosi boleh berubah, simpan dana kecemasan di tempat mudah keluar, dan baca terma penuh bank.",
+   "ideas": [
+    "Simpanan 6% Boost Bank: Kira Untung Sebenar",
+    "M2U Savers 6%: Siapa Je Yang Betul-Betul Layak?",
+    "TimeJar vs M2U Savers: Mana Lebih Untung?",
+    "Ada RM5,000? Ini Cara Dapat Faedah Lebih",
+    "Kadar 6% Tapi 90 Hari Je? Faham Dulu"
+   ],
+   "competition": {
+    "level": "tinggi",
+    "note": "Carian 10 Dis hanya jumpa Shorts Bahasa Inggeris '6% savings, what's the catch' dan iklan lama Boost Bank; tiada video BM yang kira untung sebenar TimeJar 6% dan M2U Savers baharu.",
+    "checked": "10 Dis 2026"
+   },
+   "seo": {
+    "keywords": [
+     "boost bank timejar 6%",
+     "m2u savers 6 peratus",
+     "akaun simpanan faedah tinggi 2026",
+     "simpanan terbaik disember 2026",
+     "bank digital faedah tinggi"
+    ],
+    "tags": [
+     "boost bank",
+     "timejar",
+     "m2u savers",
+     "maybank",
+     "simpanan",
+     "faedah tinggi",
+     "bank digital",
+     "tips kewangan"
+    ],
+    "hashtags": [
+     "#BoostBank",
+     "#M2USavers",
+     "#Simpanan",
+     "#TipsKewangan",
+     "#ImranWafi"
+    ],
+    "thumbs": [
+     "6% BETUL KE?",
+     "KIRA UNTUNG SEBENAR",
+     "JANGAN TERTIPU KADAR"
+    ]
+   },
+   "shorts": [
+    {
+     "title": "RM10,000 Dalam TimeJar 6%, Dapat Berapa?",
+     "hook": "6% setahun bunyi besar, tapi duit korang duduk 90 hari je.",
+     "beat": "Kira atas skrin: RM5,000 dapat kira-kira RM73.97 dan RM10,000 kira-kira RM147.94 selepas 90 hari sebelum cukai (RinggitPlus). Tutup awal, bonus 3.50% hilang."
     },
     {
-     "name": "The Star (4 Dis 2026): ringgit paras terendah setahun",
-     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/ringgit-extends-losses-hits-fresh-one-year-low-against-us-dollar"
+     "title": "Mitos: M2U Savers Terus Dapat 6%",
+     "hook": "Ramai ingat buka M2U Savers terus dapat 6%. Salah.",
+     "beat": "Fakta: 6% hanya untuk Wealth Premier yang lengkap semua misi; pelanggan biasa perlu deposit RM1,500 sebulan melalui gaji atau DuitNow dan dapat bonus berperingkat 0.20%–4.50%."
     },
     {
-     "name": "The Star (4 Dis 2026): ringgit ditutup lemah",
-     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/ringgit-ends-lower-against-us-dollar-as-cautious-sentiment-persists-ahead-of-fomc-meeting"
+     "title": "3 Syarat TimeJar Yang Ramai Terlepas",
+     "hook": "Sebelum masukkan RM5,000, baca 3 syarat ni dulu.",
+     "beat": "Hanya duit baharu melebihi baki akhir 6 Dis dikira, satu TimeJar setiap orang tanpa tambah atau keluar separa, dan had kempen RM200 juta mungkin penuh tanpa notis."
+    }
+   ],
+   "faq": [
+    {
+     "q": "TimeJar 6% Boost Bank tu betul ke dapat 6%?",
+     "a": "Ia kadar setahun gabungan 2.50% faedah dan 3.50% bonus sekali untuk tempoh 90 hari sahaja, jadi RM10,000 dapat kira-kira RM147.94 sebelum cukai."
     },
     {
-     "name": "Bernama (4 Dis 2026)",
-     "url": "https://bernama.com/en/news.php?id=2643531"
+     "q": "Berapa minimum nak masuk TimeJar?",
+     "a": "Minimum RM5,000 duit baharu yang melebihi baki gabungan akaun Boost Bank korang pada hujung 6 Dis 2026."
     },
     {
-     "name": "Bernama (4 Dis 2026)",
-     "url": "https://www.bernama.com/en/news.php?id=2643849"
+     "q": "Bila tarikh akhir TimeJar 6%?",
+     "a": "Kempen dibuka 7 Dis 2026 hingga 28 Feb 2027, atau lebih awal jika had deposit RM200 juta penuh."
+    },
+    {
+     "q": "M2U Savers boleh dapat 6% untuk semua orang ke?",
+     "a": "Tidak, 6% hanya untuk pelanggan Maybank Wealth Premier yang lengkapkan semua misi pada tier baki tertinggi."
+    },
+    {
+     "q": "Duit dalam akaun ni selamat ke?",
+     "a": "Kedua-duanya deposit bank yang dilindungi PIDM sehingga RM250,000 setiap pendeposit, tertakluk terma PIDM."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Berapa lama tempoh TimeJar 6% Boost Bank?",
+     "o": [
+      "30 hari",
+      "90 hari",
+      "12 bulan"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Deposit minimum TimeJar 6%?",
+     "o": [
+      "RM5,000",
+      "RM500",
+      "RM50,000"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Deposit bulanan minimum misi wajib M2U Savers untuk pelanggan Maybank biasa?",
+     "o": [
+      "RM500",
+      "RM5,000",
+      "RM1,500"
+     ],
+     "a": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "RinggitPlus (9 Dis 2026): TimeJar Boost Bank 6%",
+     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/timejar-boost-bank-kini-beri-6-untuk-simpanan-rm5000-ke-atas.html"
+    },
+    {
+     "name": "RinggitPlus (9 Dis 2026): M2U Savers sehingga 6%",
+     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/bonus-m2u-savers-kini-sehingga-6-setahun-mula-dengan-deposit-rm1500-sebulan.html"
     }
    ]
   },
@@ -1460,9 +1745,9 @@
    },
    "cat": "tutorial",
    "competition": {
-    "checked": "6 Dis 2026",
     "level": "tinggi",
-    "note": "Carian 6 Dis jumpa satu video BM TNG Travel Card vs Wise dan video kad travel 2024 yang dah lama; tiada perbandingan terkini dengan had baharu Wise RM50,000 dan YouTrip. Sudut banding kad travel hujung 2026 masih terbuka."
+    "note": "Carian 10 Dis hanya jumpa satu video BM TNG Travel Card vs Wise; selebihnya video Singapura, Australia dan Thailand. Tiada perbandingan BM terkini had Wise RM50,000, YouTrip dan kad baharu iFAST.",
+    "checked": "10 Dis 2026"
    },
    "deadline": "Kempen cuti Wise: 16 Nov 2026–5 Jan 2027",
    "faq": [
@@ -1493,7 +1778,7 @@
     "5 Cara Bayar di Luar Negara Tanpa Tukar Duit",
     "Scan QR di China Guna App Maybank? Ni Caranya",
     "Wise vs Merchantrade: Mana Jimat Untuk Bercuti?",
-    "Had E-Wallet RM50,000: Selamat Ke Simpan Banyak?",
+    "Kad Travel Baharu: iFAST vs Wise vs YouTrip",
     "Tempah Grab Luar Negara Guna TNG: Tutorial"
    ],
    "prev_score": 83,
@@ -1526,7 +1811,7 @@
      "q": "TNG eWallet kini boleh tempah e-hailing di berapa negara?"
     }
    ],
-   "score": 83,
+   "score": 82,
    "seo": {
     "hashtags": [
      "#tipscuti",
@@ -1607,11 +1892,187 @@
     {
      "name": "RinggitPlus – tinjauan Versa (25 Nov 2026)",
      "url": "https://ringgitplus.com/en/blog/travel/savings-fund-year-end-trips-for-64-of-travellers.html"
+    },
+    {
+     "name": "RinggitPlus (9 Dis 2026): Kad iFAST Global",
+     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/kad-ifast-global-baharu-baki-terbiar-boleh-raih-sehingga-2-setahun.html"
+    },
+    {
+     "name": "CoinDesk (9 Dis 2026)",
+     "url": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected"
     }
    ],
    "status": "naik",
    "title": "Cuti hujung tahun: bayar di luar negara guna e-wallet & app bank",
-   "why": "Menjelang musim cuti, Wise naikkan had e-wallet untuk pengguna Malaysia kepada RM50,000 secara automatik pada 24 Nov 2026, dengan kempen cuti 16 Nov–5 Jan 2027 yang tawar hadiah tunai sehingga RM10,000 untuk pembelian luar negara layak (Lowyat.NET), manakala Merchantrade Money naikkan had dari RM20,000 ke RM30,000 pada 18 Nov (The Star). Sejak 28 Okt, pengguna app Maybank, CIMB dan Hong Leong Bank boleh imbas DuitNow QR di kedai berlogo Alipay+ di China, Hong Kong, Korea Selatan, Filipina dan Laos tanpa app tambahan, dan sejak 5 Nov TNG eWallet boleh tempah e-hailing di 47 negara (Lowyat.NET). Tinjauan Versa (24 Nov 2026, 2,000 pengguna app) pula dapati 59% responden akan bercuti Disember ini dan 88% kata sekurang-kurangnya satu kos utama cuti lebih mahal berbanding sebelum ini (RinggitPlus, 25 Nov). Ringgit terus lemah: selepas jatuh ke RM4.1575 setiap dolar AS pada 2 Dis (FMT), ia mencecah paras terendah setahun baharu RM4.1807 pada pagi 4 Dis dan ditutup lebih lemah pada 4.1855/4.1900 petang itu, dengan pasaran berhati-hati menjelang mesyuarat FOMC AS 8–9 Dis (The Star), jadi kos belanja dalam mata wang asing makin terasa; YouTrip pula baru dapat kelulusan BNM untuk beroperasi di Malaysia (Lowyat.NET, 2 Dis)."
+   "why": "Menjelang musim cuti, Wise naikkan had e-wallet untuk pengguna Malaysia kepada RM50,000 secara automatik pada 24 Nov 2026, dengan kempen cuti 16 Nov–5 Jan 2027 yang tawar hadiah tunai sehingga RM10,000 untuk pembelian luar negara layak (Lowyat.NET), manakala Merchantrade Money naikkan had dari RM20,000 ke RM30,000 pada 18 Nov (The Star). Sejak 28 Okt, pengguna app Maybank, CIMB dan Hong Leong Bank boleh imbas DuitNow QR di kedai berlogo Alipay+ di China, Hong Kong, Korea Selatan, Filipina dan Laos tanpa app tambahan, dan sejak 5 Nov TNG eWallet boleh tempah e-hailing di 47 negara (Lowyat.NET). Tinjauan Versa (24 Nov 2026, 2,000 pengguna app) pula dapati 59% responden akan bercuti Disember ini dan 88% kata sekurang-kurangnya satu kos utama cuti lebih mahal berbanding sebelum ini (RinggitPlus, 25 Nov). Ringgit terus lemah: selepas jatuh ke RM4.1575 setiap dolar AS pada 2 Dis (FMT), ia mencecah paras terendah setahun baharu RM4.1807 pada pagi 4 Dis dan ditutup lebih lemah pada 4.1855/4.1900 petang itu, dengan pasaran berhati-hati menjelang mesyuarat FOMC AS 8–9 Dis (The Star), jadi kos belanja dalam mata wang asing makin terasa; YouTrip pula baru dapat kelulusan BNM untuk beroperasi di Malaysia (Lowyat.NET, 2 Dis). Pada 8 Dis 2026, iFAST Pay lancar iFAST Global Card, kad prabayar Visa pelbagai mata wang (9 mata wang) untuk pengguna FSMOne dengan yuran tukaran mata wang diketepikan buat sementara, tetapi tiada pengeluaran ATM dan belum sokong Apple Pay/Google Pay (RinggitPlus, 9 Dis); YouTrip pula gandakan akses awal ke 10,000 slot (Lowyat.NET, 4 Dis). Pada 9 Dis waktu AS, Fed menaikkan kadar ke 4.00%–4.25% (CoinDesk), jadi kadar tukaran ringgit masih perlu dipantau sebelum tukar duit untuk bercuti."
+  },
+  {
+   "angle": "Video 'emas melantun semula, patut kejar atau tunggu?': terangkan kenapa harga jatuh kemudian naik, beza harga beli dan jual balik, dan beli berperingkat berbanding sekali gus. Tegaskan harga emas boleh terus turun naik, ini bukan nasihat pelaburan, dan jangan guna duit kecemasan.",
+   "cat": "kewangan",
+   "competition": {
+    "level": "tinggi",
+    "checked": "9 Dis 2026",
+    "note": "Carian 9 Dis masih didominasi video emas Antam Indonesia dan satu Shorts Inggeris 'beli atau tunggu 9–10 Dis'; belum jumpa video BM Malaysia terbaru. Sudut beza harga beli vs jual balik 916 dan kesan keputusan Fed masih kosong."
+   },
+   "faq": [
+    {
+     "a": "Pada 8.33 malam 4 Dis, harga jual MKS di hargaemas.com.my ialah RM510.74 segram (beli balik RM504.05), tanpa upah dan premium kedai; semak harga kedai sebelum beli.",
+     "q": "Harga emas sekarang berapa segram?"
+    },
+    {
+     "q": "Kenapa harga emas jatuh?",
+     "a": "Emas dunia turun dari puncak lebih US$5,500 seauns pada Mac ke sekitar US$3,760 pada 7 Dis, dipengaruhi kadar faedah AS yang naik dan dolar kukuh."
+    },
+    {
+     "a": "Tiada siapa boleh jamin; peniaga jangka julat US$3,600–US$3,700 seauns hingga hujung tahun dan mungkin pulih tahun depan, tetapi itu hanya pandangan.",
+     "q": "Harga emas akan naik balik ke?"
+    },
+    {
+     "a": "Boleh, peniaga lapor ramai orang muda beli bar kecil 0.2g, 0.5g dan 1g.",
+     "q": "Boleh ke beli emas sikit-sikit?"
+    },
+    {
+     "a": "Tidak digalakkan, kerana harga emas boleh turun naik dan korang mungkin terpaksa jual rugi bila perlukan duit segera.",
+     "q": "Patut ke guna duit simpanan kecemasan beli emas?"
+    }
+   ],
+   "icon": "gold",
+   "id": "harga-emas-turun-beli",
+   "ideas": [
+    "Emas Naik Balik Atas RM500/g: Kejar Atau Tunggu?",
+    "Bar Emas 1g: Berbaloi Untuk Pemula?",
+    "Kenapa Harga Emas Jatuh Dari Puncak RM700?",
+    "Harga Beli vs Jual Balik Emas: Jangan Tertipu",
+    "Akaun Emas Bank vs Emas Fizikal: Mana Sesuai?"
+   ],
+   "prev_score": 81,
+   "quiz": [
+    {
+     "a": 2,
+     "o": [
+      "RM350",
+      "RM700",
+      "RM511"
+     ],
+     "q": "Harga jual MKS emas pada malam 4 Dis 2026 sekitar berapa segram?"
+    },
+    {
+     "a": 0,
+     "o": [
+      "Mac 2026",
+      "Ogos 2026",
+      "Disember 2025"
+     ],
+     "q": "Emas dunia capai puncak lebih US$5,500 seauns pada bulan…"
+    },
+    {
+     "a": 2,
+     "o": [
+      "10g dan 20g",
+      "50g ke atas",
+      "0.2g, 0.5g dan 1g"
+     ],
+     "q": "Saiz bar emas yang popular dalam kalangan pembeli muda?"
+    }
+   ],
+   "score": 82,
+   "seo": {
+    "hashtags": [
+     "#HargaEmas",
+     "#Emas916",
+     "#PelaburanEmas",
+     "#TipsKewangan",
+     "#ImranWafi"
+    ],
+    "keywords": [
+     "harga emas hari ini malaysia",
+     "harga emas naik disember 2026",
+     "beli emas 1 gram",
+     "harga emas 916 segram",
+     "patut beli emas sekarang"
+    ],
+    "tags": [
+     "harga emas",
+     "emas 916",
+     "emas 999",
+     "beli emas",
+     "pelaburan emas",
+     "emas fizikal",
+     "akaun emas",
+     "tips kewangan"
+    ],
+    "thumbs": [
+     "EMAS NAIK BALIK!",
+     "KEJAR ATAU TUNGGU?",
+     "RM450 KE RM510"
+    ]
+   },
+   "shorts": [
+    {
+     "beat": "Tunjuk garis masa ringkas emas 916: sekitar RM700 segram Jan–Feb, RM520–530 masa Raya, kini kira-kira RM450 (The Star). Harga boleh jatuh, jadi beli ikut kemampuan.",
+     "hook": "Ramai kata emas tak pernah rugi. Tahun ni buktikan lain.",
+     "title": "Emas Tak Pernah Turun? Mitos!"
+    },
+    {
+     "beat": "Kira atas skrin: 10g × (RM700 − RM450) = kira-kira RM2,500 susut nilai, guna harga anggaran The Star. Ingatkan untung rugi hanya jadi nyata bila korang jual.",
+     "hook": "Kalau beli 10 gram emas 916 awal tahun, nilainya dah susut banyak.",
+     "title": "RM700 Jadi RM450: Kira Bezanya"
+    },
+    {
+     "beat": "Jangan guna duit kecemasan, jangan masuk skim emas yang janji pulangan tetap, dan beli dari peniaga berlesen sambil tanya harga jual balik sebelum bayar.",
+     "hook": "Harga emas turun, tapi jangan beli macam ni.",
+     "title": "3 Silap Beli Emas Masa Harga Jatuh"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Rates.my (3 Dis 2026)",
+     "url": "https://rates.my/gold-prices"
+    },
+    {
+     "name": "hargaemas.com.my (3 Dis 2026, 9.43 malam)",
+     "url": "https://hargaemas.com.my/"
+    },
+    {
+     "name": "The Star (30 Nov 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/11/30/gold-price-correction-sparks-renewed-buying-interest"
+    },
+    {
+     "name": "Kosmo (1 Dis 2026)",
+     "url": "https://www.kosmo.com.my/2026/12/01/harga-emas-kembali-menjunam-selepas-naik-tiga-hari/"
+    },
+    {
+     "name": "HRGMS hargaemas.com.my (2 Dis 2026)",
+     "url": "https://hargaemas.com.my/harga-emas-hari-ini-2-12-2026-naik-rm481-21/"
+    },
+    {
+     "name": "hargaemas.com.my (3 Dis 2026)",
+     "url": "https://hargaemas.com.my/harga-emas-hari-ini-3-12-2026-naik-rm490-13/"
+    },
+    {
+     "name": "Bernama (3 Dis 2026)",
+     "url": "https://www.bernama.com/en/news.php?id=2643429"
+    },
+    {
+     "name": "The Star (4 Dis 2026)",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/looming-fed-hike-weighs-on-ringgit"
+    },
+    {
+     "name": "Bernama (4 Dis 2026)",
+     "url": "https://bernama.com/en/news.php?id=2643870"
+    },
+    {
+     "name": "Business Recorder (7 Dis 2026): emas spot",
+     "url": "https://www.brecorder.com/news/40452400"
+    },
+    {
+     "name": "CoinDesk (9 Dis 2026)",
+     "url": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected"
+    }
+   ],
+   "status": "naik",
+   "title": "Harga emas kembali atas RM500/g: beli atau tunggu?",
+   "why": "The Star (30 Nov 2026) lapor harga emas 916 turun dari kira-kira RM530 ke RM450 segram dalam penurunan terkini, berbanding sekitar RM700 pada Jan–Feb 2026, selepas emas dunia jatuh dari puncak lebih US$5,500 seauns pada Mac; peniaga kata jualan bar kecil 0.2g, 0.5g dan 1g naik semula. Harga kini terus melantun: selepas jatuh pada 1 Dis (Kosmo), harga jual MKS di hargaemas.com.my naik ke RM501.57 segram pada malam 3 Dis dan RM510.74 segram (harga beli balik RM504.05) pada 8.33 malam 4 Dis, belum termasuk upah dan premium kedai. Rates.my (3 Dis) pula catat harga beli 916 di kedai besar sekitar RM565–RM572 segram tetapi harga jual balik hanya RM443.54, jadi beza beli dan jual balik besar; Penasihat Persatuan Tukang Emas jangka emas dunia sekitar US$3,600–US$3,700 seauns hingga hujung tahun, bergantung kadar faedah AS. Niaga hadapan emas Bursa Malaysia ditutup lebih tinggi pada 3 Dis dengan kontrak Disember di US$3,676.60 seauns, selepas emas sempat jatuh bawah US$3,500 akibat tekanan kecairan (Bernama). Minggu ini, keputusan kadar faedah Fed (mesyuarat 8–9 Dis, pasaran jangka kenaikan 25 mata asas) boleh menggerakkan harga emas dan ringgit (The Star, 4 Dis). Bernama (4 Dis) lapor niaga hadapan emas Bursa Malaysia ditutup lebih rendah dengan kontrak Disember di US$3,644.50 seauns, manakala harga fizikal LBMA ditetapkan US$3,765.05 seauns pada 3 Dis. Pada awal 7 Dis, emas spot turun 0.8% ke US$3,759.57 seauns selepas naik kira-kira 3.7% minggu sebelumnya (Business Recorder), dan pada 9 Dis waktu AS Fed menaikkan kadar ke 4.00%–4.25% serta mengunjurkan kenaikan 50 mata asas lagi pada 2027 (CoinDesk); kadar faedah lebih tinggi biasanya menekan harga emas kerana pulangan simpanan tunai jadi lebih menarik."
   },
   {
    "angle": "Video amaran pendek: buka dengan fakta TikTok kini platform nombor satu scammer, kemudian 3 taktik terkini (iklan pelaburan palsu di media sosial, SMS saman palsu, 'tap kad pada telefon') dan kenapa 24 jam pertama penting untuk lapor ke NSRC 997. Mudah dikongsi di WhatsApp keluarga.",
@@ -1621,9 +2082,9 @@
    },
    "cat": "kewangan",
    "competition": {
-    "checked": "6 Dis 2026",
     "level": "tinggi",
-    "note": "Carian 6 Dis hanya jumpa tutorial bayar saman sebenar di MyBayar; tiada video BM terkini beri amaran SMS saman palsu atau angka kerugian scam 2026. Sudut amaran untuk group keluarga masih kosong."
+    "note": "Carian 10 Dis masih didominasi tutorial bayar saman sebenar dan diskaun saman di MyBayar, dengan hanya satu video amaran page bayar saman palsu. Sudut amaran SMS saman RM150 palsu dan angka kerugian RM1.7 bilion 2026 masih kosong.",
+    "checked": "10 Dis 2026"
    },
    "faq": [
     {
@@ -1686,7 +2147,7 @@
      "q": "Ikut KDN, bila waktu terbaik lapor scam kepada NSRC 997?"
     }
    ],
-   "score": 82,
+   "score": 81,
    "seo": {
     "hashtags": [
      "#scammalaysia",
@@ -1833,9 +2294,9 @@
    "angle": "Tutorial praktikal hujung tahun: senarai pelepasan yang masih sempat digunakan sebelum 31 Dis, beza TP1, TP2 dan TP3, dan bila hantar TP1 kepada HR supaya sempat gaji Disember. Ingatkan tuntut yang benar sahaja, simpan resit 7 tahun, dan e-Filing tetap wajib.",
    "cat": "kewangan",
    "competition": {
-    "checked": "6 Dis 2026",
     "level": "tinggi",
-    "note": "Carian 6 Dis tiada video BM terkini cara isi borang TP1 untuk kurangkan PCB; kebanyakan hasil tidak berkaitan. Sudut tutorial TP1 sebelum gaji Disember masih kosong."
+    "note": "Carian 10 Dis hanya jumpa video lama cara kira PCB untuk majikan dan e-Filing; tiada tutorial BM isi borang TP1 sebelum cut-off gaji Disember.",
+    "checked": "10 Dis 2026"
    },
    "deadline": "Belanja pelepasan YA2026 sebelum 31 Dis; TP1 ikut cut-off gaji Disember",
    "faq": [
@@ -1899,7 +2360,7 @@
      "q": "Borang untuk pekerja yang tukar kerja pertengahan tahun ialah…"
     }
    ],
-   "score": 82,
+   "score": 81,
    "seo": {
     "hashtags": [
      "#PCB",
@@ -1967,448 +2428,463 @@
    "why": "RinggitPlus (24 Nov 2026) ingatkan pekerja boleh hantar borang TP1 kepada HR atau bahagian gaji (bukan LHDN) untuk tuntut pelepasan yang belum dikira dalam gaji, seperti gaya hidup sehingga RM2,500, sukan RM1,000 dan perubatan diri/keluarga sehingga RM10,000, supaya potongan PCB baki bulan tahun ini lebih rendah. Dalam contoh artikel, pekerja bergaji RM5,000 yang tuntut RM3,500 pelepasan melalui TP1 jimat RM210 dari Okt hingga Dis (PCB turun dari RM110 ke RM40 sebulan). Tiada tarikh akhir tetap, tetapi borang yang sampai selepas cut-off payroll hanya berkuat kuasa bulan berikutnya, dan pelepasan yang sama masih perlu diisi dalam e-Filing. Sin Chew (30 Nov) pula ingatkan perbelanjaan pelepasan cukai Tahun Taksiran 2026 seperti perubatan, pendidikan, insurans, gaya hidup dan sukan secara umumnya mesti berlaku antara 1 Jan hingga 31 Dis 2026, dan bayaran pada 2027 biasanya tidak boleh dituntut untuk 2026. Dalam masa sama, LHDN (The Star, 30 Nov) mohon maaf selepas e-mel peringatan CP500 dihantar dan mengelirukan pembayar cukai: pengecualian penalti ansuran CP500 untuk individu berpendapatan penggajian kekal bagi Tahun Taksiran 2026, mereka yang hanya ada gaji boleh abaikan notis dan e-mel itu, manakala yang ada pendapatan lain (sewa, faedah, royalti) tidak akan didenda tetapi digalakkan bayar secara sukarela."
   },
   {
-   "angle": "Video 'emas melantun semula, patut kejar atau tunggu?': terangkan kenapa harga jatuh kemudian naik, beza harga beli dan jual balik, dan beli berperingkat berbanding sekali gus. Tegaskan harga emas boleh terus turun naik, ini bukan nasihat pelaburan, dan jangan guna duit kecemasan.",
+   "id": "bap-rm200-2027",
    "cat": "kewangan",
-   "competition": {
-    "level": "tinggi",
-    "checked": "9 Dis 2026",
-    "note": "Carian 9 Dis masih didominasi video emas Antam Indonesia dan satu Shorts Inggeris 'beli atau tunggu 9–10 Dis'; belum jumpa video BM Malaysia terbaru. Sudut beza harga beli vs jual balik 916 dan kesan keputusan Fed masih kosong."
-   },
-   "faq": [
-    {
-     "a": "Pada 8.33 malam 4 Dis, harga jual MKS di hargaemas.com.my ialah RM510.74 segram (beli balik RM504.05), tanpa upah dan premium kedai; semak harga kedai sebelum beli.",
-     "q": "Harga emas sekarang berapa segram?"
-    },
-    {
-     "a": "Emas dunia turun dari puncak lebih US$5,500 seauns pada Mac ke kira-kira US$3,500–US$3,600, dipengaruhi geopolitik, inflasi dan kadar faedah AS.",
-     "q": "Kenapa harga emas jatuh?"
-    },
-    {
-     "a": "Tiada siapa boleh jamin; peniaga jangka julat US$3,600–US$3,700 seauns hingga hujung tahun dan mungkin pulih tahun depan, tetapi itu hanya pandangan.",
-     "q": "Harga emas akan naik balik ke?"
-    },
-    {
-     "a": "Boleh, peniaga lapor ramai orang muda beli bar kecil 0.2g, 0.5g dan 1g.",
-     "q": "Boleh ke beli emas sikit-sikit?"
-    },
-    {
-     "a": "Tidak digalakkan, kerana harga emas boleh turun naik dan korang mungkin terpaksa jual rugi bila perlukan duit segera.",
-     "q": "Patut ke guna duit simpanan kecemasan beli emas?"
-    }
-   ],
-   "icon": "gold",
-   "id": "harga-emas-turun-beli",
+   "status": "naik",
+   "score": 78,
+   "prev_score": null,
+   "icon": "learn",
+   "deadline": "Sesi persekolahan 2027 bermula 4 Jan 2027; tarikh agihan BAP belum diumumkan",
+   "title": "BAP RM200 2027: ibu bapa kena ambil sendiri di sekolah",
+   "why": "Bantuan Awal Persekolahan (BAP) 2027 dinaikkan daripada RM150 kepada RM200 seorang murid, dengan peruntukan RM1 bilion untuk kira-kira 5.3 juta murid (Belanjawan 2027, Berita RTM). Pada 25 Nov 2026, Perdana Menteri Anwar Ibrahim berkata bantuan itu tidak akan dihantar ke rumah dan ibu bapa perlu datang sendiri ke sekolah untuk mengambilnya supaya boleh berjumpa guru; yang tidak datang mungkin tidak menerimanya (RinggitPlus, 26 Nov). Sesi persekolahan 2027 bermula 4 Jan 2027, tetapi tarikh agihan, dokumen diperlukan dan sama ada wakil boleh mengambil belum diumumkan KPM; eCentral menyatakan tiada had pendapatan dan tiada borang permohonan kerana sekolah menyemak kelayakan ikut rekod murid.",
+   "angle": "Video panduan ibu bapa: siapa layak, kenapa kena datang sendiri, apa yang perlu ditanya kepada sekolah awal (tarikh, wakil, dokumen) dan cara bajet RM200 untuk belanja sekolah. Jelas sebut tarikh agihan belum diumumkan.",
    "ideas": [
-    "Emas Naik Balik Atas RM500/g: Kejar Atau Tunggu?",
-    "Bar Emas 1g: Berbaloi Untuk Pemula?",
-    "Kenapa Harga Emas Jatuh Dari Puncak RM700?",
-    "Harga Beli vs Jual Balik Emas: Jangan Tertipu",
-    "Akaun Emas Bank vs Emas Fizikal: Mana Sesuai?"
+    "BAP RM200 2027: Ibu Bapa Wajib Ambil Sendiri!",
+    "4 Anak Sekolah = RM800? Ini Cara Dapat BAP",
+    "BAP 2027: Siapa Layak & Perlu Isi Borang Ke?",
+    "Tak Boleh Datang Sekolah? Ini Yang Perlu Buat",
+    "Bajet Persekolahan 2027: Guna RM200 Dengan Bijak"
    ],
-   "prev_score": 81,
-   "quiz": [
-    {
-     "a": 2,
-     "o": [
-      "RM350",
-      "RM700",
-      "RM511"
-     ],
-     "q": "Harga jual MKS emas pada malam 4 Dis 2026 sekitar berapa segram?"
-    },
-    {
-     "a": 0,
-     "o": [
-      "Mac 2026",
-      "Ogos 2026",
-      "Disember 2025"
-     ],
-     "q": "Emas dunia capai puncak lebih US$5,500 seauns pada bulan…"
-    },
-    {
-     "a": 2,
-     "o": [
-      "10g dan 20g",
-      "50g ke atas",
-      "0.2g, 0.5g dan 1g"
-     ],
-     "q": "Saiz bar emas yang popular dalam kalangan pembeli muda?"
-    }
-   ],
-   "score": 81,
+   "competition": {
+    "level": "sederhana",
+    "note": "Carian 10 Dis jumpa 2–3 klip berita BM tentang BAP naik ke RM200 dalam Belanjawan 2027, tetapi tiada video panduan ibu bapa tentang syarat ambil sendiri di sekolah. Sudut 'apa perlu buat sebelum 4 Jan' masih kosong.",
+    "checked": "10 Dis 2026"
+   },
    "seo": {
+    "keywords": [
+     "bantuan awal persekolahan 2027",
+     "bap rm200 2027",
+     "tarikh bap 2027",
+     "cara ambil bap di sekolah",
+     "bantuan sekolah 2027"
+    ],
+    "tags": [
+     "bap 2027",
+     "bantuan awal persekolahan",
+     "rm200",
+     "kpm",
+     "belanjawan 2027",
+     "bantuan kerajaan",
+     "ibu bapa",
+     "persekolahan 2027"
+    ],
     "hashtags": [
-     "#HargaEmas",
-     "#Emas916",
-     "#PelaburanEmas",
-     "#TipsKewangan",
+     "#BAP2027",
+     "#BantuanAwalPersekolahan",
+     "#Belanjawan2027",
+     "#IbuBapa",
      "#ImranWafi"
     ],
-    "keywords": [
-     "harga emas hari ini malaysia",
-     "harga emas naik disember 2026",
-     "beli emas 1 gram",
-     "harga emas 916 segram",
-     "patut beli emas sekarang"
-    ],
-    "tags": [
-     "harga emas",
-     "emas 916",
-     "emas 999",
-     "beli emas",
-     "pelaburan emas",
-     "emas fizikal",
-     "akaun emas",
-     "tips kewangan"
-    ],
     "thumbs": [
-     "EMAS NAIK BALIK!",
-     "KEJAR ATAU TUNGGU?",
-     "RM450 KE RM510"
+     "BAP RM200 2027",
+     "WAJIB AMBIL SENDIRI!",
+     "JANGAN TERLEPAS!"
     ]
    },
    "shorts": [
     {
-     "beat": "Tunjuk garis masa ringkas emas 916: sekitar RM700 segram Jan–Feb, RM520–530 masa Raya, kini kira-kira RM450 (The Star). Harga boleh jatuh, jadi beli ikut kemampuan.",
-     "hook": "Ramai kata emas tak pernah rugi. Tahun ni buktikan lain.",
-     "title": "Emas Tak Pernah Turun? Mitos!"
+     "title": "BAP RM200: Kena Datang Sendiri!",
+     "hook": "Tahun depan BAP tak dihantar ke rumah, korang kena pergi sekolah sendiri.",
+     "beat": "Terangkan kenyataan PM 25 Nov: bantuan tidak dihantar ke rumah, ibu bapa ambil di sekolah dan jumpa guru; yang tak datang mungkin terlepas."
     },
     {
-     "beat": "Kira atas skrin: 10g × (RM700 − RM450) = kira-kira RM2,500 susut nilai, guna harga anggaran The Star. Ingatkan untung rugi hanya jadi nyata bila korang jual.",
-     "hook": "Kalau beli 10 gram emas 916 awal tahun, nilainya dah susut banyak.",
-     "title": "RM700 Jadi RM450: Kira Bezanya"
+     "title": "Kira: 3 Anak Sekolah Dapat Berapa?",
+     "hook": "Ada 3 anak sekolah? Ini jumlah BAP 2027 korang.",
+     "beat": "Kira atas skrin: RM200 × 3 = RM600, berbanding RM150 × 3 = RM450 pada 2026. Untuk murid Tahun 1 hingga Tingkatan 5 yang layak."
     },
     {
-     "beat": "Jangan guna duit kecemasan, jangan masuk skim emas yang janji pulangan tetap, dan beli dari peniaga berlesen sambil tanya harga jual balik sebelum bayar.",
-     "hook": "Harga emas turun, tapi jangan beli macam ni.",
-     "title": "3 Silap Beli Emas Masa Harga Jatuh"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Rates.my (3 Dis 2026)",
-     "url": "https://rates.my/gold-prices"
-    },
-    {
-     "name": "hargaemas.com.my (3 Dis 2026, 9.43 malam)",
-     "url": "https://hargaemas.com.my/"
-    },
-    {
-     "name": "The Star (30 Nov 2026)",
-     "url": "https://www.thestar.com.my/news/nation/2026/11/30/gold-price-correction-sparks-renewed-buying-interest"
-    },
-    {
-     "name": "Kosmo (1 Dis 2026)",
-     "url": "https://www.kosmo.com.my/2026/12/01/harga-emas-kembali-menjunam-selepas-naik-tiga-hari/"
-    },
-    {
-     "name": "HRGMS hargaemas.com.my (2 Dis 2026)",
-     "url": "https://hargaemas.com.my/harga-emas-hari-ini-2-12-2026-naik-rm481-21/"
-    },
-    {
-     "name": "hargaemas.com.my (3 Dis 2026)",
-     "url": "https://hargaemas.com.my/harga-emas-hari-ini-3-12-2026-naik-rm490-13/"
-    },
-    {
-     "name": "Bernama (3 Dis 2026)",
-     "url": "https://www.bernama.com/en/news.php?id=2643429"
-    },
-    {
-     "name": "The Star (4 Dis 2026)",
-     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/looming-fed-hike-weighs-on-ringgit"
-    },
-    {
-     "name": "Bernama (4 Dis 2026)",
-     "url": "https://bernama.com/en/news.php?id=2643870"
-    }
-   ],
-   "status": "naik",
-   "title": "Harga emas kembali atas RM500/g: beli atau tunggu?",
-   "why": "The Star (30 Nov 2026) lapor harga emas 916 turun dari kira-kira RM530 ke RM450 segram dalam penurunan terkini, berbanding sekitar RM700 pada Jan–Feb 2026, selepas emas dunia jatuh dari puncak lebih US$5,500 seauns pada Mac; peniaga kata jualan bar kecil 0.2g, 0.5g dan 1g naik semula. Harga kini terus melantun: selepas jatuh pada 1 Dis (Kosmo), harga jual MKS di hargaemas.com.my naik ke RM501.57 segram pada malam 3 Dis dan RM510.74 segram (harga beli balik RM504.05) pada 8.33 malam 4 Dis, belum termasuk upah dan premium kedai. Rates.my (3 Dis) pula catat harga beli 916 di kedai besar sekitar RM565–RM572 segram tetapi harga jual balik hanya RM443.54, jadi beza beli dan jual balik besar; Penasihat Persatuan Tukang Emas jangka emas dunia sekitar US$3,600–US$3,700 seauns hingga hujung tahun, bergantung kadar faedah AS. Niaga hadapan emas Bursa Malaysia ditutup lebih tinggi pada 3 Dis dengan kontrak Disember di US$3,676.60 seauns, selepas emas sempat jatuh bawah US$3,500 akibat tekanan kecairan (Bernama). Minggu ini, keputusan kadar faedah Fed (mesyuarat 8–9 Dis, pasaran jangka kenaikan 25 mata asas) boleh menggerakkan harga emas dan ringgit (The Star, 4 Dis). Bernama (4 Dis) lapor niaga hadapan emas Bursa Malaysia ditutup lebih rendah dengan kontrak Disember di US$3,644.50 seauns, manakala harga fizikal LBMA ditetapkan US$3,765.05 seauns pada 3 Dis."
-  },
-  {
-   "id": "cikgu-ilmu-ai-percuma",
-   "cat": "tutorial",
-   "status": "naik",
-   "score": 80,
-   "prev_score": 80,
-   "icon": "learn",
-   "app": {
-    "name": "Cikgu ILMU",
-    "url": "https://cikguilmu.ai"
-   },
-   "deadline": "Percuma semasa pelancaran; terma benarkan caj untuk sesetengah ciri pada masa depan dengan notis 30 hari",
-   "title": "Cikgu ILMU: AI percuma terangkan kerja sekolah anak (KSSR/KSSM)",
-   "why": "Pada 25 Nov 2026, YTL AI Labs lancar Cikgu ILMU, alat AI percuma untuk bantu ibu bapa ajar anak ikut sukatan KSSR dan KSSM dari Tahun 1 hingga Tingkatan 5, dalam Bahasa Melayu, Inggeris, Cina dan Tamil (NST, Lowyat.NET). Ada empat fungsi: Homework Help (tangkap gambar soalan untuk penerangan langkah demi langkah), panduan belajar boleh cetak, kuiz pantas yang ditanda AI dengan laporan kemajuan, dan flashcard; ia boleh diguna di cikguilmu.ai atau sebagai tab dalam app ILMUchat (masih label BETA), log masuk guna e-mel, MyDigital ID atau akaun Yes. RinggitPlus (30 Nov) ingatkan anak bawah 18 tahun perlu izin ibu bapa, gambar yang dimuat naik boleh digunakan untuk latih AI kecuali ditutup dalam tetapan akaun, dan jawapan AI boleh silap, jadi semak dengan buku teks.",
-   "angle": "Tutorial skrin telefon dari daftar hingga tangkap gambar soalan anak, sesuai untuk cuti sekolah dan persediaan sesi 2027. Tunjuk cara tutup tetapan latihan AI dan kaburkan nama sekolah demi privasi.",
-   "ideas": [
-    "Cara Guna Cikgu ILMU: AI Percuma Ajar Anak",
-    "Snap Soalan, AI Terangkan! Tutorial Cikgu ILMU",
-    "Cikgu ILMU vs ChatGPT: Mana Lagi Sesuai Untuk Anak?",
-    "Tetapan Privasi Wajib Tukar Dalam Cikgu ILMU",
-    "Buat Kuiz & Flashcard Anak Guna AI Percuma"
-   ],
-   "competition": {
-    "level": "tinggi",
-    "note": "Carian YouTube 8 Dis hanya jumpa satu klip berita pelancaran (Bahasa Inggeris); belum nampak tutorial BM langkah demi langkah untuk ibu bapa, jadi sudut tutorial skrin dan tetapan privasi masih kosong.",
-    "checked": "8 Dis 2026"
-   },
-   "seo": {
-    "keywords": [
-     "cikgu ilmu cara guna",
-     "ai percuma kerja sekolah anak",
-     "app ai bantu homework",
-     "ilmuchat cikgu ilmu",
-     "ai kssr kssm percuma"
-    ],
-    "tags": [
-     "cikgu ilmu",
-     "ilmuchat",
-     "ai percuma",
-     "kerja sekolah",
-     "homework anak",
-     "kssr",
-     "kssm",
-     "tutorial app"
-    ],
-    "hashtags": [
-     "#CikguILMU",
-     "#AIPercuma",
-     "#IbuBapa",
-     "#KerjaSekolah",
-     "#TutorialApp"
-    ],
-    "thumbs": [
-     "AI AJAR ANAK PERCUMA",
-     "SNAP SOALAN TERUS FAHAM",
-     "CIKGU AI BM!"
-    ]
-   },
-   "shorts": [
-    {
-     "title": "Snap Soalan, AI Terangkan",
-     "hook": "Anak tanya soalan Matematik dan korang pun tak ingat? Tengok ni.",
-     "beat": "Rakam skrin tangkap gambar soalan dalam Cikgu ILMU dan tunjuk penerangan langkah demi langkah, termasuk butang dengar audio."
-    },
-    {
-     "title": "3 Tetapan Privasi Wajib Buat",
-     "hook": "Sebelum upload kerja sekolah anak ke AI, buat 3 benda ni dulu.",
-     "beat": "Kaburkan nama dan sekolah anak, tutup pilihan guna gambar untuk latih AI dalam tetapan akaun, dan semak jawapan dengan buku teks kerana AI boleh silap."
-    },
-    {
-     "title": "Mitos: AI Ni Berbayar",
-     "hook": "Ramai ingat AI tutor mesti bayar mahal. Yang ni percuma.",
-     "beat": "Fakta: Cikgu ILMU percuma semasa pelancaran, ikut KSSR dan KSSM Tahun 1 hingga Tingkatan 5 dan ada 4 bahasa; terma benarkan caj masa depan dengan notis 30 hari."
+     "title": "3 Benda Tanya Sekolah Sekarang",
+     "hook": "Kerja syif atau duduk jauh? Tanya sekolah 3 benda ni awal.",
+     "beat": "Tarikh agihan, boleh wakil ambil atau tidak, dan dokumen yang perlu dibawa; semuanya belum diumumkan KPM, jadi semak dengan sekolah anak."
     }
    ],
    "faq": [
     {
-     "q": "Cikgu ILMU ni betul-betul percuma ke?",
-     "a": "Ya, ia percuma semasa pelancaran, tetapi terma ILMU membenarkan caj untuk sesetengah ciri pada masa depan dengan notis 30 hari."
+     "q": "BAP 2027 dapat berapa?",
+     "a": "RM200 seorang murid, naik daripada RM150 pada 2026."
     },
     {
-     "q": "Nak guna kat mana, kena download app ke?",
-     "a": "Boleh guna di laman cikguilmu.ai atau sebagai tab dalam app ILMUchat di App Store dan Google Play."
+     "q": "Kena mohon ke?",
+     "a": "Tidak, eCentral menyatakan tiada borang permohonan kerana sekolah menyemak kelayakan ikut rekod murid."
     },
     {
-     "q": "Sesuai untuk anak darjah berapa?",
-     "a": "Ia ikut sukatan KSSR dan KSSM dari Tahun 1 hingga Tingkatan 5."
+     "q": "Bila BAP 2027 dibayar?",
+     "a": "Tarikh agihan belum diumumkan KPM; sesi persekolahan 2027 bermula 4 Jan 2027."
     },
     {
-     "q": "Boleh guna Bahasa Melayu tak?",
-     "a": "Boleh, ia menyokong Bahasa Melayu, Inggeris, Cina dan Tamil."
+     "q": "Duit masuk akaun bank ke?",
+     "a": "Tidak, PM berkata bantuan tidak dihantar ke rumah dan ibu bapa perlu mengambilnya sendiri di sekolah."
     },
     {
-     "q": "Selamat ke upload gambar kerja sekolah anak?",
-     "a": "Gambar boleh digunakan untuk latih AI kecuali ditutup dalam tetapan akaun, jadi kaburkan nama dan sekolah anak sebelum muat naik."
+     "q": "Kalau tak boleh datang, boleh suruh orang lain ambil?",
+     "a": "Belum diumumkan secara rasmi, jadi tanya pihak sekolah lebih awal."
     }
    ],
    "quiz": [
     {
-     "q": "Syarikat mana lancarkan Cikgu ILMU?",
+     "q": "Berapa BAP 2027 seorang murid?",
      "o": [
-      "Maybank",
-      "YTL AI Labs",
-      "Telekom Malaysia"
+      "RM150",
+      "RM200",
+      "RM250"
      ],
      "a": 1
     },
     {
-     "q": "Cikgu ILMU ikut sukatan apa?",
+     "q": "Sesi persekolahan 2027 bermula bila?",
      "o": [
-      "KSSR dan KSSM",
-      "IGCSE sahaja",
-      "Matrikulasi"
+      "4 Jan 2027",
+      "11 Jan 2027",
+      "1 Feb 2027"
      ],
      "a": 0
     },
     {
-     "q": "Berapa bahasa disokong Cikgu ILMU?",
+     "q": "Bagaimana BAP 2027 diterima?",
      "o": [
-      "2",
-      "3",
-      "4"
+      "Masuk akaun bank automatik",
+      "Dihantar ke rumah",
+      "Ibu bapa ambil di sekolah"
      ],
      "a": 2
     }
    ],
    "sources": [
     {
-     "name": "NST (25 Nov 2026)",
-     "url": "https://www.nst.com.my/amp/business/corporate/2026/11/1585552/ytl-ai-labs-launches-free-ai-learning-app-malaysian-parents"
+     "name": "RinggitPlus (26 Nov 2026)",
+     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/ibu-bapa-yang-tidak-datang-ke-sekolah-mungkin-terlepas-bap-rm200.html"
     },
     {
-     "name": "Lowyat.NET (25 Nov 2026)",
-     "url": "https://www.lowyat.net/2026/410430/ytl-ai-labs-launches-cikgu-ilmu/"
+     "name": "Berita RTM: BAP naik kepada RM200",
+     "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/bap-naik-kepada-rm200-manfaat-5-3-juta-murid/"
     },
     {
-     "name": "RinggitPlus BM (30 Nov 2026)",
-     "url": "https://ringgitplus.com/ms/blog/ringgitplus/cikgu-ilmu-boleh-terangkan-kerja-sekolah-anak-secara-percuma.html"
+     "name": "eCentral.my: BAP 2027",
+     "url": "https://ecentral.my/bap-2027/"
     }
    ]
   },
   {
-   "id": "jualan-1212-baucar-bank",
-   "cat": "kewangan",
-   "status": "naik",
-   "score": 82,
-   "prev_score": 80,
-   "icon": "cart",
+   "angle": "Video tenang dan praktikal: apa yang berlaku (gangguan + rancangan jual pegangan BigPay), apa yang masih boleh guna, cara minta keluarkan wang secara rasmi, dan amaran scammer yang menyamar 'support BigPay'. Ingatkan jangan simpan semua duit dalam satu e-wallet dan jangan panik ikut khabar angin.",
    "app": {
-    "name": "Shopee",
-    "url": "https://shopee.com.my"
+    "name": "BigPay"
    },
-   "deadline": "Jualan 12.12 pada Sabtu 12 Dis; baucar BSN: RM20 (1–13 Dis), RM5 (11–13 Dis), RM15 (14–31 Dis)",
-   "title": "Jualan 12.12: susun baucar bank & e-wallet supaya betul-betul jimat",
-   "why": "Jualan 12.12 jatuh pada Sabtu 12 Dis 2026 dan bank sudah keluarkan baucar: pemegang kad kredit BSN boleh guna baucar Shopee RM20 (belanja minimum RM150, 1–13 Dis), RM5 yang boleh disusun (minimum RM280, 11–13 Dis) dan RM15 (minimum RM150, 14–31 Dis), setiap satu terhad 100 tebusan ikut siapa cepat dan hanya dalam app Shopee untuk produk terpilih (laman BSN). Pada 7 Dis 2026, Lowyat.NET lapor Samsung Wallet di Malaysia mula sokong bayaran QR ShopeePay secara berperingkat, dengan Shopee Coins untuk pembelian layak. Musim jualan ini bertembung dengan belanja cuti sekolah dan hujung tahun, jadi ramai cari cara gabung baucar bank dan e-wallet tanpa terlebih belanja.",
-   "angle": "Tutorial skrin telefon: cara kumpul dan susun baucar bank + Shopee untuk 12.12, kira harga akhir sebenar di halaman bayaran, dan senarai semak 'perlu ke beli ni' supaya korang tak terlebih belanja hujung tahun.",
-   "ideas": [
-    "Cara Susun Baucar 12.12 Supaya Jimat Maksimum",
-    "Baucar Bank Shopee 12.12: Kad Mana Berbaloi?",
-    "Jangan Tertipu Diskaun 12.12: Kira Harga Sebenar",
-    "Bayar Guna ShopeePay Dalam Samsung Wallet",
-    "Senarai Semak Sebelum Checkout 12.12"
-   ],
+   "cat": "kewangan",
    "competition": {
     "level": "tinggi",
-    "checked": "9 Dis 2026",
-    "note": "Carian 9 Dis kebanyakannya video Shopee 12.12 Indonesia (flash sale Rp12) dan satu video promosi Jualan Hari Jadi dalam BM. Sudut tutorial susun baucar bank Malaysia dan kira harga akhir masih kosong."
+    "note": "Carian 10 Dis hanya jumpa satu Shorts Bahasa Inggeris tentang gangguan BigPay dan tutorial lama cara reload/withdraw; tiada video BM terkini terangkan gangguan dan langkah selamat. Sudut 'apa nak buat sekarang' masih kosong.",
+    "checked": "10 Dis 2026"
    },
+   "deadline": "Tiada tarikh pemulihan lagi (kemas kini 7 Dis 2026, 4.26 petang)",
+   "faq": [
+    {
+     "a": "BigPay sekat sementara top-up dompet termasuk DuitNow masuk sambil membaiki masalah pada saluran top-up (Lowyat.NET, 2 Dis).",
+     "q": "Kenapa BigPay tak boleh top-up sekarang?"
+    },
+    {
+     "a": "BigPay kata dana sedia ada termasuk dalam Stash kekal selamat, walaupun pengeluaran Stash lambat.",
+     "q": "Duit dalam BigPay dengan Stash selamat ke?"
+    },
+    {
+     "a": "Ya, BigPay kata akses akaun dan belanja guna kad tidak terjejas.",
+     "q": "Kad BigPay masih boleh guna untuk belanja?"
+    },
+    {
+     "a": "Pastikan butiran akaun bank dalam app sudah disahkan kerana pengeluaran hanya diproses untuk akaun yang disahkan, kemudian e-mel support.my@bigpayme.com.",
+     "q": "Macam mana nak keluarkan duit kalau perlu segera?"
+    },
+    {
+     "a": "Belum diumumkan; setakat petang 7 Dis gangguan top-up masih berterusan dan BigPay hanya kata akan maklumkan secepat mungkin (Lowyat.NET).",
+     "q": "Bila BigPay pulih sepenuhnya?"
+    }
+   ],
+   "icon": "card",
+   "id": "bigpay-gangguan-topup-stash",
+   "ideas": [
+    "BigPay Bermasalah: Duit Korang Selamat Ke?",
+    "Cara Keluarkan Duit Dari Stash BigPay Sekarang",
+    "BNM Campur Tangan Isu BigPay: Apa Maksudnya?",
+    "Amaran: Scammer Menyamar Support BigPay",
+    "Jangan Simpan Semua Duit Dalam Satu E-Wallet"
+   ],
+   "prev_score": 79,
+   "quiz": [
+    {
+     "a": 0,
+     "o": [
+      "Top-up dompet",
+      "Belanja guna kad",
+      "Log masuk akaun"
+     ],
+     "q": "Ciri BigPay mana yang disekat sementara?"
+    },
+    {
+     "a": 2,
+     "o": [
+      "@gmail.com",
+      "@bigpay-support.com",
+      "@bigpayme.com"
+     ],
+     "q": "E-mel rasmi BigPay mesti berakhir dengan…"
+    },
+    {
+     "a": 1,
+     "o": [
+      "Dibatalkan terus",
+      "Lambat kerana permintaan tinggi",
+      "Kena caj 10%"
+     ],
+     "q": "Apa jadi pada pengeluaran dari Stash?"
+    }
+   ],
+   "score": 77,
    "seo": {
-    "keywords": [
-     "baucar shopee 12.12 2026",
-     "baucar bank shopee disember",
-     "cara guna baucar shopee",
-     "jualan 12.12 malaysia",
-     "samsung wallet shopeepay"
-    ],
-    "tags": [
-     "shopee 12.12",
-     "baucar shopee",
-     "jualan 12.12",
-     "tips belanja",
-     "shopeepay",
-     "baucar bank",
-     "jimat duit",
-     "belanja online"
-    ],
     "hashtags": [
-     "#Shopee1212",
-     "#BaucarShopee",
-     "#TipsBelanja",
-     "#JimatDuit",
+     "#BigPay",
+     "#EWallet",
+     "#DuitNow",
+     "#TipsKewangan",
      "#ImranWafi"
     ],
+    "keywords": [
+     "bigpay tak boleh top up",
+     "bigpay stash tak boleh keluar",
+     "bigpay masalah 2026",
+     "cara keluarkan duit bigpay",
+     "bigpay selamat ke"
+    ],
+    "tags": [
+     "bigpay",
+     "bigpay stash",
+     "bigpay top up",
+     "e-wallet malaysia",
+     "duitnow",
+     "masalah bigpay",
+     "tips kewangan",
+     "imran wafi"
+    ],
     "thumbs": [
-     "BAUCAR 12.12 TERSOROK!",
-     "JANGAN CHECKOUT DULU!",
-     "SUSUN BAUCAR BETUL"
+     "BIGPAY BERMASALAH!",
+     "DUIT SELAMAT KE?",
+     "STASH TAK KELUAR?"
     ]
    },
    "shorts": [
     {
-     "title": "3 Baucar BSN Shopee Bulan Ni",
-     "hook": "Pakai kad kredit BSN? Ada tiga baucar Shopee bulan ni yang ramai tak perasan.",
-     "beat": "Senarai atas skrin: RM20 (min RM150, 1–13 Dis), RM5 boleh susun (min RM280, 11–13 Dis), RM15 (min RM150, 14–31 Dis); setiap satu terhad 100 tebusan."
+     "beat": "Mitos vs fakta: BigPay kata dana termasuk Stash kekal selamat dan kad masih boleh guna, cuma top-up dan pengeluaran Stash terganggu (Lowyat.NET, 2 Dis).",
+     "hook": "Ramai panik BigPay tak boleh top-up. Duit korang hilang ke?",
+     "title": "BigPay Down: Duit Hilang? Fakta!"
     },
     {
-     "title": "Kira Harga Akhir Sebelum Checkout",
-     "hook": "Diskaun nampak besar, tapi harga akhir korang bayar berapa sebenarnya?",
-     "beat": "Tunjuk cara banding harga sebelum dan selepas baucar di halaman bayaran, dan semak syarat belanja minimum supaya tak tambah barang semata-mata nak cukup syarat."
+     "beat": "Tunjuk skrin e-mel ke support.my@bigpayme.com dan pantau saluran rasmi BigPay; terangkan tiada tarikh pemulihan penuh lagi.",
+     "hook": "Nak keluarkan duit dari BigPay sekarang? Ini saluran rasmi.",
+     "title": "Cara Minta Keluar Duit BigPay"
     },
     {
-     "title": "ShopeePay Dalam Samsung Wallet",
-     "hook": "Telefon Samsung korang kini boleh bayar QR ShopeePay terus dari Samsung Wallet.",
-     "beat": "Tutorial pantas: buka Samsung Wallet, menu All > QR payments, pilih ShopeePay dan sahkan akaun; ciri ini dilancar berperingkat, jadi mungkin belum keluar untuk semua."
+     "beat": "BigPay pesan hanya percaya e-mel berakhir @bigpayme.com dan media sosial rasmi; jangan beri OTP atau kata laluan kepada sesiapa yang tawar 'bantu keluarkan duit'.",
+     "hook": "Bila app bermasalah, scammer pun mula muncul.",
+     "title": "Awas Support BigPay Palsu!"
+    }
+   ],
+   "sources": [
+    {
+     "name": "NST (7 Dis 2026)",
+     "url": "https://www.nst.com.my/amp/business/corporate/2026/12/1594365/bank-negara-reiterates-directive-bigpay-resolve-customers-fund"
+    },
+    {
+     "name": "Lowyat.NET (7 Dis 2026)",
+     "url": "https://www.lowyat.net/2026/411019/bigpay-service-disruption-ongoing/"
+    },
+    {
+     "name": "Berita Harian (Dis 2026)",
+     "url": "https://www.bharian.com.my/bisnes/lain-lain/2026/12/1742429/bnm-arah-bigpay-jelaskan-punca-gangguan-perkhidmatan-percepat"
+    },
+    {
+     "name": "Malaysian Review (4 Dis 2026)",
+     "url": "https://www.malaysianreview.com/tech/bigpay-disruption/"
+    },
+    {
+     "name": "Fintech News Malaysia (4 Dis 2026)",
+     "url": "https://fintechnews.my/62814/payments-remittance-malaysia/bigpay-disruption-bnm/"
+    },
+    {
+     "name": "Fintech News Malaysia (3 Dis 2026)",
+     "url": "https://fintechnews.my/62773/e-wallets-malaysia/bigpay-disruption/"
+    },
+    {
+     "name": "NST (Dis 2026): BNM arah BigPay jelaskan gangguan",
+     "url": "https://www.nst.com.my/business/corporate/2026/12/1591421/bank-negara-orders-bigpay-explain-service-disruptions-expedite"
+    },
+    {
+     "name": "Lowyat.NET (2 Dis 2026)",
+     "url": "https://www.lowyat.net/2026/410723/bigpay-wallet-top-up-withdrawal-issues/"
+    },
+    {
+     "name": "The Star (2 Dis 2026)",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/02/airasia-co-founder-fernandes-faces-fresh-trouble-at-fintech-arm"
+    },
+    {
+     "name": "NST (1 Dis 2026)",
+     "url": "https://www.nst.com.my/news/nation/2026/12/1590443/bigpay-users-fume-over-fund-access-transaction-problems"
+    },
+    {
+     "name": "Business Today (2 Dis 2026)",
+     "url": "https://www.businesstoday.com.my/2026/12/02/tony-fernandes-bigpay-suffers-days-of-service-disruption/"
+    },
+    {
+     "name": "Bloomberg (2 Dis 2026)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/airasia-co-founder-fernandes-faces-fresh-trouble-at-fintech-arm"
+    },
+    {
+     "name": "New Fortune Times (2 Dis 2026)",
+     "url": "https://www.newfortunetimes.com/bigpay-service-disruptions-hit-customers-as-capital-a-unit-seeks-stake-sale/"
+    },
+    {
+     "name": "The Edge (Dis 2026)",
+     "url": "https://theedgemalaysia.com/node/828215"
+    },
+    {
+     "name": "ecentral.my – Senarai bantuan & pengumuman minggu ini (7 Dis 2026)",
+     "url": "https://ecentral.my/senarai-bantuan-kerajaan-pengumuman-minggu-ini-7-dis-2026/"
+    }
+   ],
+   "status": "naik",
+   "title": "BigPay sekat top-up & pengeluaran Stash lambat: apa nak buat",
+   "why": "BigPay mengesahkan sejak 1 Dis 2026 bahawa top-up dompet dan pindahan DuitNow masuk disekat sementara dan pengeluaran Stash lambat, dan kemas kini Lowyat.NET (7 Dis, 4.26 petang) menyatakan gangguan masih berterusan tanpa tarikh pemulihan; BigPay mohon maaf kerana jumlah permintaan yang luar biasa tinggi melambatkan respons, dan menegaskan dana pengguna kekal dilindungi. Bayaran DuitNow QR, pindahan antarabangsa, bayar bil, belanja guna kad BigPay dan MovePay dalam app AirAsia MOVE masih berfungsi, manakala BNM sudah mengarahkan BigPay menjelaskan punca gangguan dan mempercepat pemulihan (Fintech News Malaysia, 4 Dis). NST (2 Dis) lapor BigPay ada kira-kira 1.7 juta pengguna aktif pada suku kedua 2026 dan Capital A mendahulukan RM9.82 juta kepadanya antara Julai dan September ketika pegangan BigPay dirancang untuk dijual; pengeluaran Stash dipohon melalui e-mel support.my@bigpayme.com dengan butiran bank untuk pengesahan (ecentral.my, 7 Dis). Pada malam 7 Dis, BNM sekali lagi mengarahkan BigPay menyelesaikan masalah pindahan dan pengeluaran dana, berkata ia memantau proses permohonan pengeluaran dan akan ambil tindakan penyeliaan serta penguatkuasaan jika institusi gagal patuhi keperluan (NST/Bernama, 7 Dis). Sehingga pagi 10 Dis, tiada kenyataan pemulihan penuh ditemui; pengguna yang perlukan dana segera disaran guna saluran yang masih berfungsi atau mohon pengeluaran Stash melalui e-mel."
+  },
+  {
+   "id": "sjkp-rumah-pekerja-gig",
+   "cat": "kewangan",
+   "status": "naik",
+   "score": 77,
+   "prev_score": null,
+   "icon": "salary",
+   "title": "Tiada slip gaji? Pekerja gig boleh mohon pinjaman rumah SJKP hingga RM500k",
+   "why": "RinggitPlus (9 Dis 2026) terangkan Skim Jaminan Kredit Perumahan (SJKP) di bawah MOF membolehkan pekerja gig, rider, freelancer dan peniaga kecil tanpa slip gaji memohon pembiayaan rumah pertama sehingga RM500,000 (SJKP Madani sehingga RM360,000) tanpa wang pendahuluan dan tempoh sehingga 35 tahun, dengan penyata bank 6 bulan, borang cukai, rekod KWSP atau lesen perniagaan sebagai bukti pendapatan. Syaratnya warganegara 18 tahun ke atas, pendapatan bulanan pemohon utama tidak melebihi RM11,000 dan jumlah bayaran hutang termasuk pinjaman baharu tidak melebihi 65% pendapatan kasar; permohonan dibuat melalui bank yang menyertai. Pada 7 Dis, Timbalan Menteri Aiman Athirah Sabu berkata KPKT sedang mengkaji penilaian kelayakan guna rekod pendapatan gig, transaksi e-wallet dan jualan e-dagang, tetapi ia masih cadangan tanpa tarikh; Belanjawan 2027 memperuntukkan jaminan SJKP sehingga RM20 bilion untuk 80,000 pembeli rumah pertama.",
+   "angle": "Tutorial 'beli rumah tanpa slip gaji': senarai dokumen bukti pendapatan, kira had 65% hutang dengan contoh, dan langkah mohon melalui bank. Ingatkan kelulusan tetap ikut penilaian bank, dan kos tambahan yang dibiayai (guaman, insurans, perabot) menambah jumlah bayaran balik.",
+   "ideas": [
+    "Tiada Slip Gaji? Cara Mohon Rumah Pertama SJKP",
+    "Rider & Freelancer Boleh Beli Rumah? Ini Syaratnya",
+    "SJKP vs SJKP Madani: Beza RM500k & RM360k",
+    "Kira Had Hutang 65%: Korang Layak Loan Rumah?",
+    "5 Dokumen Ganti Slip Gaji Untuk Loan Rumah"
+   ],
+   "competition": {
+    "level": "sederhana",
+    "note": "Carian 10 Dis jumpa beberapa klip BM 'tiada kerja tetap boleh buat pinjaman SJKP' dan podcast tiada slip gaji, tetapi kebanyakannya berita ringkas atau video lama. Sudut tutorial dokumen + kira had 65% masih terbuka.",
+    "checked": "10 Dis 2026"
+   },
+   "seo": {
+    "keywords": [
+     "sjkp pinjaman rumah",
+     "pinjaman rumah tanpa slip gaji",
+     "sjkp madani syarat",
+     "pekerja gig beli rumah",
+     "rumah pertama tanpa deposit"
+    ],
+    "tags": [
+     "sjkp",
+     "sjkp madani",
+     "pinjaman rumah",
+     "rumah pertama",
+     "pekerja gig",
+     "freelancer",
+     "tiada slip gaji",
+     "tips kewangan"
+    ],
+    "hashtags": [
+     "#SJKP",
+     "#RumahPertama",
+     "#PekerjaGig",
+     "#TipsKewangan",
+     "#ImranWafi"
+    ],
+    "thumbs": [
+     "TIADA SLIP GAJI?",
+     "BOLEH BELI RUMAH!",
+     "SEHINGGA RM500K"
+    ]
+   },
+   "shorts": [
+    {
+     "title": "Rider Boleh Beli Rumah? Boleh!",
+     "hook": "Kerja rider, tiada slip gaji, tapi nak rumah sendiri? Dengar ni.",
+     "beat": "Terangkan SJKP: jaminan kerajaan untuk pinjaman rumah pertama sehingga RM500,000 tanpa deposit, guna penyata bank 6 bulan atau rekod KWSP sebagai bukti pendapatan."
+    },
+    {
+     "title": "Kira Had 65%: Korang Layak Tak?",
+     "hook": "Bank tengok satu nombor ni sebelum lulus pinjaman rumah.",
+     "beat": "Contoh: pendapatan kasar RM4,000 × 65% = RM2,600, iaitu jumlah maksimum semua bayaran hutang sebulan termasuk pinjaman rumah baharu."
+    },
+    {
+     "title": "Mitos: e-Wallet Dah Boleh Jadi Bukti Gaji",
+     "hook": "Ada yang kata transaksi e-wallet dah boleh guna untuk loan rumah.",
+     "beat": "Fakta: KPKT baru mengkaji guna rekod e-wallet dan e-dagang (7 Dis) dan ia belum diterima; buat masa ini guna penyata bank, borang cukai atau rekod KWSP."
     }
    ],
    "faq": [
     {
-     "q": "Bila jualan 12.12 tahun ni?",
-     "a": "Jualan 12.12 jatuh pada Sabtu 12 Disember 2026, tetapi sesetengah baucar bank seperti BSN sudah boleh digunakan sejak 1 Disember."
+     "q": "SJKP ni apa sebenarnya?",
+     "a": "Skim jaminan kredit di bawah MOF yang menjamin pinjaman bank untuk rumah pertama, terutama bagi yang tiada pendapatan tetap."
     },
     {
-     "q": "Baucar BSN boleh guna kat Shopee web ke?",
-     "a": "Tidak, menurut laman BSN baucar ini hanya untuk app Shopee dan produk terpilih."
+     "q": "Berapa maksimum boleh pinjam?",
+     "a": "Sehingga RM500,000 untuk SJKP dan RM360,000 untuk SJKP Madani, tertakluk penilaian bank dan nilai rumah."
     },
     {
-     "q": "Boleh guna baucar BSN banyak kali?",
-     "a": "Tidak, setiap baucar hanya sekali bagi setiap pemegang kad dan terhad 100 tebusan ikut siapa cepat."
+     "q": "Tiada slip gaji, nak guna dokumen apa?",
+     "a": "Penyata bank 6 bulan, borang cukai, rekod KWSP, lesen perniagaan atau surat pengesahan pendapatan."
     },
     {
-     "q": "Kenapa Samsung Wallet aku takde pilihan ShopeePay?",
-     "a": "Lowyat.NET lapor ciri ini dilancarkan secara berperingkat, jadi ia mungkin belum sampai ke semua pengguna."
+     "q": "Gaji berapa baru layak?",
+     "a": "Pendapatan bulanan pemohon utama tidak melebihi RM11,000 dan jumlah bayaran hutang tidak lebih 65% pendapatan kasar."
     },
     {
-     "q": "Macam mana nak elak terlebih belanja masa 12.12?",
-     "a": "Senaraikan barang yang memang perlu dulu, kira harga akhir selepas baucar, dan jangan tambah barang semata-mata untuk cukupkan belanja minimum."
+     "q": "Boleh guna rekod e-wallet sekarang?",
+     "a": "Belum; KPKT masih mengkaji cadangan itu dan tiada tarikh pelaksanaan diumumkan."
     }
    ],
    "quiz": [
     {
-     "q": "Baucar BSN Shopee RM20 perlukan belanja minimum berapa?",
+     "q": "Had pinjaman maksimum SJKP?",
      "o": [
-      "RM100",
-      "RM150",
-      "RM280"
+      "RM300,000",
+      "RM500,000",
+      "RM1 juta"
      ],
      "a": 1
     },
     {
-     "q": "12 Disember 2026 jatuh pada hari apa?",
+     "q": "Had pendapatan bulanan pemohon utama SJKP?",
      "o": [
-      "Sabtu",
-      "Jumaat",
-      "Ahad"
+      "RM11,000",
+      "RM5,000",
+      "RM20,000"
      ],
      "a": 0
     },
     {
-     "q": "Dalam Samsung Wallet, bayaran ShopeePay QR ada di menu mana?",
+     "q": "Tempoh bayaran balik maksimum SJKP?",
      "o": [
-      "Settings",
-      "Rewards",
-      "All > QR payments"
+      "25 tahun",
+      "30 tahun",
+      "35 tahun"
      ],
      "a": 2
     }
    ],
    "sources": [
     {
-     "name": "BSN – Promosi Shopee 12.12 (Dis 2026)",
-     "url": "https://www.bsn.com.my/page/Shopee1212"
-    },
-    {
-     "name": "Lowyat.NET (7 Dis 2026)",
-     "url": "https://www.lowyat.net/2026/410972/samsung-wallet-malaysia-shopeepay-qr/"
+     "name": "RinggitPlus (9 Dis 2026)",
+     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/tiada-slip-gaji-pekerja-gig-boleh-mohon-pembiayaan-rumah-sehingga-rm500000.html"
     }
    ]
   },
   {
    "id": "elaun-pasca-cuti-bersalin-perkeso",
    "cat": "kewangan",
-   "status": "naik",
-   "score": 79,
+   "status": "stabil",
+   "score": 76,
    "icon": "aid",
    "app": {
     "name": "PERKESO",
@@ -2548,499 +3024,9 @@
     }
    ],
    "prev_score": 79
-  },
-  {
-   "angle": "Video tenang dan praktikal: apa yang berlaku (gangguan + rancangan jual pegangan BigPay), apa yang masih boleh guna, cara minta keluarkan wang secara rasmi, dan amaran scammer yang menyamar 'support BigPay'. Ingatkan jangan simpan semua duit dalam satu e-wallet dan jangan panik ikut khabar angin.",
-   "app": {
-    "name": "BigPay"
-   },
-   "cat": "kewangan",
-   "competition": {
-    "checked": "6 Dis 2026",
-    "level": "tinggi",
-    "note": "Carian 6 Dis hanya jumpa tutorial lama cara reload dan withdraw BigPay; tiada video BM terkini terangkan gangguan dan langkah selamat. Sudut 'apa nak buat sekarang' masih kosong."
-   },
-   "deadline": "Tiada tarikh pemulihan lagi (kemas kini 7 Dis 2026, 4.26 petang)",
-   "faq": [
-    {
-     "a": "BigPay sekat sementara top-up dompet termasuk DuitNow masuk sambil membaiki masalah pada saluran top-up (Lowyat.NET, 2 Dis).",
-     "q": "Kenapa BigPay tak boleh top-up sekarang?"
-    },
-    {
-     "a": "BigPay kata dana sedia ada termasuk dalam Stash kekal selamat, walaupun pengeluaran Stash lambat.",
-     "q": "Duit dalam BigPay dengan Stash selamat ke?"
-    },
-    {
-     "a": "Ya, BigPay kata akses akaun dan belanja guna kad tidak terjejas.",
-     "q": "Kad BigPay masih boleh guna untuk belanja?"
-    },
-    {
-     "a": "Pastikan butiran akaun bank dalam app sudah disahkan kerana pengeluaran hanya diproses untuk akaun yang disahkan, kemudian e-mel support.my@bigpayme.com.",
-     "q": "Macam mana nak keluarkan duit kalau perlu segera?"
-    },
-    {
-     "a": "Belum diumumkan; setakat petang 7 Dis gangguan top-up masih berterusan dan BigPay hanya kata akan maklumkan secepat mungkin (Lowyat.NET).",
-     "q": "Bila BigPay pulih sepenuhnya?"
-    }
-   ],
-   "icon": "card",
-   "id": "bigpay-gangguan-topup-stash",
-   "ideas": [
-    "BigPay Bermasalah: Duit Korang Selamat Ke?",
-    "Cara Keluarkan Duit Dari Stash BigPay Sekarang",
-    "BNM Campur Tangan Isu BigPay: Apa Maksudnya?",
-    "Amaran: Scammer Menyamar Support BigPay",
-    "Jangan Simpan Semua Duit Dalam Satu E-Wallet"
-   ],
-   "prev_score": 79,
-   "quiz": [
-    {
-     "a": 0,
-     "o": [
-      "Top-up dompet",
-      "Belanja guna kad",
-      "Log masuk akaun"
-     ],
-     "q": "Ciri BigPay mana yang disekat sementara?"
-    },
-    {
-     "a": 2,
-     "o": [
-      "@gmail.com",
-      "@bigpay-support.com",
-      "@bigpayme.com"
-     ],
-     "q": "E-mel rasmi BigPay mesti berakhir dengan…"
-    },
-    {
-     "a": 1,
-     "o": [
-      "Dibatalkan terus",
-      "Lambat kerana permintaan tinggi",
-      "Kena caj 10%"
-     ],
-     "q": "Apa jadi pada pengeluaran dari Stash?"
-    }
-   ],
-   "score": 79,
-   "seo": {
-    "hashtags": [
-     "#BigPay",
-     "#EWallet",
-     "#DuitNow",
-     "#TipsKewangan",
-     "#ImranWafi"
-    ],
-    "keywords": [
-     "bigpay tak boleh top up",
-     "bigpay stash tak boleh keluar",
-     "bigpay masalah 2026",
-     "cara keluarkan duit bigpay",
-     "bigpay selamat ke"
-    ],
-    "tags": [
-     "bigpay",
-     "bigpay stash",
-     "bigpay top up",
-     "e-wallet malaysia",
-     "duitnow",
-     "masalah bigpay",
-     "tips kewangan",
-     "imran wafi"
-    ],
-    "thumbs": [
-     "BIGPAY BERMASALAH!",
-     "DUIT SELAMAT KE?",
-     "STASH TAK KELUAR?"
-    ]
-   },
-   "shorts": [
-    {
-     "beat": "Mitos vs fakta: BigPay kata dana termasuk Stash kekal selamat dan kad masih boleh guna, cuma top-up dan pengeluaran Stash terganggu (Lowyat.NET, 2 Dis).",
-     "hook": "Ramai panik BigPay tak boleh top-up. Duit korang hilang ke?",
-     "title": "BigPay Down: Duit Hilang? Fakta!"
-    },
-    {
-     "beat": "Tunjuk skrin e-mel ke support.my@bigpayme.com dan pantau saluran rasmi BigPay; terangkan tiada tarikh pemulihan penuh lagi.",
-     "hook": "Nak keluarkan duit dari BigPay sekarang? Ini saluran rasmi.",
-     "title": "Cara Minta Keluar Duit BigPay"
-    },
-    {
-     "beat": "BigPay pesan hanya percaya e-mel berakhir @bigpayme.com dan media sosial rasmi; jangan beri OTP atau kata laluan kepada sesiapa yang tawar 'bantu keluarkan duit'.",
-     "hook": "Bila app bermasalah, scammer pun mula muncul.",
-     "title": "Awas Support BigPay Palsu!"
-    }
-   ],
-   "sources": [
-    {
-     "name": "NST (7 Dis 2026)",
-     "url": "https://www.nst.com.my/amp/business/corporate/2026/12/1594365/bank-negara-reiterates-directive-bigpay-resolve-customers-fund"
-    },
-    {
-     "name": "Lowyat.NET (7 Dis 2026)",
-     "url": "https://www.lowyat.net/2026/411019/bigpay-service-disruption-ongoing/"
-    },
-    {
-     "name": "Berita Harian (Dis 2026)",
-     "url": "https://www.bharian.com.my/bisnes/lain-lain/2026/12/1742429/bnm-arah-bigpay-jelaskan-punca-gangguan-perkhidmatan-percepat"
-    },
-    {
-     "name": "Malaysian Review (4 Dis 2026)",
-     "url": "https://www.malaysianreview.com/tech/bigpay-disruption/"
-    },
-    {
-     "name": "Fintech News Malaysia (4 Dis 2026)",
-     "url": "https://fintechnews.my/62814/payments-remittance-malaysia/bigpay-disruption-bnm/"
-    },
-    {
-     "name": "Fintech News Malaysia (3 Dis 2026)",
-     "url": "https://fintechnews.my/62773/e-wallets-malaysia/bigpay-disruption/"
-    },
-    {
-     "name": "NST (Dis 2026): BNM arah BigPay jelaskan gangguan",
-     "url": "https://www.nst.com.my/business/corporate/2026/12/1591421/bank-negara-orders-bigpay-explain-service-disruptions-expedite"
-    },
-    {
-     "name": "Lowyat.NET (2 Dis 2026)",
-     "url": "https://www.lowyat.net/2026/410723/bigpay-wallet-top-up-withdrawal-issues/"
-    },
-    {
-     "name": "The Star (2 Dis 2026)",
-     "url": "https://www.thestar.com.my/business/business-news/2026/12/02/airasia-co-founder-fernandes-faces-fresh-trouble-at-fintech-arm"
-    },
-    {
-     "name": "NST (1 Dis 2026)",
-     "url": "https://www.nst.com.my/news/nation/2026/12/1590443/bigpay-users-fume-over-fund-access-transaction-problems"
-    },
-    {
-     "name": "Business Today (2 Dis 2026)",
-     "url": "https://www.businesstoday.com.my/2026/12/02/tony-fernandes-bigpay-suffers-days-of-service-disruption/"
-    },
-    {
-     "name": "Bloomberg (2 Dis 2026)",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-02/airasia-co-founder-fernandes-faces-fresh-trouble-at-fintech-arm"
-    },
-    {
-     "name": "New Fortune Times (2 Dis 2026)",
-     "url": "https://www.newfortunetimes.com/bigpay-service-disruptions-hit-customers-as-capital-a-unit-seeks-stake-sale/"
-    },
-    {
-     "name": "The Edge (Dis 2026)",
-     "url": "https://theedgemalaysia.com/node/828215"
-    },
-    {
-     "name": "ecentral.my – Senarai bantuan & pengumuman minggu ini (7 Dis 2026)",
-     "url": "https://ecentral.my/senarai-bantuan-kerajaan-pengumuman-minggu-ini-7-dis-2026/"
-    }
-   ],
-   "status": "naik",
-   "title": "BigPay sekat top-up & pengeluaran Stash lambat: apa nak buat",
-   "why": "BigPay mengesahkan sejak 1 Dis 2026 bahawa top-up dompet dan pindahan DuitNow masuk disekat sementara dan pengeluaran Stash lambat, dan kemas kini Lowyat.NET (7 Dis, 4.26 petang) menyatakan gangguan masih berterusan tanpa tarikh pemulihan; BigPay mohon maaf kerana jumlah permintaan yang luar biasa tinggi melambatkan respons, dan menegaskan dana pengguna kekal dilindungi. Bayaran DuitNow QR, pindahan antarabangsa, bayar bil, belanja guna kad BigPay dan MovePay dalam app AirAsia MOVE masih berfungsi, manakala BNM sudah mengarahkan BigPay menjelaskan punca gangguan dan mempercepat pemulihan (Fintech News Malaysia, 4 Dis). NST (2 Dis) lapor BigPay ada kira-kira 1.7 juta pengguna aktif pada suku kedua 2026 dan Capital A mendahulukan RM9.82 juta kepadanya antara Julai dan September ketika pegangan BigPay dirancang untuk dijual; pengeluaran Stash dipohon melalui e-mel support.my@bigpayme.com dengan butiran bank untuk pengesahan (ecentral.my, 7 Dis). Pada malam 7 Dis, BNM sekali lagi mengarahkan BigPay menyelesaikan masalah pindahan dan pengeluaran dana, berkata ia memantau proses permohonan pengeluaran dan akan ambil tindakan penyeliaan serta penguatkuasaan jika institusi gagal patuhi keperluan (NST/Bernama, 7 Dis). Sehingga petang 9 Dis, tiada kenyataan pemulihan penuh ditemui; pengguna yang perlukan dana segera disaran guna saluran yang masih berfungsi atau mohon pengeluaran Stash melalui e-mel."
-  },
-  {
-   "angle": "Tutorial daftar YouTrip langkah demi langkah dan banding dengan Wise, Merchantrade serta TNG Visa untuk cuti hujung tahun, terutama bila ringgit sedang lemah. Jelaskan ia masih akses awal terhad.",
-   "app": {
-    "name": "YouTrip",
-    "url": "https://you.co/my"
-   },
-   "cat": "tutorial",
-   "competition": {
-    "checked": "6 Dis 2026",
-    "level": "tinggi",
-    "note": "Carian 6 Dis masih hanya jumpa video YouTrip Bahasa Inggeris/Thai dari Singapura dan Thailand; tiada tutorial BM sejak lulus BNM. Sudut daftar guna MyKad dan banding dengan Wise masih kosong."
-   },
-   "deadline": "Akses awal digandakan ke 10,000 slot (4 Dis 2026)",
-   "faq": [
-    {
-     "a": "Ya, Lowyat.NET (2 Dis 2026) lapor YouTrip sudah dapat kelulusan BNM untuk beroperasi di Malaysia.",
-     "q": "YouTrip ni sah ke di Malaysia?"
-    },
-    {
-     "a": "Belum, akses awal kini 10,000 slot (digandakan dari 5,000 pada 4 Dis) dan selepas penuh pendaftaran masuk senarai menunggu.",
-     "q": "Semua orang dah boleh daftar YouTrip?"
-    },
-    {
-     "a": "YouTrip kata ia guna kadar pertengahan pasaran tanpa caj FX untuk lebih 150 mata wang.",
-     "q": "Ada caj tukaran mata wang tak?"
-    },
-    {
-     "a": "Boleh, percuma sehingga RM2,000 sebulan mengikut kalendar.",
-     "q": "Boleh keluar duit di ATM luar negara?"
-    },
-    {
-     "a": "Daftar dalam app YouTrip guna MyKad atau MyTentera.",
-     "q": "Nak daftar perlu dokumen apa?"
-    }
-   ],
-   "icon": "card",
-   "id": "youtrip-masuk-malaysia",
-   "ideas": [
-    "YouTrip Dah Masuk Malaysia: Cara Daftar Awal",
-    "YouTrip vs Wise: Kad Travel Mana Lebih Jimat?",
-    "Tukar Duit Tanpa Caj FX Untuk Cuti Disember",
-    "Cashback 3% YouTrip: Had RM25 Sebulan, Berbaloi?",
-    "Keluarkan Duit ATM Luar Negara Percuma RM2,000"
-   ],
-   "prev_score": 77,
-   "quiz": [
-    {
-     "a": 1,
-     "o": [
-      "5,000",
-      "10,000",
-      "50,000"
-     ],
-     "q": "Slot akses awal YouTrip selepas digandakan pada 4 Dis?"
-    },
-    {
-     "a": 2,
-     "o": [
-      "RM500",
-      "RM1,000",
-      "RM2,000"
-     ],
-     "q": "Had pengeluaran ATM luar negara percuma sebulan?"
-    },
-    {
-     "a": 0,
-     "o": [
-      "RM25",
-      "RM100",
-      "Tiada had"
-     ],
-     "q": "Had cashback 3% akses awal YouTrip sebulan?"
-    }
-   ],
-   "score": 77,
-   "seo": {
-    "hashtags": [
-     "#YouTrip",
-     "#KadTravel",
-     "#CutiSekolah",
-     "#TipsJimat",
-     "#ImranWafi"
-    ],
-    "keywords": [
-     "youtrip malaysia",
-     "cara daftar youtrip",
-     "youtrip vs wise",
-     "kad travel tanpa caj",
-     "tukar duit luar negara murah"
-    ],
-    "tags": [
-     "youtrip",
-     "youtrip malaysia",
-     "kad travel",
-     "multi currency",
-     "wise malaysia",
-     "cuti luar negara",
-     "tukaran mata wang",
-     "imran wafi"
-    ],
-    "thumbs": [
-     "YOUTRIP DAH MASUK!",
-     "TANPA CAJ FX",
-     "CASHBACK 3% LUAR NEGARA"
-    ]
-   },
-   "shorts": [
-    {
-     "beat": "Banding pantas atas skrin: YouTrip tawar 18 dompet mata wang, ATM luar negara percuma hingga RM2,000 sebulan dan cashback 3% akses awal (had RM25 sebulan); Wise pula had e-wallet RM50,000. Pilih ikut cara korang belanja.",
-     "hook": "Dua-dua kata tiada caj FX. Jadi mana satu nak bawa cuti?",
-     "title": "YouTrip vs Wise: Beza Ringkas"
-    },
-    {
-     "beat": "Rakaman skrin: muat turun app, daftar guna MyKad, dapat kad maya terus dan masukkan ke Apple Pay atau Google Pay; kad fizikal sampai 5–10 hari bekerja.",
-     "hook": "Nak cuba YouTrip sebelum 10,000 slot penuh? Tengok ni.",
-     "title": "Daftar YouTrip Dalam 60 Saat"
-    },
-    {
-     "beat": "Terangkan kadar pertengahan pasaran vs kadar kaunter, dan sebut YouTrip, Wise dan Merchantrade sebagai pilihan; ingatkan semak caj terkini setiap app sebelum guna.",
-     "hook": "Masih tukar duit di kaunter airport? Mungkin korang rugi.",
-     "title": "Jangan Tukar Duit Di Airport!"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Lowyat.NET (2 Dis 2026)",
-     "url": "https://www.lowyat.net/2026/410737/youtrip-bnm-approval-early-access/"
-    },
-    {
-     "name": "HardwareZone (2 Dis 2026)",
-     "url": "https://www.hardwarezone.com.sg/lifestyle/apps/youtrip-for-malaysian-users-official-launch-how-to-use-holiday-travel-currency-digital-wallet"
-    },
-    {
-     "name": "RinggitPlus (4 Dis 2026)",
-     "url": "https://ringgitplus.com/en/blog/travel/youtrip-opens-with-no-exchange-fees-and-3-cashback.html"
-    },
-    {
-     "name": "Lowyat.NET Fintech (4 Dis 2026: slot akses awal 10,000)",
-     "url": "https://www.lowyat.net/fintech/"
-    }
-   ],
-   "status": "naik",
-   "title": "YouTrip dapat lulus BNM: kad travel tanpa caj FX, akses awal dibuka",
-   "why": "Pada 2 Dis 2026, YouTrip, fintech Singapura yang tawar kad pelancongan pelbagai mata wang, mendapat kelulusan BNM untuk beroperasi di Malaysia, iaitu pasaran rasmi keempatnya selepas Singapura, Thailand dan Australia (Lowyat.NET, HardwareZone). Akses awal mula dibuka untuk 5,000 pengguna pertama dan digandakan kepada 10,000 slot pada 4 Dis kerana permintaan tinggi (Lowyat.NET), dengan cashback 3% atas belanja kedai luar negara selama enam bulan pertama tetapi terhad RM25 sebulan; ia tawar kadar pertengahan pasaran tanpa caj FX untuk lebih 150 mata wang, sehingga 18 dompet mata wang (termasuk dompet Yuan China), dan pengeluaran ATM luar negara percuma sehingga RM2,000 sebulan. Top-up melalui DuitNow QR, FPX, kad debit dan kad kredit Mastercard, kad fizikal dihantar dalam 5–10 hari bekerja, dan pendaftaran guna MyKad atau MyTentera; tarikh buka kepada semua pengguna belum diumumkan. RinggitPlus (4 Dis) tambah had dompet ialah RM20,000, baki tiada faedah dan tidak dilindungi PIDM, top-up kad kredit dikenakan 1%, dan cashback 3% hanya untuk belanja kedai fizikal luar negara dalam mata wang asing (maksimum RM175 sepanjang enam bulan)."
-  },
-  {
-   "id": "surcaj-karbon-airasia-2027",
-   "cat": "kewangan",
-   "status": "naik",
-   "score": 76,
-   "prev_score": 76,
-   "icon": "map",
-   "app": {
-    "name": "AirAsia MOVE",
-    "url": "https://www.airasia.com"
-   },
-   "deadline": "Berkuat kuasa untuk penerbangan antarabangsa berlepas mulai 15 Jan 2027",
-   "title": "AirAsia kenakan surcaj karbon RM2–RM15 untuk penerbangan antarabangsa mulai 15 Jan 2027",
-   "why": "Pada 4 Dis 2026, AirAsia umum surcaj karbon untuk semua penerbangan antarabangsa yang dijual dan dikendalikan AirAsia, AirAsia X, Thai AirAsia, Thai AirAsia X dan Indonesia AirAsia, bagi penerbangan berlepas mulai 15 Jan 2027 (The Star, Malay Mail). Kadarnya RM2–RM6 seorang untuk penerbangan jarak dekat AirAsia dan RM5–RM15 untuk jarak jauh AirAsia X, manakala tempat duduk Premium Flatbed dikenakan dua kali ganda; ia dipaparkan sebagai caj berasingan semasa tempahan dan Lowyat.NET lapor ia terpakai tanpa mengira bila tiket dibeli. Caj ini untuk memenuhi kewajipan skim CORSIA (ICAO) yang fasa wajibnya bermula 1 Jan 2027, dengan dana digunakan untuk kredit karbon dan/atau bahan api penerbangan mampan (SAF).",
-   "angle": "Terangkan dengan contoh kira berapa tambahan untuk satu keluarga ke luar negara, dan kaitkan dengan promosi 25% yang tamat 8 Dis supaya penonton kira kos sebenar tiket 2027. Nyatakan setakat ini ia disebut hanya untuk penerbangan antarabangsa.",
-   "ideas": [
-    "Caj Baru AirAsia 2027: Berapa Korang Kena Bayar?",
-    "Surcaj Karbon RM2–RM15: Apa Sebenarnya Ni?",
-    "Tiket Dah Beli Pun Kena Caj Karbon?",
-    "Kira Kos Cuti Keluarga ke Luar Negara 2027",
-    "Domestik vs Antarabangsa: Siapa Kena Surcaj?"
-   ],
-   "competition": {
-    "level": "tinggi",
-    "note": "Carian YouTube 7 Dis hanya jumpa video lama tutorial tempah dan reschedule tiket AirAsia; tiada video BM tentang surcaj karbon 2027. Sudut kira kos sebenar untuk keluarga masih kosong.",
-    "checked": "7 Dis 2026"
-   },
-   "seo": {
-    "keywords": [
-     "surcaj karbon airasia",
-     "caj karbon airasia 2027",
-     "airasia caj baru 15 januari",
-     "harga tiket airasia 2027",
-     "corsia airasia malaysia"
-    ],
-    "tags": [
-     "airasia",
-     "surcaj karbon",
-     "caj tiket",
-     "airasia x",
-     "travel 2027",
-     "tips jimat",
-     "tiket kapal terbang",
-     "imran wafi"
-    ],
-    "hashtags": [
-     "#AirAsia",
-     "#SurcajKarbon",
-     "#Cuti2027",
-     "#TipsJimat",
-     "#ImranWafi"
-    ],
-    "thumbs": [
-     "CAJ BARU AIRASIA!",
-     "RM2–RM15 SEORANG",
-     "MULA 15 JANUARI"
-    ]
-   },
-   "shorts": [
-    {
-     "title": "Caj Baru AirAsia Mula 15 Januari",
-     "hook": "Tiket AirAsia ke luar negara akan ada caj baru tahun depan.",
-     "beat": "Terangkan surcaj karbon RM2–RM6 untuk jarak dekat dan RM5–RM15 untuk AirAsia X, bagi penerbangan antarabangsa berlepas mulai 15 Jan 2027."
-    },
-    {
-     "title": "Kira: Keluarga 4 Orang Kena Berapa?",
-     "hook": "Korang ingat RM2 sikit je? Jom kira untuk satu keluarga.",
-     "beat": "Darab kadar minimum dan maksimum dengan 4 orang dan dua hala di skrin, dan ingatkan Premium Flatbed kena dua kali ganda."
-    },
-    {
-     "title": "Dah Beli Tiket Pun Kena Caj?",
-     "hook": "Dah beli tiket 2027? Jangan terkejut nanti.",
-     "beat": "Lowyat.NET lapor surcaj terpakai untuk penerbangan berlepas mulai 15 Jan 2027 tanpa mengira bila tiket dibeli; semak jumlah caj dalam app AirAsia MOVE."
-    }
-   ],
-   "faq": [
-    {
-     "q": "Surcaj karbon AirAsia ni berapa?",
-     "a": "RM2–RM6 seorang untuk penerbangan jarak dekat AirAsia dan RM5–RM15 untuk jarak jauh AirAsia X, dua kali ganda untuk Premium Flatbed."
-    },
-    {
-     "q": "Bila mula kena?",
-     "a": "Untuk penerbangan antarabangsa yang berlepas mulai 15 Januari 2027."
-    },
-    {
-     "q": "Flight domestik pun kena ke?",
-     "a": "Pengumuman setakat ini hanya menyebut penerbangan antarabangsa; tiada butiran untuk penerbangan domestik."
-    },
-    {
-     "q": "Tiket yang dah beli awal pun kena?",
-     "a": "Lowyat.NET lapor ia terpakai tanpa mengira bila tiket dibeli, selagi penerbangan berlepas mulai 15 Jan 2027."
-    },
-    {
-     "q": "Duit surcaj ni pergi mana?",
-     "a": "AirAsia kata ia untuk kewajipan CORSIA, iaitu membeli kredit karbon dan/atau bahan api penerbangan mampan (SAF)."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Surcaj karbon AirAsia berkuat kuasa untuk penerbangan berlepas mulai…",
-     "o": [
-      "1 Januari 2027",
-      "15 Januari 2027",
-      "8 Disember 2026"
-     ],
-     "a": 1
-    },
-    {
-     "q": "Berapa surcaj untuk penerbangan jarak jauh AirAsia X?",
-     "o": [
-      "RM5–RM15",
-      "RM20–RM50",
-      "RM1–RM3"
-     ],
-     "a": 0
-    },
-    {
-     "q": "Tempat duduk mana dikenakan surcaj dua kali ganda?",
-     "o": [
-      "Hot Seat",
-      "Standard Seat",
-      "Premium Flatbed"
-     ],
-     "a": 2
-    }
-   ],
-   "sources": [
-    {
-     "name": "The Star (4 Dis 2026)",
-     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/airasia-to-impose-rm2-rm15-carbon-surcharge-on-international-flights-from-jan-15"
-    },
-    {
-     "name": "Malay Mail (4 Dis 2026)",
-     "url": "https://malaymail.com/news/money/2026/12/04/airasia-to-impose-rm2-rm15-carbon-surcharge-on-international-flights-from-january-2027/245896"
-    },
-    {
-     "name": "Lowyat.NET (4 Dis 2026)",
-     "url": "https://www.lowyat.net/2026/410927/airasia-carbon-surcharge-int-flights/"
-    },
-    {
-     "name": "AirAsia Newsroom",
-     "url": "https://newsroom.airasia.com/news/airasia-perkenal-surcaj-karbon-bagi-penerbangan-antarabangsa-mulai-15-januari-2027"
-    },
-    {
-     "name": "ecentral.my – Pengumuman minggu ini (7 Dis 2026)",
-     "url": "https://ecentral.my/senarai-bantuan-kerajaan-pengumuman-minggu-ini-7-dis-2026/"
-    }
-   ]
   }
  ],
  "upcoming": [
-  {
-   "date": "10 Dis 2026",
-   "when": "2026-12-10",
-   "lead": 5,
-   "topic": "ringgit-lemah-fed-naik-kadar",
-   "label": "Keputusan kadar faedah Fed (mesyuarat 8–9 Dis) diketahui awal pagi waktu Malaysia",
-   "note": "Pasaran jangka kenaikan 25 mata asas (The Star, 4 Dis); Bank Muamalat jangka ringgit sekitar RM4.16–RM4.20 minggu ini (Bernama, 5 Dis). Boleh gerakkan ringgit dan harga emas."
-  },
   {
    "date": "12 Dis 2026",
    "when": "2026-12-12",
@@ -3090,13 +3076,20 @@
    "when": "2027-01-01"
   },
   {
+   "date": "4 Jan 2027",
+   "when": "2027-01-04",
+   "lead": 10,
+   "topic": "bap-rm200-2027",
+   "label": "Sesi persekolahan 2027 bermula; BAP RM200 dijangka diagih selepas sekolah dibuka",
+   "note": "Tarikh agihan BAP belum diumumkan KPM; ibu bapa perlu ambil sendiri di sekolah (RinggitPlus, 26 Nov; eCentral)."
+  },
+  {
    "date": "15 Jan 2027",
    "when": "2027-01-15",
    "lead": 10,
-   "topic": "surcaj-karbon-airasia-2027",
    "label": "Surcaj karbon AirAsia RM2–RM15 untuk penerbangan antarabangsa bermula",
    "note": "Untuk penerbangan berlepas mulai 15 Jan 2027; Premium Flatbed dua kali ganda (The Star, 4 Dis)."
   }
  ],
- "updated_label": "9 Dis 2026, 7 petang"
+ "updated_label": "10 Dis 2026, 7 pagi"
 }
