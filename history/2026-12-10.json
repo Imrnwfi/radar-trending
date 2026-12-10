@@ -3,13 +3,17 @@
   {
    "id": "mae",
    "ideas": [
-    "Buka M2U Savers Dalam MAE: Faham Syarat Misi",
+    "MAE Baru 0.9.53: Cara Set Bayar Bil Automatik",
     "Semak Laporan Kredit Experian Dalam MAE (RM9.90)",
-    "Buka Akaun ASNB Dalam MAE: Tutorial Penuh"
+    "Buka M2U Savers Dalam MAE: Faham Syarat Misi"
    ],
    "name": "MAE by Maybank",
    "seg": "bank",
    "sources": [
+    {
+     "name": "Fintech News Malaysia (9 Dis 2026): MAE revamp",
+     "url": "https://fintechnews.my/62927/digital-banking-news-malaysia/maybank-mae-app-update/"
+    },
     {
      "name": "RinggitPlus (9 Dis 2026): M2U Savers",
      "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/bonus-m2u-savers-kini-sehingga-6-setahun-mula-dengan-deposit-rm1500-sebulan.html"
@@ -37,7 +41,7 @@
    ],
    "url": "https://www.maybank2u.com.my",
    "what": "App perbankan dan e-wallet Maybank untuk pindahan, bayar QR dan simpanan.",
-   "why": "Maybank kata MAE ada 10.7 juta pengguna dan memegang 48% volum transaksi perbankan mudah alih di Malaysia. Mulai 4 Nov 2026, pelabur baharu boleh buka akaun ASNB terus dalam MAE dari RM10, dengan cashback RM3/RM5 untuk 15,000 terawal hingga 31 Jan 2027. Pada awal Dis 2026, Maybank benarkan pengguna kemas kini nombor telefon, alamat, e-mel dan butiran pekerjaan terus dalam MAE melalui Settings dengan kelulusan Secure2u, tetapi tukar nombor penerima TAC masih perlu di cawangan atau ATM (Lowyat.NET, 4 Dis). Pada 8 Dis 2026, Fintech News Malaysia lapor pengguna MAE kini boleh beli laporan kredit Experian (Personal Credit Report Plus) terus melalui ikon di Quick Actions tab Banking; harga promosi RM9.90 berbanding RM23.90 dengan kod MAECHM26 hingga 15 Dis 2026, dibayar melalui Maybank2u dan dihantar melalui e-mel (pelanggan baharu Experian perlu lalui eKYC). Pada 8 Dis 2026, Maybank umum M2U Savers/Savers-i dengan kadar sehingga 6.00% setahun (kadar tertinggi hanya untuk Wealth Premier yang lengkap semua misi); akaun boleh dibuka dalam MAE dengan deposit permulaan RM30, dan misi wajibnya deposit sekurang-kurangnya RM1,500 sebulan melalui gaji atau DuitNow dari bank lain (RinggitPlus, 9 Dis)."
+   "why": "Maybank kata MAE ada 10.7 juta pengguna dan memegang 48% volum transaksi perbankan mudah alih di Malaysia. Mulai 4 Nov 2026, pelabur baharu boleh buka akaun ASNB terus dalam MAE dari RM10, dengan cashback RM3/RM5 untuk 15,000 terawal hingga 31 Jan 2027. Pada awal Dis 2026, Maybank benarkan pengguna kemas kini nombor telefon, alamat, e-mel dan butiran pekerjaan terus dalam MAE melalui Settings dengan kelulusan Secure2u, tetapi tukar nombor penerima TAC masih perlu di cawangan atau ATM (Lowyat.NET, 4 Dis). Pada 8 Dis 2026, Fintech News Malaysia lapor pengguna MAE kini boleh beli laporan kredit Experian (Personal Credit Report Plus) terus melalui ikon di Quick Actions tab Banking; harga promosi RM9.90 berbanding RM23.90 dengan kod MAECHM26 hingga 15 Dis 2026, dibayar melalui Maybank2u dan dihantar melalui e-mel (pelanggan baharu Experian perlu lalui eKYC). Pada 8 Dis 2026, Maybank umum M2U Savers/Savers-i dengan kadar sehingga 6.00% setahun (kadar tertinggi hanya untuk Wealth Premier yang lengkap semua misi); akaun boleh dibuka dalam MAE dengan deposit permulaan RM30, dan misi wajibnya deposit sekurang-kurangnya RM1,500 sebulan melalui gaji atau DuitNow dari bank lain (RinggitPlus, 9 Dis). Mulai 9 Dis 2026, Maybank melancarkan secara berperingkat papan pemuka Pay Bills dan Transfer yang direka semula dalam MAE versi 0.9.53: pengguna boleh urus bayaran bil berjadual atau berulang, simpan biller dan penerima kegemaran, lihat pindahan terkini dan tetapkan pindahan berulang (Fintech News Malaysia, 9 Dis)."
   },
   {
    "id": "ryt-bank",
@@ -133,13 +137,17 @@
   {
    "id": "mydigital-id",
    "ideas": [
+    "Cara Tempah Dewan Kerajaan Online Guna MyFaSA",
     "Lupa Password MyDigital ID? Cara Reset Baru",
-    "MyDigital ID Untuk Buka Akaun Bank? Ini Faktanya",
-    "Daftar MyDigital ID di Kios: Lokasi & Langkah"
+    "MyDigital ID Untuk Buka Akaun Bank? Ini Faktanya"
    ],
    "name": "MyDigital ID",
    "seg": "kerajaan",
    "sources": [
+    {
+     "name": "eCentral.my: MyFaSA",
+     "url": "https://ecentral.my/myfasa/"
+    },
     {
      "name": "Lowyat.NET (4 Dis 2026)",
      "url": "https://www.lowyat.net/2026/410919/govt-mydigital-id-financial-sector/"
@@ -170,7 +178,7 @@
     }
    ],
    "what": "Identiti digital rasmi untuk log masuk ke app dan portal kerajaan.",
-   "why": "Timbalan Perdana Menteri Ahmad Zahid Hamidi beritahu Dewan Rakyat (jawapan bertulis, Bernama 4 Dis 2026) 14.8 juta rakyat sudah mendaftar MyDigital ID setakat 19 Nov, dengan lebih 700 kios di pejabat pos, JPN, PTPTN, Kios Sentuhan MADANI dan Watsons serta 400 lagi sedang dipasang; ia juga disepadukan dengan app e-Bimbingan Haji Tabung Haji. Setakat 7 Okt 2026, 14.2 juta rakyat Malaysia sudah mendaftar MyDigital ID dengan lebih 82 juta log masuk, dan ia menyokong lebih 200 app dan perkhidmatan (The Star, 15 Okt). Versi 2.11.0 (Lowyat.NET, 11 Nov 2026) bawa pilihan 'Forgot Password' dengan imbasan muka tanpa perlu daftar semula, dan sijil dipindah automatik bila tukar telefon. Dalam pelan MyKad digital yang dibincang 23 Nov, MyDigital ID akan jadi pengesah identiti digital manakala MyGOV jadi pintu utama perkhidmatan kerajaan (Malay Mail, 25 Nov). Kementerian Kewangan pula beritahu Dewan Negara (Lowyat.NET, 4 Dis) MyDigital ID sedang diintegrasi secara berperingkat ke sektor kewangan sebagai lapisan tambahan eKYC untuk kurangkan penipuan identiti; ia masih dalam ujian terkawal, 15 bank termasuk Maybank, CIMB dan Public Bank sudah tandatangan MoU, dan belum ada tarikh atau keputusan untuk mewajibkannya."
+   "why": "Timbalan Perdana Menteri Ahmad Zahid Hamidi beritahu Dewan Rakyat (jawapan bertulis, Bernama 4 Dis 2026) 14.8 juta rakyat sudah mendaftar MyDigital ID setakat 19 Nov, dengan lebih 700 kios di pejabat pos, JPN, PTPTN, Kios Sentuhan MADANI dan Watsons serta 400 lagi sedang dipasang; ia juga disepadukan dengan app e-Bimbingan Haji Tabung Haji. Setakat 7 Okt 2026, 14.2 juta rakyat Malaysia sudah mendaftar MyDigital ID dengan lebih 82 juta log masuk, dan ia menyokong lebih 200 app dan perkhidmatan (The Star, 15 Okt). Versi 2.11.0 (Lowyat.NET, 11 Nov 2026) bawa pilihan 'Forgot Password' dengan imbasan muka tanpa perlu daftar semula, dan sijil dipindah automatik bila tukar telefon. Dalam pelan MyKad digital yang dibincang 23 Nov, MyDigital ID akan jadi pengesah identiti digital manakala MyGOV jadi pintu utama perkhidmatan kerajaan (Malay Mail, 25 Nov). Kementerian Kewangan pula beritahu Dewan Negara (Lowyat.NET, 4 Dis) MyDigital ID sedang diintegrasi secara berperingkat ke sektor kewangan sebagai lapisan tambahan eKYC untuk kurangkan penipuan identiti; ia masih dalam ujian terkawal, 15 bank termasuk Maybank, CIMB dan Public Bank sudah tandatangan MoU, dan belum ada tarikh atau keputusan untuk mewajibkannya. eCentral.my turut tonjolkan MyFaSA (Sistem Tempahan Fasiliti Sektor Awam, myfasa.gov.my), portal untuk cari dan tempah dewan, bilik mesyuarat dan fasiliti agensi kerajaan secara online, yang menggunakan MyDigital ID untuk log masuk; tarikh pelancaran dan angka penggunaannya belum dapat disahkan dengan sumber berita."
   },
   {
    "id": "mygov",
@@ -604,13 +612,17 @@
   {
    "id": "thijari",
    "ideas": [
+    "Cara Tambah Simpanan TH Guna THiJARI Sebelum 2028",
     "Cara Buka Akaun Tabung Haji Anak Guna THiJARI",
-    "TH 3.5% vs Akaun Bank: Mana Lebih Berbaloi?",
     "Seruan Istito'ah: Cara Pindah Ke Tabung Istito'ah"
    ],
    "name": "THiJARI (Tabung Haji)",
    "seg": "syariah",
    "sources": [
+    {
+     "name": "Bernama (7 Dis 2026)",
+     "url": "https://www.bernama.com/en/news.php?id=2644782"
+    },
     {
      "name": "eCentral.my: Seruan Istito'ah",
      "url": "https://ecentral.my/seruan-istitoah/"
@@ -637,7 +649,7 @@
     }
    ],
    "what": "App Tabung Haji untuk semak baki, simpan, pindah wang dan buka akaun anak.",
-   "why": "THiJARI membolehkan pendeposit urus akaun TH dan buka akaun amanah untuk bawah 18 tahun. TH beri agihan 3.50% bagi 2025 (tertinggi dalam 8 tahun), dan pada 18 Nov 2026 Timbalan Menteri JPM (Hal Ehwal Agama) Marhamah Rosli beritahu Dewan Rakyat kira-kira 90% aset TH dilabur dalam negara (54% pendapatan tetap, 29% ekuiti, 12% hartanah) dan TH akan teliti cadangan panel khas strategi pelaburan (NST). Kadar agihan tidak dijamin dan boleh berubah setiap tahun. eCentral.my (dipaparkan di halaman utamanya pada 10 Dis) terangkan Seruan Istito'ah TH: pendeposit yang mengekalkan simpanan sekurang-kurangnya RM15,000 layak giliran haji secara automatik, setiap pendeposit ada Tabung Am dan Tabung Istito'ah yang boleh dipindah melalui THiJARI, dan pendaftar sedia ada diberi sehingga 31 Dis 2028 untuk capai RM15,000 bagi kekalkan giliran; sahkan butiran dengan TH sebelum bertindak."
+   "why": "THiJARI membolehkan pendeposit urus akaun TH dan buka akaun amanah untuk bawah 18 tahun. TH beri agihan 3.50% bagi 2025 (tertinggi dalam 8 tahun), dan pada 18 Nov 2026 Timbalan Menteri JPM (Hal Ehwal Agama) Marhamah Rosli beritahu Dewan Rakyat kira-kira 90% aset TH dilabur dalam negara (54% pendapatan tetap, 29% ekuiti, 12% hartanah) dan TH akan teliti cadangan panel khas strategi pelaburan (NST). Kadar agihan tidak dijamin dan boleh berubah setiap tahun. eCentral.my (dipaparkan di halaman utamanya pada 10 Dis) terangkan Seruan Istito'ah TH: pendeposit yang mengekalkan simpanan sekurang-kurangnya RM15,000 layak giliran haji secara automatik, setiap pendeposit ada Tabung Am dan Tabung Istito'ah yang boleh dipindah melalui THiJARI, dan pendaftar sedia ada diberi sehingga 31 Dis 2028 untuk capai RM15,000 bagi kekalkan giliran; sahkan butiran dengan TH sebelum bertindak. Pada 7 Dis 2026, Menteri Zulkifli Hasan beritahu Dewan Negara kira-kira 4.1 juta pendaftar haji ada sehingga 31 Dis 2028 untuk capai RM15,000, dan kira-kira 80% masih bawah paras itu (Bernama), jadi semakan baki dan tambah simpanan melalui THiJARI dijangka meningkat."
   },
   {
    "id": "luno",
@@ -862,7 +874,7 @@
      "url": "https://www.malaysiakini.com/news/890619-ksn-menjelang-operasi-ecrl-jualan-tiket-lepasi-70000"
     }
    ],
-   "prev_score": 97
+   "prev_score": 98
   },
   {
    "angle": "Video peringatan praktikal: semak baki SARA dalam MyKad sekarang, cari kedai SARA terdekat (termasuk kedai runcit kampung) dalam app MyKasih, dan rancang belanja barang keperluan sebelum kredit hangus 31 Disember.",
@@ -1032,8 +1044,8 @@
    "id": "ringgit-lemah-fed-naik-kadar",
    "cat": "kewangan",
    "status": "panas",
-   "score": 88,
-   "prev_score": 85,
+   "score": 86,
+   "prev_score": 88,
    "icon": "chart",
    "title": "Fed naik kadar ke 4.00%–4.25%: apa kesan pada ringgit & poket korang?",
    "why": "Rizab Persekutuan AS (Fed) menaikkan kadar faedah 25 mata asas ke julat 4.00%–4.25% pada 9 Dis 2026 waktu AS (awal pagi 10 Dis waktu Malaysia) dengan undian sebulat suara 12-0, kenaikan kedua dalam kitaran ini selepas September; unjuran median Fed menunjukkan kenaikan 50 mata asas lagi pada 2027 (CoinDesk, 9 Dis). Sebelum keputusan, ringgit sempat mengukuh ke 4.1605/1645 setiap dolar AS pada 7 Dis berbanding 4.1855/1900 pada 4 Dis, selepas data gaji bukan ladang AS jatuh 6,000 pada November dan Fitch menaikkan tinjauan penarafan Malaysia dari stabil ke positif (Bernama, 7 Dis); pada 4 Dis ringgit mencecah paras terendah setahun RM4.1807 dan Indeks Dolar AS hampir 105, tertinggi bagi 2026 (The Star, Bernama). OPR Bank Negara kekal 2.75% selepas mesyuarat 5 Nov (The Star) dan BNM belum mengumumkan sebarang perubahan, jadi kesan segera paling terasa pada kadar tukaran untuk belanja luar negara, barang import dan langganan dalam USD.",
@@ -1176,7 +1188,7 @@
     }
    ],
    "script": {
-    "hook": "Malam tadi bank pusat Amerika naikkan kadar faedah lagi. Korang mungkin fikir itu hal orang US, tapi ia boleh kacau belanja cuti, harga barang import dan langganan app korang. Jom faham dalam 5 minit.",
+    "hook": "Awal pagi tadi (waktu Malaysia) bank pusat Amerika naikkan kadar faedah lagi. Korang mungkin fikir itu hal orang US, tapi ia boleh kacau belanja cuti, harga barang import dan langganan app korang. Jom faham dalam 5 minit.",
     "points": [
      "Fed naikkan kadar 25 mata asas ke julat 4.00%–4.25% pada 9 Dis 2026 dengan undian 12-0, kenaikan kedua selepas September.",
      "Unjuran median Fed tunjuk kenaikan 50 mata asas lagi pada 2027, jadi dolar AS mungkin terus kuat, tetapi itu unjuran sahaja.",
@@ -1231,7 +1243,7 @@
     "PTPTN Boleh Sekat Ke Luar Negara? Ini Syaratnya",
     "5 Sebab Korang Boleh Ditahan di Airport"
    ],
-   "prev_score": 85,
+   "prev_score": 84,
    "quiz": [
     {
      "a": 1,
@@ -1261,7 +1273,7 @@
      "q": "Sekatan sebab cukai boleh dimohon batal melalui…"
     }
    ],
-   "score": 84,
+   "score": 83,
    "seo": {
     "hashtags": [
      "#sekatanperjalanan",
@@ -1340,7 +1352,7 @@
     "checked": "7 Dis 2026",
     "note": "Carian 7 Dis jumpa beberapa video/Shorts BM tentang tunggakan PTPTN dan sekatan perjalanan, tetapi hampir tiada yang khusus Bulan Mesra Peminjam 2026. Sudut kira detik 15 Dis + cara susun semula dengan 20% atau RM1,000 masih kurang."
    },
-   "deadline": "Bulan Mesra Peminjam tamat 15 Dis 2026 (tinggal 5 hari); kaunter terpilih buka Sabtu 12 Dis",
+   "deadline": "Bulan Mesra Peminjam tamat 15 Dis 2026 (tinggal 5 hari); kaunter terpilih buka Sabtu 12 Dis, 9 pagi–5 petang",
    "faq": [
     {
      "a": "Bulan Mesra Peminjam 2026 berjalan dari 1 Nov hingga 15 Dis 2026.",
@@ -1372,7 +1384,7 @@
     "Kena Sekat Ke Luar Negara Sebab PTPTN? Tonton Ni",
     "Penstrukturan Semula vs Penyatuan Pinjaman PTPTN"
    ],
-   "prev_score": 85,
+   "prev_score": 86,
    "quiz": [
     {
      "a": 1,
@@ -1402,7 +1414,7 @@
      "q": "Kaunter terpilih PTPTN buka pada Sabtu…"
     }
    ],
-   "score": 86,
+   "score": 87,
    "seo": {
     "hashtags": [
      "#PTPTN",
@@ -1469,14 +1481,14 @@
    "id": "jualan-1212-baucar-bank",
    "cat": "kewangan",
    "status": "naik",
-   "score": 84,
-   "prev_score": 82,
+   "score": 86,
+   "prev_score": 84,
    "icon": "cart",
    "app": {
     "name": "Shopee",
     "url": "https://shopee.com.my"
    },
-   "deadline": "Jualan 12.12 Sabtu ini (12 Dis); baucar BSN: RM20 (1–13 Dis), RM5 (11–13 Dis), RM15 (14–31 Dis)",
+   "deadline": "Jualan 12.12 lusa (Sabtu 12 Dis); baucar BSN: RM20 (1–13 Dis), RM5 (11–13 Dis), RM15 (14–31 Dis)",
    "title": "Jualan 12.12: susun baucar bank & e-wallet supaya betul-betul jimat",
    "why": "Jualan 12.12 jatuh pada Sabtu 12 Dis 2026 dan bank sudah keluarkan baucar: pemegang kad kredit BSN boleh guna baucar Shopee RM20 (belanja minimum RM150, 1–13 Dis), RM5 yang boleh disusun (minimum RM280, 11–13 Dis) dan RM15 (minimum RM150, 14–31 Dis), setiap satu terhad 100 tebusan ikut siapa cepat dan hanya dalam app Shopee untuk produk terpilih (laman BSN). Pada 7 Dis 2026, Lowyat.NET lapor Samsung Wallet di Malaysia mula sokong bayaran QR ShopeePay secara berperingkat, dengan Shopee Coins untuk pembelian layak. Musim jualan ini bertembung dengan belanja cuti sekolah dan hujung tahun, jadi ramai cari cara gabung baucar bank dan e-wallet tanpa terlebih belanja.",
    "angle": "Tutorial skrin telefon: cara kumpul dan susun baucar bank + Shopee untuk 12.12, kira harga akhir sebenar di halaman bayaran, dan senarai semak 'perlu ke beli ni' supaya korang tak terlebih belanja hujung tahun.",
@@ -1607,7 +1619,7 @@
    "cat": "kewangan",
    "status": "naik",
    "score": 83,
-   "prev_score": null,
+   "prev_score": 83,
    "icon": "chart",
    "app": {
     "name": "Boost Bank / MAE (M2U Savers)"
@@ -1781,7 +1793,7 @@
     "Kad Travel Baharu: iFAST vs Wise vs YouTrip",
     "Tempah Grab Luar Negara Guna TNG: Tutorial"
    ],
-   "prev_score": 83,
+   "prev_score": 82,
    "quiz": [
     {
      "a": 1,
@@ -1811,7 +1823,7 @@
      "q": "TNG eWallet kini boleh tempah e-hailing di berapa negara?"
     }
    ],
-   "score": 82,
+   "score": 81,
    "seo": {
     "hashtags": [
      "#tipscuti",
@@ -1907,174 +1919,6 @@
    "why": "Menjelang musim cuti, Wise naikkan had e-wallet untuk pengguna Malaysia kepada RM50,000 secara automatik pada 24 Nov 2026, dengan kempen cuti 16 Nov–5 Jan 2027 yang tawar hadiah tunai sehingga RM10,000 untuk pembelian luar negara layak (Lowyat.NET), manakala Merchantrade Money naikkan had dari RM20,000 ke RM30,000 pada 18 Nov (The Star). Sejak 28 Okt, pengguna app Maybank, CIMB dan Hong Leong Bank boleh imbas DuitNow QR di kedai berlogo Alipay+ di China, Hong Kong, Korea Selatan, Filipina dan Laos tanpa app tambahan, dan sejak 5 Nov TNG eWallet boleh tempah e-hailing di 47 negara (Lowyat.NET). Tinjauan Versa (24 Nov 2026, 2,000 pengguna app) pula dapati 59% responden akan bercuti Disember ini dan 88% kata sekurang-kurangnya satu kos utama cuti lebih mahal berbanding sebelum ini (RinggitPlus, 25 Nov). Ringgit terus lemah: selepas jatuh ke RM4.1575 setiap dolar AS pada 2 Dis (FMT), ia mencecah paras terendah setahun baharu RM4.1807 pada pagi 4 Dis dan ditutup lebih lemah pada 4.1855/4.1900 petang itu, dengan pasaran berhati-hati menjelang mesyuarat FOMC AS 8–9 Dis (The Star), jadi kos belanja dalam mata wang asing makin terasa; YouTrip pula baru dapat kelulusan BNM untuk beroperasi di Malaysia (Lowyat.NET, 2 Dis). Pada 8 Dis 2026, iFAST Pay lancar iFAST Global Card, kad prabayar Visa pelbagai mata wang (9 mata wang) untuk pengguna FSMOne dengan yuran tukaran mata wang diketepikan buat sementara, tetapi tiada pengeluaran ATM dan belum sokong Apple Pay/Google Pay (RinggitPlus, 9 Dis); YouTrip pula gandakan akses awal ke 10,000 slot (Lowyat.NET, 4 Dis). Pada 9 Dis waktu AS, Fed menaikkan kadar ke 4.00%–4.25% (CoinDesk), jadi kadar tukaran ringgit masih perlu dipantau sebelum tukar duit untuk bercuti."
   },
   {
-   "angle": "Video 'emas melantun semula, patut kejar atau tunggu?': terangkan kenapa harga jatuh kemudian naik, beza harga beli dan jual balik, dan beli berperingkat berbanding sekali gus. Tegaskan harga emas boleh terus turun naik, ini bukan nasihat pelaburan, dan jangan guna duit kecemasan.",
-   "cat": "kewangan",
-   "competition": {
-    "level": "tinggi",
-    "checked": "9 Dis 2026",
-    "note": "Carian 9 Dis masih didominasi video emas Antam Indonesia dan satu Shorts Inggeris 'beli atau tunggu 9–10 Dis'; belum jumpa video BM Malaysia terbaru. Sudut beza harga beli vs jual balik 916 dan kesan keputusan Fed masih kosong."
-   },
-   "faq": [
-    {
-     "a": "Pada 8.33 malam 4 Dis, harga jual MKS di hargaemas.com.my ialah RM510.74 segram (beli balik RM504.05), tanpa upah dan premium kedai; semak harga kedai sebelum beli.",
-     "q": "Harga emas sekarang berapa segram?"
-    },
-    {
-     "q": "Kenapa harga emas jatuh?",
-     "a": "Emas dunia turun dari puncak lebih US$5,500 seauns pada Mac ke sekitar US$3,760 pada 7 Dis, dipengaruhi kadar faedah AS yang naik dan dolar kukuh."
-    },
-    {
-     "a": "Tiada siapa boleh jamin; peniaga jangka julat US$3,600–US$3,700 seauns hingga hujung tahun dan mungkin pulih tahun depan, tetapi itu hanya pandangan.",
-     "q": "Harga emas akan naik balik ke?"
-    },
-    {
-     "a": "Boleh, peniaga lapor ramai orang muda beli bar kecil 0.2g, 0.5g dan 1g.",
-     "q": "Boleh ke beli emas sikit-sikit?"
-    },
-    {
-     "a": "Tidak digalakkan, kerana harga emas boleh turun naik dan korang mungkin terpaksa jual rugi bila perlukan duit segera.",
-     "q": "Patut ke guna duit simpanan kecemasan beli emas?"
-    }
-   ],
-   "icon": "gold",
-   "id": "harga-emas-turun-beli",
-   "ideas": [
-    "Emas Naik Balik Atas RM500/g: Kejar Atau Tunggu?",
-    "Bar Emas 1g: Berbaloi Untuk Pemula?",
-    "Kenapa Harga Emas Jatuh Dari Puncak RM700?",
-    "Harga Beli vs Jual Balik Emas: Jangan Tertipu",
-    "Akaun Emas Bank vs Emas Fizikal: Mana Sesuai?"
-   ],
-   "prev_score": 81,
-   "quiz": [
-    {
-     "a": 2,
-     "o": [
-      "RM350",
-      "RM700",
-      "RM511"
-     ],
-     "q": "Harga jual MKS emas pada malam 4 Dis 2026 sekitar berapa segram?"
-    },
-    {
-     "a": 0,
-     "o": [
-      "Mac 2026",
-      "Ogos 2026",
-      "Disember 2025"
-     ],
-     "q": "Emas dunia capai puncak lebih US$5,500 seauns pada bulan…"
-    },
-    {
-     "a": 2,
-     "o": [
-      "10g dan 20g",
-      "50g ke atas",
-      "0.2g, 0.5g dan 1g"
-     ],
-     "q": "Saiz bar emas yang popular dalam kalangan pembeli muda?"
-    }
-   ],
-   "score": 82,
-   "seo": {
-    "hashtags": [
-     "#HargaEmas",
-     "#Emas916",
-     "#PelaburanEmas",
-     "#TipsKewangan",
-     "#ImranWafi"
-    ],
-    "keywords": [
-     "harga emas hari ini malaysia",
-     "harga emas naik disember 2026",
-     "beli emas 1 gram",
-     "harga emas 916 segram",
-     "patut beli emas sekarang"
-    ],
-    "tags": [
-     "harga emas",
-     "emas 916",
-     "emas 999",
-     "beli emas",
-     "pelaburan emas",
-     "emas fizikal",
-     "akaun emas",
-     "tips kewangan"
-    ],
-    "thumbs": [
-     "EMAS NAIK BALIK!",
-     "KEJAR ATAU TUNGGU?",
-     "RM450 KE RM510"
-    ]
-   },
-   "shorts": [
-    {
-     "beat": "Tunjuk garis masa ringkas emas 916: sekitar RM700 segram Jan–Feb, RM520–530 masa Raya, kini kira-kira RM450 (The Star). Harga boleh jatuh, jadi beli ikut kemampuan.",
-     "hook": "Ramai kata emas tak pernah rugi. Tahun ni buktikan lain.",
-     "title": "Emas Tak Pernah Turun? Mitos!"
-    },
-    {
-     "beat": "Kira atas skrin: 10g × (RM700 − RM450) = kira-kira RM2,500 susut nilai, guna harga anggaran The Star. Ingatkan untung rugi hanya jadi nyata bila korang jual.",
-     "hook": "Kalau beli 10 gram emas 916 awal tahun, nilainya dah susut banyak.",
-     "title": "RM700 Jadi RM450: Kira Bezanya"
-    },
-    {
-     "beat": "Jangan guna duit kecemasan, jangan masuk skim emas yang janji pulangan tetap, dan beli dari peniaga berlesen sambil tanya harga jual balik sebelum bayar.",
-     "hook": "Harga emas turun, tapi jangan beli macam ni.",
-     "title": "3 Silap Beli Emas Masa Harga Jatuh"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Rates.my (3 Dis 2026)",
-     "url": "https://rates.my/gold-prices"
-    },
-    {
-     "name": "hargaemas.com.my (3 Dis 2026, 9.43 malam)",
-     "url": "https://hargaemas.com.my/"
-    },
-    {
-     "name": "The Star (30 Nov 2026)",
-     "url": "https://www.thestar.com.my/news/nation/2026/11/30/gold-price-correction-sparks-renewed-buying-interest"
-    },
-    {
-     "name": "Kosmo (1 Dis 2026)",
-     "url": "https://www.kosmo.com.my/2026/12/01/harga-emas-kembali-menjunam-selepas-naik-tiga-hari/"
-    },
-    {
-     "name": "HRGMS hargaemas.com.my (2 Dis 2026)",
-     "url": "https://hargaemas.com.my/harga-emas-hari-ini-2-12-2026-naik-rm481-21/"
-    },
-    {
-     "name": "hargaemas.com.my (3 Dis 2026)",
-     "url": "https://hargaemas.com.my/harga-emas-hari-ini-3-12-2026-naik-rm490-13/"
-    },
-    {
-     "name": "Bernama (3 Dis 2026)",
-     "url": "https://www.bernama.com/en/news.php?id=2643429"
-    },
-    {
-     "name": "The Star (4 Dis 2026)",
-     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/looming-fed-hike-weighs-on-ringgit"
-    },
-    {
-     "name": "Bernama (4 Dis 2026)",
-     "url": "https://bernama.com/en/news.php?id=2643870"
-    },
-    {
-     "name": "Business Recorder (7 Dis 2026): emas spot",
-     "url": "https://www.brecorder.com/news/40452400"
-    },
-    {
-     "name": "CoinDesk (9 Dis 2026)",
-     "url": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected"
-    }
-   ],
-   "status": "naik",
-   "title": "Harga emas kembali atas RM500/g: beli atau tunggu?",
-   "why": "The Star (30 Nov 2026) lapor harga emas 916 turun dari kira-kira RM530 ke RM450 segram dalam penurunan terkini, berbanding sekitar RM700 pada Jan–Feb 2026, selepas emas dunia jatuh dari puncak lebih US$5,500 seauns pada Mac; peniaga kata jualan bar kecil 0.2g, 0.5g dan 1g naik semula. Harga kini terus melantun: selepas jatuh pada 1 Dis (Kosmo), harga jual MKS di hargaemas.com.my naik ke RM501.57 segram pada malam 3 Dis dan RM510.74 segram (harga beli balik RM504.05) pada 8.33 malam 4 Dis, belum termasuk upah dan premium kedai. Rates.my (3 Dis) pula catat harga beli 916 di kedai besar sekitar RM565–RM572 segram tetapi harga jual balik hanya RM443.54, jadi beza beli dan jual balik besar; Penasihat Persatuan Tukang Emas jangka emas dunia sekitar US$3,600–US$3,700 seauns hingga hujung tahun, bergantung kadar faedah AS. Niaga hadapan emas Bursa Malaysia ditutup lebih tinggi pada 3 Dis dengan kontrak Disember di US$3,676.60 seauns, selepas emas sempat jatuh bawah US$3,500 akibat tekanan kecairan (Bernama). Minggu ini, keputusan kadar faedah Fed (mesyuarat 8–9 Dis, pasaran jangka kenaikan 25 mata asas) boleh menggerakkan harga emas dan ringgit (The Star, 4 Dis). Bernama (4 Dis) lapor niaga hadapan emas Bursa Malaysia ditutup lebih rendah dengan kontrak Disember di US$3,644.50 seauns, manakala harga fizikal LBMA ditetapkan US$3,765.05 seauns pada 3 Dis. Pada awal 7 Dis, emas spot turun 0.8% ke US$3,759.57 seauns selepas naik kira-kira 3.7% minggu sebelumnya (Business Recorder), dan pada 9 Dis waktu AS Fed menaikkan kadar ke 4.00%–4.25% serta mengunjurkan kenaikan 50 mata asas lagi pada 2027 (CoinDesk); kadar faedah lebih tinggi biasanya menekan harga emas kerana pulangan simpanan tunai jadi lebih menarik."
-  },
-  {
    "angle": "Video amaran pendek: buka dengan fakta TikTok kini platform nombor satu scammer, kemudian 3 taktik terkini (iklan pelaburan palsu di media sosial, SMS saman palsu, 'tap kad pada telefon') dan kenapa 24 jam pertama penting untuk lapor ke NSRC 997. Mudah dikongsi di WhatsApp keluarga.",
    "app": {
     "name": "BNM Sahkan",
@@ -2117,7 +1961,7 @@
     "Dah Terklik Link Scam? Buat 4 Benda Ni Segera",
     "'Polis' Suruh Tinggal Kad ATM? Ini Scam RM1 Juta"
    ],
-   "prev_score": 82,
+   "prev_score": 81,
    "quiz": [
     {
      "a": 0,
@@ -2291,6 +2135,174 @@
    "why": "Timbalan Menteri Komunikasi Teo Nie Ching pada 4 Dis 2026 berkata kerugian scam dalam talian tahun ini mencecah RM1.7 bilion daripada 61,876 kes setakat November, dengan skim pelaburan palsu paling teruk (lebih RM672 juta); permintaan turun kandungan scam naik dua kali ganda kepada 208,658 (setakat 15 Nov) dan TikTok (103,149) kini mengatasi Facebook (85,203) sebagai platform utama scammer (Malay Mail). Laporan 'State of Scams in Malaysia 2026' (GASA) pula dapati 53% mangsa rugi lebih sekali (purata 2.3 kali), manakala KDN beritahu Dewan Rakyat pada 25 Nov rakyat rugi RM7.33 bilion akibat scam dalam talian sejak 2023 (192,869 kes). Taktik semasa termasuk SMS 'saman PDRM' RM150 ke laman MyBayar palsu (MyCERT), app palsu 'BNM Mobile Security' yang curi data kad melalui NFC, dan 'polis' palsu yang suruh mangsa tinggalkan kad ATM sehingga dua mangsa rugi lebih RM1.18 juta (Bernama, 17 Nov). Pada 3 Dis, Menteri Luar Mohamad Hasan beritahu Dewan Rakyat 1,798 rakyat Malaysia mangsa sindiket scam kerja luar negara telah diselamatkan, dan nasihatkan keluarga jangan bayar pihak yang minta RM10,000 atau RM20,000 kononnya untuk bebaskan ahli keluarga (Malay Mail). Laporan GASA yang sama (Bernama, 26 Nov) dapati separuh mangsa yang rugi tidak membuat laporan, tetapi 28% daripada yang melapor berjaya dapat balik sebahagian atau semua wang, jadi lapor segera ke 997 masih penting."
   },
   {
+   "angle": "Video 'emas melantun semula, patut kejar atau tunggu?': terangkan kenapa harga jatuh kemudian naik, beza harga beli dan jual balik, dan beli berperingkat berbanding sekali gus. Tegaskan harga emas boleh terus turun naik, ini bukan nasihat pelaburan, dan jangan guna duit kecemasan.",
+   "cat": "kewangan",
+   "competition": {
+    "level": "tinggi",
+    "checked": "9 Dis 2026",
+    "note": "Carian 9 Dis masih didominasi video emas Antam Indonesia dan satu Shorts Inggeris 'beli atau tunggu 9–10 Dis'; belum jumpa video BM Malaysia terbaru. Sudut beza harga beli vs jual balik 916 dan kesan keputusan Fed masih kosong."
+   },
+   "faq": [
+    {
+     "a": "Pada 8.33 malam 4 Dis, harga jual MKS di hargaemas.com.my ialah RM510.74 segram (beli balik RM504.05), tanpa upah dan premium kedai; semak harga kedai sebelum beli.",
+     "q": "Harga emas sekarang berapa segram?"
+    },
+    {
+     "q": "Kenapa harga emas jatuh?",
+     "a": "Emas dunia turun dari puncak lebih US$5,500 seauns pada Mac ke sekitar US$3,760 pada 7 Dis, dipengaruhi kadar faedah AS yang naik dan dolar kukuh."
+    },
+    {
+     "a": "Tiada siapa boleh jamin; peniaga jangka julat US$3,600–US$3,700 seauns hingga hujung tahun dan mungkin pulih tahun depan, tetapi itu hanya pandangan.",
+     "q": "Harga emas akan naik balik ke?"
+    },
+    {
+     "a": "Boleh, peniaga lapor ramai orang muda beli bar kecil 0.2g, 0.5g dan 1g.",
+     "q": "Boleh ke beli emas sikit-sikit?"
+    },
+    {
+     "a": "Tidak digalakkan, kerana harga emas boleh turun naik dan korang mungkin terpaksa jual rugi bila perlukan duit segera.",
+     "q": "Patut ke guna duit simpanan kecemasan beli emas?"
+    }
+   ],
+   "icon": "gold",
+   "id": "harga-emas-turun-beli",
+   "ideas": [
+    "Emas Naik Balik Atas RM500/g: Kejar Atau Tunggu?",
+    "Bar Emas 1g: Berbaloi Untuk Pemula?",
+    "Kenapa Harga Emas Jatuh Dari Puncak RM700?",
+    "Harga Beli vs Jual Balik Emas: Jangan Tertipu",
+    "Akaun Emas Bank vs Emas Fizikal: Mana Sesuai?"
+   ],
+   "prev_score": 82,
+   "quiz": [
+    {
+     "a": 2,
+     "o": [
+      "RM350",
+      "RM700",
+      "RM511"
+     ],
+     "q": "Harga jual MKS emas pada malam 4 Dis 2026 sekitar berapa segram?"
+    },
+    {
+     "a": 0,
+     "o": [
+      "Mac 2026",
+      "Ogos 2026",
+      "Disember 2025"
+     ],
+     "q": "Emas dunia capai puncak lebih US$5,500 seauns pada bulan…"
+    },
+    {
+     "a": 2,
+     "o": [
+      "10g dan 20g",
+      "50g ke atas",
+      "0.2g, 0.5g dan 1g"
+     ],
+     "q": "Saiz bar emas yang popular dalam kalangan pembeli muda?"
+    }
+   ],
+   "score": 80,
+   "seo": {
+    "hashtags": [
+     "#HargaEmas",
+     "#Emas916",
+     "#PelaburanEmas",
+     "#TipsKewangan",
+     "#ImranWafi"
+    ],
+    "keywords": [
+     "harga emas hari ini malaysia",
+     "harga emas naik disember 2026",
+     "beli emas 1 gram",
+     "harga emas 916 segram",
+     "patut beli emas sekarang"
+    ],
+    "tags": [
+     "harga emas",
+     "emas 916",
+     "emas 999",
+     "beli emas",
+     "pelaburan emas",
+     "emas fizikal",
+     "akaun emas",
+     "tips kewangan"
+    ],
+    "thumbs": [
+     "EMAS NAIK BALIK!",
+     "KEJAR ATAU TUNGGU?",
+     "RM450 KE RM510"
+    ]
+   },
+   "shorts": [
+    {
+     "beat": "Tunjuk garis masa ringkas emas 916: sekitar RM700 segram Jan–Feb, RM520–530 masa Raya, kini kira-kira RM450 (The Star). Harga boleh jatuh, jadi beli ikut kemampuan.",
+     "hook": "Ramai kata emas tak pernah rugi. Tahun ni buktikan lain.",
+     "title": "Emas Tak Pernah Turun? Mitos!"
+    },
+    {
+     "beat": "Kira atas skrin: 10g × (RM700 − RM450) = kira-kira RM2,500 susut nilai, guna harga anggaran The Star. Ingatkan untung rugi hanya jadi nyata bila korang jual.",
+     "hook": "Kalau beli 10 gram emas 916 awal tahun, nilainya dah susut banyak.",
+     "title": "RM700 Jadi RM450: Kira Bezanya"
+    },
+    {
+     "beat": "Jangan guna duit kecemasan, jangan masuk skim emas yang janji pulangan tetap, dan beli dari peniaga berlesen sambil tanya harga jual balik sebelum bayar.",
+     "hook": "Harga emas turun, tapi jangan beli macam ni.",
+     "title": "3 Silap Beli Emas Masa Harga Jatuh"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Rates.my (3 Dis 2026)",
+     "url": "https://rates.my/gold-prices"
+    },
+    {
+     "name": "hargaemas.com.my (3 Dis 2026, 9.43 malam)",
+     "url": "https://hargaemas.com.my/"
+    },
+    {
+     "name": "The Star (30 Nov 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/11/30/gold-price-correction-sparks-renewed-buying-interest"
+    },
+    {
+     "name": "Kosmo (1 Dis 2026)",
+     "url": "https://www.kosmo.com.my/2026/12/01/harga-emas-kembali-menjunam-selepas-naik-tiga-hari/"
+    },
+    {
+     "name": "HRGMS hargaemas.com.my (2 Dis 2026)",
+     "url": "https://hargaemas.com.my/harga-emas-hari-ini-2-12-2026-naik-rm481-21/"
+    },
+    {
+     "name": "hargaemas.com.my (3 Dis 2026)",
+     "url": "https://hargaemas.com.my/harga-emas-hari-ini-3-12-2026-naik-rm490-13/"
+    },
+    {
+     "name": "Bernama (3 Dis 2026)",
+     "url": "https://www.bernama.com/en/news.php?id=2643429"
+    },
+    {
+     "name": "The Star (4 Dis 2026)",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/looming-fed-hike-weighs-on-ringgit"
+    },
+    {
+     "name": "Bernama (4 Dis 2026)",
+     "url": "https://bernama.com/en/news.php?id=2643870"
+    },
+    {
+     "name": "Business Recorder (7 Dis 2026): emas spot",
+     "url": "https://www.brecorder.com/news/40452400"
+    },
+    {
+     "name": "CoinDesk (9 Dis 2026)",
+     "url": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected"
+    }
+   ],
+   "status": "naik",
+   "title": "Harga emas kembali atas RM500/g: beli atau tunggu?",
+   "why": "The Star (30 Nov 2026) lapor harga emas 916 turun dari kira-kira RM530 ke RM450 segram dalam penurunan terkini, berbanding sekitar RM700 pada Jan–Feb 2026, selepas emas dunia jatuh dari puncak lebih US$5,500 seauns pada Mac; peniaga kata jualan bar kecil 0.2g, 0.5g dan 1g naik semula. Harga kini terus melantun: selepas jatuh pada 1 Dis (Kosmo), harga jual MKS di hargaemas.com.my naik ke RM501.57 segram pada malam 3 Dis dan RM510.74 segram (harga beli balik RM504.05) pada 8.33 malam 4 Dis, belum termasuk upah dan premium kedai. Rates.my (3 Dis) pula catat harga beli 916 di kedai besar sekitar RM565–RM572 segram tetapi harga jual balik hanya RM443.54, jadi beza beli dan jual balik besar; Penasihat Persatuan Tukang Emas jangka emas dunia sekitar US$3,600–US$3,700 seauns hingga hujung tahun, bergantung kadar faedah AS. Niaga hadapan emas Bursa Malaysia ditutup lebih tinggi pada 3 Dis dengan kontrak Disember di US$3,676.60 seauns, selepas emas sempat jatuh bawah US$3,500 akibat tekanan kecairan (Bernama). Minggu ini, keputusan kadar faedah Fed (mesyuarat 8–9 Dis, pasaran jangka kenaikan 25 mata asas) boleh menggerakkan harga emas dan ringgit (The Star, 4 Dis). Bernama (4 Dis) lapor niaga hadapan emas Bursa Malaysia ditutup lebih rendah dengan kontrak Disember di US$3,644.50 seauns, manakala harga fizikal LBMA ditetapkan US$3,765.05 seauns pada 3 Dis. Pada awal 7 Dis, emas spot turun 0.8% ke US$3,759.57 seauns selepas naik kira-kira 3.7% minggu sebelumnya (Business Recorder), dan pada 9 Dis waktu AS Fed menaikkan kadar ke 4.00%–4.25% serta mengunjurkan kenaikan 50 mata asas lagi pada 2027 (CoinDesk); kadar faedah lebih tinggi biasanya menekan harga emas kerana pulangan simpanan tunai jadi lebih menarik."
+  },
+  {
    "angle": "Tutorial praktikal hujung tahun: senarai pelepasan yang masih sempat digunakan sebelum 31 Dis, beza TP1, TP2 dan TP3, dan bila hantar TP1 kepada HR supaya sempat gaji Disember. Ingatkan tuntut yang benar sahaja, simpan resit 7 tahun, dan e-Filing tetap wajib.",
    "cat": "kewangan",
    "competition": {
@@ -2330,7 +2342,7 @@
     "Beli Phone & Laptop, Boleh Kurangkan PCB?",
     "Dapat E-mel CP500? Ini Penjelasan LHDN"
    ],
-   "prev_score": 82,
+   "prev_score": 81,
    "quiz": [
     {
      "a": 1,
@@ -2360,7 +2372,7 @@
      "q": "Borang untuk pekerja yang tukar kerja pertengahan tahun ialah…"
     }
    ],
-   "score": 81,
+   "score": 80,
    "seo": {
     "hashtags": [
      "#PCB",
@@ -2428,11 +2440,156 @@
    "why": "RinggitPlus (24 Nov 2026) ingatkan pekerja boleh hantar borang TP1 kepada HR atau bahagian gaji (bukan LHDN) untuk tuntut pelepasan yang belum dikira dalam gaji, seperti gaya hidup sehingga RM2,500, sukan RM1,000 dan perubatan diri/keluarga sehingga RM10,000, supaya potongan PCB baki bulan tahun ini lebih rendah. Dalam contoh artikel, pekerja bergaji RM5,000 yang tuntut RM3,500 pelepasan melalui TP1 jimat RM210 dari Okt hingga Dis (PCB turun dari RM110 ke RM40 sebulan). Tiada tarikh akhir tetap, tetapi borang yang sampai selepas cut-off payroll hanya berkuat kuasa bulan berikutnya, dan pelepasan yang sama masih perlu diisi dalam e-Filing. Sin Chew (30 Nov) pula ingatkan perbelanjaan pelepasan cukai Tahun Taksiran 2026 seperti perubatan, pendidikan, insurans, gaya hidup dan sukan secara umumnya mesti berlaku antara 1 Jan hingga 31 Dis 2026, dan bayaran pada 2027 biasanya tidak boleh dituntut untuk 2026. Dalam masa sama, LHDN (The Star, 30 Nov) mohon maaf selepas e-mel peringatan CP500 dihantar dan mengelirukan pembayar cukai: pengecualian penalti ansuran CP500 untuk individu berpendapatan penggajian kekal bagi Tahun Taksiran 2026, mereka yang hanya ada gaji boleh abaikan notis dan e-mel itu, manakala yang ada pendapatan lain (sewa, faedah, royalti) tidak akan didenda tetapi digalakkan bayar secara sukarela."
   },
   {
+   "id": "tabung-haji-rm15000-giliran",
+   "cat": "kewangan",
+   "status": "naik",
+   "score": 79,
+   "prev_score": null,
+   "icon": "salary",
+   "app": {
+    "name": "THiJARI (Tabung Haji)",
+    "url": "https://apps.apple.com/my/app/tabung-haji/id1497670808"
+   },
+   "deadline": "Pendaftar haji sedia ada perlu simpanan RM15,000 menjelang 31 Dis 2028; senarai giliran disemak mulai 1 Jan 2029",
+   "title": "Syarat RM15,000 Tabung Haji: 4.1 juta pendeposit ada 2 tahun",
+   "why": "Pada 7 Dis 2026, Menteri di JPM (Hal Ehwal Agama) Dr Zulkifli Hasan beritahu Dewan Negara kira-kira 4.1 juta pendeposit Tabung Haji yang sudah mendaftar haji diberi sehingga 31 Dis 2028 untuk kumpul simpanan sekurang-kurangnya RM15,000 bagi kekalkan kedudukan giliran, dan senarai giliran akan disemak mulai 1 Jan 2029 dengan prinsip 'siapa daftar dahulu didahulukan' dikekalkan (Bernama). Kira-kira 80% pendaftar masih ada simpanan bawah RM15,000; giliran sekarang hampir 150 tahun dengan kuota 31,600 jemaah setahun, dan syarat ini dijangka memendekkan kepada sekitar 70 tahun. RM15,000 meliputi kira-kira 45% kos haji, baki 55% disubsidi melalui Bantuan Kewangan Haji (HAFIS), manakala pemohon rayuan perlu simpanan cukup untuk kos penuh lebih RM33,300 (Bernama, 7 Dis).",
+   "angle": "Terangkan syarat RM15,000 dengan tenang: siapa terkesan, tarikh akhir 31 Dis 2028, dan kira berapa perlu simpan sebulan untuk capai sasaran. Tunjuk cara semak baki dan tambah simpanan dalam THiJARI; agihan TH tidak dijamin dan boleh berubah setiap tahun.",
+   "ideas": [
+    "Syarat RM15,000 Tabung Haji: Giliran Korang Selamat?",
+    "Kira Simpanan Sebulan Untuk Capai RM15,000 TH",
+    "Cara Semak Giliran Haji & Baki Dalam THiJARI",
+    "Kenapa Giliran Haji 150 Tahun Boleh Jadi 70 Tahun",
+    "Tabung Am vs Tabung Istito'ah: Apa Beza?"
+   ],
+   "competition": {
+    "level": "tinggi",
+    "note": "Carian YouTube 10 Dis hanya jumpa klip berita Bahasa Inggeris tentang gesaan hapuskan syarat RM15k dan tutorial lama cara tambah simpanan TH; tiada video BM terkini yang terangkan tarikh akhir 31 Dis 2028 dan kira simpanan bulanan.",
+    "checked": "10 Dis 2026"
+   },
+   "seo": {
+    "keywords": [
+     "syarat rm15000 tabung haji",
+     "giliran haji rm15000",
+     "tarikh akhir simpanan tabung haji 2028",
+     "cara semak giliran haji",
+     "tabung istitoah tabung haji"
+    ],
+    "tags": [
+     "tabung haji",
+     "rm15000",
+     "giliran haji",
+     "thijari",
+     "simpanan haji",
+     "haji 2029",
+     "tabung istitoah",
+     "kewangan islam"
+    ],
+    "hashtags": [
+     "#TabungHaji",
+     "#GiliranHaji",
+     "#RM15000",
+     "#THiJARI",
+     "#KewanganPeribadi"
+    ],
+    "thumbs": [
+     "RM15K ATAU HILANG GILIRAN?",
+     "TARIKH AKHIR 2028",
+     "150 TAHUN JADI 70?"
+    ]
+   },
+   "shorts": [
+    {
+     "title": "Mitos vs fakta: syarat RM15k TH",
+     "hook": "Ada orang kata giliran haji korang terus hangus kalau simpanan tak cukup RM15,000. Betul ke?",
+     "beat": "Terangkan pendaftar sedia ada diberi sehingga 31 Dis 2028 untuk capai RM15,000 dan senarai giliran disemak mulai 1 Jan 2029, dengan prinsip siapa daftar dahulu dikekalkan."
+    },
+    {
+     "title": "Kira: berapa nak simpan sebulan?",
+     "hook": "Simpanan TH korang baru RM6,000? Ini kiraan nak capai RM15,000 sebelum 2028 tamat.",
+     "beat": "Tunjuk kiraan mudah: baki yang kurang dibahagi bilangan bulan sehingga Dis 2028, dan cara tetapkan pindahan bulanan ke akaun TH."
+    },
+    {
+     "title": "Semak baki TH dalam 20 saat",
+     "hook": "Jangan teka baki Tabung Haji korang, semak terus dalam telefon.",
+     "beat": "Rakaman skrin THiJARI: log masuk, lihat baki, kemudian tunjuk cara tambah simpanan; ingatkan 80% pendaftar masih bawah RM15,000."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Siapa yang kena syarat simpanan RM15,000 ni?",
+     "a": "Menurut menteri, kira-kira 4.1 juta pendeposit yang sudah mendaftar haji perlu ada sekurang-kurangnya RM15,000 untuk kekalkan kedudukan giliran (Bernama, 7 Dis 2026)."
+    },
+    {
+     "q": "Bila tarikh akhir nak cukupkan RM15,000?",
+     "a": "Pendaftar sedia ada diberi sehingga 31 Disember 2028, dan senarai giliran disemak mulai 1 Januari 2029."
+    },
+    {
+     "q": "Kalau tak cukup, giliran terus hilang ke?",
+     "a": "Kerajaan kata prinsip siapa daftar dahulu dikekalkan untuk yang capai syarat, tetapi butiran apa berlaku pada yang tidak capai perlu disemak terus dengan Tabung Haji."
+    },
+    {
+     "q": "Kenapa TH buat syarat ni?",
+     "a": "Giliran kini hampir 150 tahun dengan kuota 31,600 setahun, dan syarat RM15,000 dijangka memendekkan kepada sekitar 70 tahun serta kurangkan penangguhan tawaran haji."
+    },
+    {
+     "q": "RM15,000 tu dah cukup untuk kos haji penuh?",
+     "a": "Tidak, RM15,000 meliputi kira-kira 45% kos haji dan baki 55% disubsidi melalui HAFIS, manakala pemohon rayuan perlu cukup kos penuh lebih RM33,300."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Bila tarikh akhir pendaftar haji capai simpanan RM15,000?",
+     "o": [
+      "31 Dis 2026",
+      "31 Dis 2028",
+      "1 Jan 2030"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Berapa kuota jemaah haji Malaysia setahun yang disebut menteri?",
+     "o": [
+      "31,600",
+      "50,000",
+      "14,600"
+     ],
+     "a": 0
+    },
+    {
+     "q": "RM15,000 meliputi lebih kurang berapa peratus kos haji?",
+     "o": [
+      "25%",
+      "100%",
+      "45%"
+     ],
+     "a": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "Bernama (7 Dis 2026)",
+     "url": "https://www.bernama.com/en/news.php?id=2644782"
+    },
+    {
+     "name": "Malaysiakini: syarat RM15,000 pendekkan giliran",
+     "url": "https://www.malaysiakini.com/news/887533-syarat-simpanan-rm15000-berpotensi-pendekkan-giliran-haji-kepada-bawah-70-tahun"
+    },
+    {
+     "name": "The Star (9 Okt 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/10/09/just-over-80-of-registered-tabung-haji-depositors-less-thanrm15000-in-savings-says-minister"
+    },
+    {
+     "name": "eCentral.my: Seruan Istito'ah",
+     "url": "https://ecentral.my/seruan-istitoah/"
+    }
+   ]
+  },
+  {
    "id": "bap-rm200-2027",
    "cat": "kewangan",
    "status": "naik",
    "score": 78,
-   "prev_score": null,
+   "prev_score": 78,
    "icon": "learn",
    "deadline": "Sesi persekolahan 2027 bermula 4 Jan 2027; tarikh agihan BAP belum diumumkan",
    "title": "BAP RM200 2027: ibu bapa kena ambil sendiri di sekolah",
@@ -2565,199 +2722,11 @@
    ]
   },
   {
-   "angle": "Video tenang dan praktikal: apa yang berlaku (gangguan + rancangan jual pegangan BigPay), apa yang masih boleh guna, cara minta keluarkan wang secara rasmi, dan amaran scammer yang menyamar 'support BigPay'. Ingatkan jangan simpan semua duit dalam satu e-wallet dan jangan panik ikut khabar angin.",
-   "app": {
-    "name": "BigPay"
-   },
-   "cat": "kewangan",
-   "competition": {
-    "level": "tinggi",
-    "note": "Carian 10 Dis hanya jumpa satu Shorts Bahasa Inggeris tentang gangguan BigPay dan tutorial lama cara reload/withdraw; tiada video BM terkini terangkan gangguan dan langkah selamat. Sudut 'apa nak buat sekarang' masih kosong.",
-    "checked": "10 Dis 2026"
-   },
-   "deadline": "Tiada tarikh pemulihan lagi (kemas kini 7 Dis 2026, 4.26 petang)",
-   "faq": [
-    {
-     "a": "BigPay sekat sementara top-up dompet termasuk DuitNow masuk sambil membaiki masalah pada saluran top-up (Lowyat.NET, 2 Dis).",
-     "q": "Kenapa BigPay tak boleh top-up sekarang?"
-    },
-    {
-     "a": "BigPay kata dana sedia ada termasuk dalam Stash kekal selamat, walaupun pengeluaran Stash lambat.",
-     "q": "Duit dalam BigPay dengan Stash selamat ke?"
-    },
-    {
-     "a": "Ya, BigPay kata akses akaun dan belanja guna kad tidak terjejas.",
-     "q": "Kad BigPay masih boleh guna untuk belanja?"
-    },
-    {
-     "a": "Pastikan butiran akaun bank dalam app sudah disahkan kerana pengeluaran hanya diproses untuk akaun yang disahkan, kemudian e-mel support.my@bigpayme.com.",
-     "q": "Macam mana nak keluarkan duit kalau perlu segera?"
-    },
-    {
-     "a": "Belum diumumkan; setakat petang 7 Dis gangguan top-up masih berterusan dan BigPay hanya kata akan maklumkan secepat mungkin (Lowyat.NET).",
-     "q": "Bila BigPay pulih sepenuhnya?"
-    }
-   ],
-   "icon": "card",
-   "id": "bigpay-gangguan-topup-stash",
-   "ideas": [
-    "BigPay Bermasalah: Duit Korang Selamat Ke?",
-    "Cara Keluarkan Duit Dari Stash BigPay Sekarang",
-    "BNM Campur Tangan Isu BigPay: Apa Maksudnya?",
-    "Amaran: Scammer Menyamar Support BigPay",
-    "Jangan Simpan Semua Duit Dalam Satu E-Wallet"
-   ],
-   "prev_score": 79,
-   "quiz": [
-    {
-     "a": 0,
-     "o": [
-      "Top-up dompet",
-      "Belanja guna kad",
-      "Log masuk akaun"
-     ],
-     "q": "Ciri BigPay mana yang disekat sementara?"
-    },
-    {
-     "a": 2,
-     "o": [
-      "@gmail.com",
-      "@bigpay-support.com",
-      "@bigpayme.com"
-     ],
-     "q": "E-mel rasmi BigPay mesti berakhir dengan…"
-    },
-    {
-     "a": 1,
-     "o": [
-      "Dibatalkan terus",
-      "Lambat kerana permintaan tinggi",
-      "Kena caj 10%"
-     ],
-     "q": "Apa jadi pada pengeluaran dari Stash?"
-    }
-   ],
-   "score": 77,
-   "seo": {
-    "hashtags": [
-     "#BigPay",
-     "#EWallet",
-     "#DuitNow",
-     "#TipsKewangan",
-     "#ImranWafi"
-    ],
-    "keywords": [
-     "bigpay tak boleh top up",
-     "bigpay stash tak boleh keluar",
-     "bigpay masalah 2026",
-     "cara keluarkan duit bigpay",
-     "bigpay selamat ke"
-    ],
-    "tags": [
-     "bigpay",
-     "bigpay stash",
-     "bigpay top up",
-     "e-wallet malaysia",
-     "duitnow",
-     "masalah bigpay",
-     "tips kewangan",
-     "imran wafi"
-    ],
-    "thumbs": [
-     "BIGPAY BERMASALAH!",
-     "DUIT SELAMAT KE?",
-     "STASH TAK KELUAR?"
-    ]
-   },
-   "shorts": [
-    {
-     "beat": "Mitos vs fakta: BigPay kata dana termasuk Stash kekal selamat dan kad masih boleh guna, cuma top-up dan pengeluaran Stash terganggu (Lowyat.NET, 2 Dis).",
-     "hook": "Ramai panik BigPay tak boleh top-up. Duit korang hilang ke?",
-     "title": "BigPay Down: Duit Hilang? Fakta!"
-    },
-    {
-     "beat": "Tunjuk skrin e-mel ke support.my@bigpayme.com dan pantau saluran rasmi BigPay; terangkan tiada tarikh pemulihan penuh lagi.",
-     "hook": "Nak keluarkan duit dari BigPay sekarang? Ini saluran rasmi.",
-     "title": "Cara Minta Keluar Duit BigPay"
-    },
-    {
-     "beat": "BigPay pesan hanya percaya e-mel berakhir @bigpayme.com dan media sosial rasmi; jangan beri OTP atau kata laluan kepada sesiapa yang tawar 'bantu keluarkan duit'.",
-     "hook": "Bila app bermasalah, scammer pun mula muncul.",
-     "title": "Awas Support BigPay Palsu!"
-    }
-   ],
-   "sources": [
-    {
-     "name": "NST (7 Dis 2026)",
-     "url": "https://www.nst.com.my/amp/business/corporate/2026/12/1594365/bank-negara-reiterates-directive-bigpay-resolve-customers-fund"
-    },
-    {
-     "name": "Lowyat.NET (7 Dis 2026)",
-     "url": "https://www.lowyat.net/2026/411019/bigpay-service-disruption-ongoing/"
-    },
-    {
-     "name": "Berita Harian (Dis 2026)",
-     "url": "https://www.bharian.com.my/bisnes/lain-lain/2026/12/1742429/bnm-arah-bigpay-jelaskan-punca-gangguan-perkhidmatan-percepat"
-    },
-    {
-     "name": "Malaysian Review (4 Dis 2026)",
-     "url": "https://www.malaysianreview.com/tech/bigpay-disruption/"
-    },
-    {
-     "name": "Fintech News Malaysia (4 Dis 2026)",
-     "url": "https://fintechnews.my/62814/payments-remittance-malaysia/bigpay-disruption-bnm/"
-    },
-    {
-     "name": "Fintech News Malaysia (3 Dis 2026)",
-     "url": "https://fintechnews.my/62773/e-wallets-malaysia/bigpay-disruption/"
-    },
-    {
-     "name": "NST (Dis 2026): BNM arah BigPay jelaskan gangguan",
-     "url": "https://www.nst.com.my/business/corporate/2026/12/1591421/bank-negara-orders-bigpay-explain-service-disruptions-expedite"
-    },
-    {
-     "name": "Lowyat.NET (2 Dis 2026)",
-     "url": "https://www.lowyat.net/2026/410723/bigpay-wallet-top-up-withdrawal-issues/"
-    },
-    {
-     "name": "The Star (2 Dis 2026)",
-     "url": "https://www.thestar.com.my/business/business-news/2026/12/02/airasia-co-founder-fernandes-faces-fresh-trouble-at-fintech-arm"
-    },
-    {
-     "name": "NST (1 Dis 2026)",
-     "url": "https://www.nst.com.my/news/nation/2026/12/1590443/bigpay-users-fume-over-fund-access-transaction-problems"
-    },
-    {
-     "name": "Business Today (2 Dis 2026)",
-     "url": "https://www.businesstoday.com.my/2026/12/02/tony-fernandes-bigpay-suffers-days-of-service-disruption/"
-    },
-    {
-     "name": "Bloomberg (2 Dis 2026)",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-02/airasia-co-founder-fernandes-faces-fresh-trouble-at-fintech-arm"
-    },
-    {
-     "name": "New Fortune Times (2 Dis 2026)",
-     "url": "https://www.newfortunetimes.com/bigpay-service-disruptions-hit-customers-as-capital-a-unit-seeks-stake-sale/"
-    },
-    {
-     "name": "The Edge (Dis 2026)",
-     "url": "https://theedgemalaysia.com/node/828215"
-    },
-    {
-     "name": "ecentral.my – Senarai bantuan & pengumuman minggu ini (7 Dis 2026)",
-     "url": "https://ecentral.my/senarai-bantuan-kerajaan-pengumuman-minggu-ini-7-dis-2026/"
-    }
-   ],
-   "status": "naik",
-   "title": "BigPay sekat top-up & pengeluaran Stash lambat: apa nak buat",
-   "why": "BigPay mengesahkan sejak 1 Dis 2026 bahawa top-up dompet dan pindahan DuitNow masuk disekat sementara dan pengeluaran Stash lambat, dan kemas kini Lowyat.NET (7 Dis, 4.26 petang) menyatakan gangguan masih berterusan tanpa tarikh pemulihan; BigPay mohon maaf kerana jumlah permintaan yang luar biasa tinggi melambatkan respons, dan menegaskan dana pengguna kekal dilindungi. Bayaran DuitNow QR, pindahan antarabangsa, bayar bil, belanja guna kad BigPay dan MovePay dalam app AirAsia MOVE masih berfungsi, manakala BNM sudah mengarahkan BigPay menjelaskan punca gangguan dan mempercepat pemulihan (Fintech News Malaysia, 4 Dis). NST (2 Dis) lapor BigPay ada kira-kira 1.7 juta pengguna aktif pada suku kedua 2026 dan Capital A mendahulukan RM9.82 juta kepadanya antara Julai dan September ketika pegangan BigPay dirancang untuk dijual; pengeluaran Stash dipohon melalui e-mel support.my@bigpayme.com dengan butiran bank untuk pengesahan (ecentral.my, 7 Dis). Pada malam 7 Dis, BNM sekali lagi mengarahkan BigPay menyelesaikan masalah pindahan dan pengeluaran dana, berkata ia memantau proses permohonan pengeluaran dan akan ambil tindakan penyeliaan serta penguatkuasaan jika institusi gagal patuhi keperluan (NST/Bernama, 7 Dis). Sehingga pagi 10 Dis, tiada kenyataan pemulihan penuh ditemui; pengguna yang perlukan dana segera disaran guna saluran yang masih berfungsi atau mohon pengeluaran Stash melalui e-mel."
-  },
-  {
    "id": "sjkp-rumah-pekerja-gig",
    "cat": "kewangan",
    "status": "naik",
-   "score": 77,
-   "prev_score": null,
+   "score": 76,
+   "prev_score": 77,
    "icon": "salary",
    "title": "Tiada slip gaji? Pekerja gig boleh mohon pinjaman rumah SJKP hingga RM500k",
    "why": "RinggitPlus (9 Dis 2026) terangkan Skim Jaminan Kredit Perumahan (SJKP) di bawah MOF membolehkan pekerja gig, rider, freelancer dan peniaga kecil tanpa slip gaji memohon pembiayaan rumah pertama sehingga RM500,000 (SJKP Madani sehingga RM360,000) tanpa wang pendahuluan dan tempoh sehingga 35 tahun, dengan penyata bank 6 bulan, borang cukai, rekod KWSP atau lesen perniagaan sebagai bukti pendapatan. Syaratnya warganegara 18 tahun ke atas, pendapatan bulanan pemohon utama tidak melebihi RM11,000 dan jumlah bayaran hutang termasuk pinjaman baharu tidak melebihi 65% pendapatan kasar; permohonan dibuat melalui bank yang menyertai. Pada 7 Dis, Timbalan Menteri Aiman Athirah Sabu berkata KPKT sedang mengkaji penilaian kelayakan guna rekod pendapatan gig, transaksi e-wallet dan jualan e-dagang, tetapi ia masih cadangan tanpa tarikh; Belanjawan 2027 memperuntukkan jaminan SJKP sehingga RM20 bilion untuk 80,000 pembeli rumah pertama.",
@@ -2881,149 +2850,192 @@
    ]
   },
   {
-   "id": "elaun-pasca-cuti-bersalin-perkeso",
-   "cat": "kewangan",
-   "status": "stabil",
-   "score": 76,
-   "icon": "aid",
+   "angle": "Video tenang dan praktikal: apa yang berlaku (gangguan + rancangan jual pegangan BigPay), apa yang masih boleh guna, cara minta keluarkan wang secara rasmi, dan amaran scammer yang menyamar 'support BigPay'. Ingatkan jangan simpan semua duit dalam satu e-wallet dan jangan panik ikut khabar angin.",
    "app": {
-    "name": "PERKESO",
-    "url": "https://www.perkeso.gov.my"
+    "name": "BigPay"
    },
-   "deadline": "Pindaan Akta 800 lulus Dewan Rakyat 3 Dis 2026; tarikh kuat kuasa belum diumumkan",
-   "title": "Elaun Pasca Cuti Bersalin PERKESO: 80% gaji hingga 30 hari",
-   "why": "Pada 3 Dis 2026, Menteri Sumber Manusia R. Ramanan membentangkan pindaan Akta Sistem Insurans Pekerjaan (Akta 800) di Dewan Rakyat untuk memperkenalkan Elaun Pasca Cuti Bersalin (EPCB), dan RinggitPlus (4 Dis) lapor rang undang-undang itu diluluskan hari yang sama (Bernama). Ibu yang mengambil cuti tanpa gaji atau cuti sakit selepas cuti bersalin 98 hari boleh dapat 80% gaji bulanan anggapan, dibayar harian sehingga 30 hari; contohnya gaji anggapan RM3,000 boleh dapat maksimum RM2,400. Syaratnya kembali bekerja dengan majikan sama, ada sekurang-kurangnya 12 bulan caruman dalam 24 bulan sebelum cuti bersalin, dan mohon kepada PERKESO dalam 60 hari selepas kembali bekerja; ia dibiayai dana SIP sedia ada dan tarikh kuat kuasa belum diumumkan.",
-   "angle": "Terangkan siapa layak, cara kira 80% gaji dengan contoh RM3,000, dan apa ibu bekerja perlu sediakan (kelulusan cuti majikan, rekod caruman SIP) sementara tunggu tarikh kuat kuasa rasmi.",
-   "ideas": [
-    "Elaun 80% Gaji Lepas Cuti Bersalin: Siapa Layak?",
-    "Cara Kira Elaun Pasca Cuti Bersalin PERKESO",
-    "Cuti Bersalin 98 Hari + 30 Hari Elaun: Faham Betul",
-    "5 Syarat EPCB Yang Ibu Bekerja Wajib Tahu",
-    "EPCB Bila Mula? Apa Kita Tahu Setakat Ni"
-   ],
+   "cat": "kewangan",
    "competition": {
     "level": "tinggi",
-    "checked": "7 Dis 2026",
-    "note": "Carian 7 Dis tidak jumpa video BM tentang EPCB selepas pindaan 3 Dis; yang ada hanya video lama elaun PERKESO lain. Sudut syarat + kira elaun masih kosong."
+    "note": "Carian 10 Dis hanya jumpa satu Shorts Bahasa Inggeris tentang gangguan BigPay dan tutorial lama cara reload/withdraw; tiada video BM terkini terangkan gangguan dan langkah selamat. Sudut 'apa nak buat sekarang' masih kosong.",
+    "checked": "10 Dis 2026"
    },
+   "deadline": "Tiada tarikh pemulihan lagi (kemas kini 7 Dis 2026, 4.26 petang)",
+   "faq": [
+    {
+     "a": "BigPay sekat sementara top-up dompet termasuk DuitNow masuk sambil membaiki masalah pada saluran top-up (Lowyat.NET, 2 Dis).",
+     "q": "Kenapa BigPay tak boleh top-up sekarang?"
+    },
+    {
+     "a": "BigPay kata dana sedia ada termasuk dalam Stash kekal selamat, walaupun pengeluaran Stash lambat.",
+     "q": "Duit dalam BigPay dengan Stash selamat ke?"
+    },
+    {
+     "a": "Ya, BigPay kata akses akaun dan belanja guna kad tidak terjejas.",
+     "q": "Kad BigPay masih boleh guna untuk belanja?"
+    },
+    {
+     "a": "Pastikan butiran akaun bank dalam app sudah disahkan kerana pengeluaran hanya diproses untuk akaun yang disahkan, kemudian e-mel support.my@bigpayme.com.",
+     "q": "Macam mana nak keluarkan duit kalau perlu segera?"
+    },
+    {
+     "a": "Belum diumumkan; setakat petang 7 Dis gangguan top-up masih berterusan dan BigPay hanya kata akan maklumkan secepat mungkin (Lowyat.NET).",
+     "q": "Bila BigPay pulih sepenuhnya?"
+    }
+   ],
+   "icon": "card",
+   "id": "bigpay-gangguan-topup-stash",
+   "ideas": [
+    "BigPay Bermasalah: Duit Korang Selamat Ke?",
+    "Cara Keluarkan Duit Dari Stash BigPay Sekarang",
+    "BNM Campur Tangan Isu BigPay: Apa Maksudnya?",
+    "Amaran: Scammer Menyamar Support BigPay",
+    "Jangan Simpan Semua Duit Dalam Satu E-Wallet"
+   ],
+   "prev_score": 77,
+   "quiz": [
+    {
+     "a": 0,
+     "o": [
+      "Top-up dompet",
+      "Belanja guna kad",
+      "Log masuk akaun"
+     ],
+     "q": "Ciri BigPay mana yang disekat sementara?"
+    },
+    {
+     "a": 2,
+     "o": [
+      "@gmail.com",
+      "@bigpay-support.com",
+      "@bigpayme.com"
+     ],
+     "q": "E-mel rasmi BigPay mesti berakhir dengan…"
+    },
+    {
+     "a": 1,
+     "o": [
+      "Dibatalkan terus",
+      "Lambat kerana permintaan tinggi",
+      "Kena caj 10%"
+     ],
+     "q": "Apa jadi pada pengeluaran dari Stash?"
+    }
+   ],
+   "score": 75,
    "seo": {
-    "keywords": [
-     "elaun pasca cuti bersalin",
-     "epcb perkeso",
-     "cuti bersalin 98 hari elaun",
-     "perkeso ibu bekerja",
-     "pindaan akta 800"
-    ],
-    "tags": [
-     "epcb",
-     "perkeso",
-     "cuti bersalin",
-     "elaun ibu bekerja",
-     "sistem insurans pekerjaan",
-     "sip perkeso",
-     "akta 800",
-     "kewangan keluarga"
-    ],
     "hashtags": [
-     "#EPCB",
-     "#PERKESO",
-     "#CutiBersalin",
-     "#IbuBekerja",
+     "#BigPay",
+     "#EWallet",
+     "#DuitNow",
+     "#TipsKewangan",
      "#ImranWafi"
     ],
+    "keywords": [
+     "bigpay tak boleh top up",
+     "bigpay stash tak boleh keluar",
+     "bigpay masalah 2026",
+     "cara keluarkan duit bigpay",
+     "bigpay selamat ke"
+    ],
+    "tags": [
+     "bigpay",
+     "bigpay stash",
+     "bigpay top up",
+     "e-wallet malaysia",
+     "duitnow",
+     "masalah bigpay",
+     "tips kewangan",
+     "imran wafi"
+    ],
     "thumbs": [
-     "80% GAJI LEPAS BERSALIN",
-     "SIAPA LAYAK?",
-     "ELAUN BARU PERKESO"
+     "BIGPAY BERMASALAH!",
+     "DUIT SELAMAT KE?",
+     "STASH TAK KELUAR?"
     ]
    },
    "shorts": [
     {
-     "title": "Cuti Bersalin Habis, Elaun Masih Ada?",
-     "hook": "Habis cuti bersalin 98 hari tapi belum sedia kerja? Ada elaun baru.",
-     "beat": "Terangkan EPCB: 80% gaji bulanan anggapan, dibayar harian sehingga 30 hari untuk cuti tanpa gaji atau cuti sakit yang diluluskan majikan."
+     "beat": "Mitos vs fakta: BigPay kata dana termasuk Stash kekal selamat dan kad masih boleh guna, cuma top-up dan pengeluaran Stash terganggu (Lowyat.NET, 2 Dis).",
+     "hook": "Ramai panik BigPay tak boleh top-up. Duit korang hilang ke?",
+     "title": "BigPay Down: Duit Hilang? Fakta!"
     },
     {
-     "title": "Kira EPCB: Gaji RM3,000 Dapat Berapa?",
-     "hook": "Gaji RM3,000? Ini maksimum elaun yang korang boleh dapat.",
-     "beat": "Tunjuk kiraan contoh RinggitPlus: 80% daripada RM3,000 untuk 30 hari, maksimum RM2,400, dan ingatkan ia ikut gaji anggapan enam bulan sebelum cuti."
+     "beat": "Tunjuk skrin e-mel ke support.my@bigpayme.com dan pantau saluran rasmi BigPay; terangkan tiada tarikh pemulihan penuh lagi.",
+     "hook": "Nak keluarkan duit dari BigPay sekarang? Ini saluran rasmi.",
+     "title": "Cara Minta Keluar Duit BigPay"
     },
     {
-     "title": "3 Syarat EPCB Ramai Terlepas",
-     "hook": "Jangan sampai elaun ni ditolak sebab satu syarat kecil.",
-     "beat": "Senaraikan: balik kerja dengan majikan sama, 12 bulan caruman dalam 24 bulan, mohon dalam 60 hari selepas kembali kerja; tarikh kuat kuasa belum diumumkan."
-    }
-   ],
-   "faq": [
-    {
-     "q": "EPCB ni apa sebenarnya?",
-     "a": "Elaun Pasca Cuti Bersalin di bawah PERKESO untuk ibu yang ambil cuti tanpa gaji atau cuti sakit selepas cuti bersalin 98 hari."
-    },
-    {
-     "q": "Dapat berapa banyak?",
-     "a": "80% gaji bulanan anggapan, dibayar harian sehingga 30 hari; contohnya maksimum RM2,400 untuk gaji anggapan RM3,000."
-    },
-    {
-     "q": "Siapa layak?",
-     "a": "Ibu yang dilindungi SIP, kembali bekerja dengan majikan sama dan ada sekurang-kurangnya 12 bulan caruman dalam 24 bulan sebelum cuti bersalin."
-    },
-    {
-     "q": "Bila boleh mula mohon?",
-     "a": "Tarikh kuat kuasa belum diumumkan secara rasmi; permohonan dibuat kepada PERKESO dalam 60 hari selepas kembali bekerja."
-    },
-    {
-     "q": "Majikan kena bayar ke?",
-     "a": "Tidak, kerajaan kata elaun ini dibiayai dana SIP sedia ada tanpa perbelanjaan tambahan kerajaan."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "EPCB bayar berapa peratus gaji bulanan anggapan?",
-     "o": [
-      "50%",
-      "80%",
-      "100%"
-     ],
-     "a": 1
-    },
-    {
-     "q": "Berapa hari maksimum EPCB dibayar?",
-     "o": [
-      "30 hari",
-      "60 hari",
-      "98 hari"
-     ],
-     "a": 0
-    },
-    {
-     "q": "Permohonan EPCB mesti dibuat dalam tempoh berapa lama selepas kembali kerja?",
-     "o": [
-      "14 hari",
-      "90 hari",
-      "60 hari"
-     ],
-     "a": 2
+     "beat": "BigPay pesan hanya percaya e-mel berakhir @bigpayme.com dan media sosial rasmi; jangan beri OTP atau kata laluan kepada sesiapa yang tawar 'bantu keluarkan duit'.",
+     "hook": "Bila app bermasalah, scammer pun mula muncul.",
+     "title": "Awas Support BigPay Palsu!"
     }
    ],
    "sources": [
     {
-     "name": "Bernama (3 Dis 2026)",
-     "url": "https://www.bernama.com/en/news.php?id=2643324"
+     "name": "NST (7 Dis 2026)",
+     "url": "https://www.nst.com.my/amp/business/corporate/2026/12/1594365/bank-negara-reiterates-directive-bigpay-resolve-customers-fund"
     },
     {
-     "name": "RinggitPlus (4 Dis 2026)",
-     "url": "https://ringgitplus.com/en/blog/personal-finance-news/mothers-will-be-able-to-claim-allowance-for-extra-leave-after-childbirth.html"
+     "name": "Lowyat.NET (7 Dis 2026)",
+     "url": "https://www.lowyat.net/2026/411019/bigpay-service-disruption-ongoing/"
     },
     {
      "name": "Berita Harian (Dis 2026)",
-     "url": "https://www.bharian.com.my/amp/berita/nasional/2026/12/1742315/elaun-pasca-cuti-bersalin-sehingga-30-hari-selepas-tamat-cuti"
+     "url": "https://www.bharian.com.my/bisnes/lain-lain/2026/12/1742429/bnm-arah-bigpay-jelaskan-punca-gangguan-perkhidmatan-percepat"
     },
     {
-     "name": "The Edge Malaysia (3 Dis 2026)",
-     "url": "https://theedgemalaysia.com/node/828398"
+     "name": "Malaysian Review (4 Dis 2026)",
+     "url": "https://www.malaysianreview.com/tech/bigpay-disruption/"
+    },
+    {
+     "name": "Fintech News Malaysia (4 Dis 2026)",
+     "url": "https://fintechnews.my/62814/payments-remittance-malaysia/bigpay-disruption-bnm/"
+    },
+    {
+     "name": "Fintech News Malaysia (3 Dis 2026)",
+     "url": "https://fintechnews.my/62773/e-wallets-malaysia/bigpay-disruption/"
+    },
+    {
+     "name": "NST (Dis 2026): BNM arah BigPay jelaskan gangguan",
+     "url": "https://www.nst.com.my/business/corporate/2026/12/1591421/bank-negara-orders-bigpay-explain-service-disruptions-expedite"
+    },
+    {
+     "name": "Lowyat.NET (2 Dis 2026)",
+     "url": "https://www.lowyat.net/2026/410723/bigpay-wallet-top-up-withdrawal-issues/"
+    },
+    {
+     "name": "The Star (2 Dis 2026)",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/02/airasia-co-founder-fernandes-faces-fresh-trouble-at-fintech-arm"
+    },
+    {
+     "name": "NST (1 Dis 2026)",
+     "url": "https://www.nst.com.my/news/nation/2026/12/1590443/bigpay-users-fume-over-fund-access-transaction-problems"
+    },
+    {
+     "name": "Business Today (2 Dis 2026)",
+     "url": "https://www.businesstoday.com.my/2026/12/02/tony-fernandes-bigpay-suffers-days-of-service-disruption/"
+    },
+    {
+     "name": "Bloomberg (2 Dis 2026)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/airasia-co-founder-fernandes-faces-fresh-trouble-at-fintech-arm"
+    },
+    {
+     "name": "New Fortune Times (2 Dis 2026)",
+     "url": "https://www.newfortunetimes.com/bigpay-service-disruptions-hit-customers-as-capital-a-unit-seeks-stake-sale/"
+    },
+    {
+     "name": "The Edge (Dis 2026)",
+     "url": "https://theedgemalaysia.com/node/828215"
+    },
+    {
+     "name": "ecentral.my – Senarai bantuan & pengumuman minggu ini (7 Dis 2026)",
+     "url": "https://ecentral.my/senarai-bantuan-kerajaan-pengumuman-minggu-ini-7-dis-2026/"
     }
    ],
-   "prev_score": 79
+   "status": "naik",
+   "title": "BigPay sekat top-up & pengeluaran Stash lambat: apa nak buat",
+   "why": "BigPay mengesahkan sejak 1 Dis 2026 bahawa top-up dompet dan pindahan DuitNow masuk disekat sementara dan pengeluaran Stash lambat, dan kemas kini Lowyat.NET (7 Dis, 4.26 petang) menyatakan gangguan masih berterusan tanpa tarikh pemulihan; BigPay mohon maaf kerana jumlah permintaan yang luar biasa tinggi melambatkan respons, dan menegaskan dana pengguna kekal dilindungi. Bayaran DuitNow QR, pindahan antarabangsa, bayar bil, belanja guna kad BigPay dan MovePay dalam app AirAsia MOVE masih berfungsi, manakala BNM sudah mengarahkan BigPay menjelaskan punca gangguan dan mempercepat pemulihan (Fintech News Malaysia, 4 Dis). NST (2 Dis) lapor BigPay ada kira-kira 1.7 juta pengguna aktif pada suku kedua 2026 dan Capital A mendahulukan RM9.82 juta kepadanya antara Julai dan September ketika pegangan BigPay dirancang untuk dijual; pengeluaran Stash dipohon melalui e-mel support.my@bigpayme.com dengan butiran bank untuk pengesahan (ecentral.my, 7 Dis). Pada malam 7 Dis, BNM sekali lagi mengarahkan BigPay menyelesaikan masalah pindahan dan pengeluaran dana, berkata ia memantau proses permohonan pengeluaran dan akan ambil tindakan penyeliaan serta penguatkuasaan jika institusi gagal patuhi keperluan (NST/Bernama, 7 Dis). Sehingga petang 10 Dis, carian berita tidak menemui kenyataan pemulihan penuh atau kemas kini baharu selepas 7 Dis; pengguna yang perlukan dana segera disaran guna saluran yang masih berfungsi atau mohon pengeluaran Stash melalui e-mel."
   }
  ],
  "upcoming": [
@@ -3091,5 +3103,5 @@
    "note": "Untuk penerbangan berlepas mulai 15 Jan 2027; Premium Flatbed dua kali ganda (The Star, 4 Dis)."
   }
  ],
- "updated_label": "10 Dis 2026, 7 pagi"
+ "updated_label": "10 Dis 2026, 7 petang"
 }
