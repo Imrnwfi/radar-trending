@@ -138,8 +138,8 @@
    "id": "mydigital-id",
    "ideas": [
     "MyDigital ID 15 Juta: Cara Daftar & Guna 235 App",
-    "Lupa Password MyDigital ID? Cara Reset Baru",
-    "MyDigital ID Untuk Buka Akaun Bank? Ini Faktanya"
+    "Beli SIM Online Kini Guna MyDigital ID: Cara Sahkan",
+    "Log Masuk MyFaSA Guna MyDigital ID"
    ],
    "name": "MyDigital ID",
    "seg": "kerajaan",
@@ -147,6 +147,14 @@
     {
      "name": "Bernama (8 Dis 2026): 235 app, 15 juta pendaftaran",
      "url": "https://www.bernama.com/en/news.php?id=2645322"
+    },
+    {
+     "name": "Bernama (8 Dis 2026): MyDigital ID ke 3 sektor baharu",
+     "url": "https://bernama.com/en/news.php?id=2645335"
+    },
+    {
+     "name": "Bernama (8 Dis 2026): MyFaSA",
+     "url": "https://www.bernama.com/en/news.php?id=2645438"
     },
     {
      "name": "eCentral.my: MyFaSA",
@@ -182,7 +190,7 @@
     }
    ],
    "what": "Identiti digital rasmi untuk log masuk ke app dan portal kerajaan.",
-   "why": "Timbalan Perdana Menteri Ahmad Zahid Hamidi beritahu Dewan Rakyat (jawapan bertulis, Bernama 4 Dis 2026) 14.8 juta rakyat sudah mendaftar MyDigital ID setakat 19 Nov, dengan lebih 700 kios di pejabat pos, JPN, PTPTN, Kios Sentuhan MADANI dan Watsons serta 400 lagi sedang dipasang; ia juga disepadukan dengan app e-Bimbingan Haji Tabung Haji. Setakat 7 Okt 2026, 14.2 juta rakyat Malaysia sudah mendaftar MyDigital ID dengan lebih 82 juta log masuk, dan ia menyokong lebih 200 app dan perkhidmatan (The Star, 15 Okt). Versi 2.11.0 (Lowyat.NET, 11 Nov 2026) bawa pilihan 'Forgot Password' dengan imbasan muka tanpa perlu daftar semula, dan sijil dipindah automatik bila tukar telefon. Dalam pelan MyKad digital yang dibincang 23 Nov, MyDigital ID akan jadi pengesah identiti digital manakala MyGOV jadi pintu utama perkhidmatan kerajaan (Malay Mail, 25 Nov). Kementerian Kewangan pula beritahu Dewan Negara (Lowyat.NET, 4 Dis) MyDigital ID sedang diintegrasi secara berperingkat ke sektor kewangan sebagai lapisan tambahan eKYC untuk kurangkan penipuan identiti; ia masih dalam ujian terkawal, 15 bank termasuk Maybank, CIMB dan Public Bank sudah tandatangan MoU, dan belum ada tarikh atau keputusan untuk mewajibkannya. eCentral.my turut tonjolkan MyFaSA (Sistem Tempahan Fasiliti Sektor Awam, myfasa.gov.my), portal untuk cari dan tempah dewan, bilik mesyuarat dan fasiliti agensi kerajaan secara online, yang menggunakan MyDigital ID untuk log masuk; tarikh pelancaran dan angka penggunaannya belum dapat disahkan dengan sumber berita. Pada 8 Dis 2026, CEO MyDigital ID berkata pendaftaran kini 15 juta (sasaran Perdana Menteri tercapai), kira-kira 235 app awam dan swasta dengan lebih 1,000 perkhidmatan sudah guna MyDigital ID, dan log masuk mingguan naik ke 3 juta (Bernama, 8 Dis)."
+   "why": "Timbalan Perdana Menteri Ahmad Zahid Hamidi beritahu Dewan Rakyat (jawapan bertulis, Bernama 4 Dis 2026) 14.8 juta rakyat sudah mendaftar MyDigital ID setakat 19 Nov, dengan lebih 700 kios di pejabat pos, JPN, PTPTN, Kios Sentuhan MADANI dan Watsons serta 400 lagi sedang dipasang; ia juga disepadukan dengan app e-Bimbingan Haji Tabung Haji. Setakat 7 Okt 2026, 14.2 juta rakyat Malaysia sudah mendaftar MyDigital ID dengan lebih 82 juta log masuk, dan ia menyokong lebih 200 app dan perkhidmatan (The Star, 15 Okt). Versi 2.11.0 (Lowyat.NET, 11 Nov 2026) bawa pilihan 'Forgot Password' dengan imbasan muka tanpa perlu daftar semula, dan sijil dipindah automatik bila tukar telefon. Dalam pelan MyKad digital yang dibincang 23 Nov, MyDigital ID akan jadi pengesah identiti digital manakala MyGOV jadi pintu utama perkhidmatan kerajaan (Malay Mail, 25 Nov). Kementerian Kewangan pula beritahu Dewan Negara (Lowyat.NET, 4 Dis) MyDigital ID sedang diintegrasi secara berperingkat ke sektor kewangan sebagai lapisan tambahan eKYC untuk kurangkan penipuan identiti; ia masih dalam ujian terkawal, 15 bank termasuk Maybank, CIMB dan Public Bank sudah tandatangan MoU, dan belum ada tarikh atau keputusan untuk mewajibkannya. Portal baharu MyFaSA (myfasa.gov.my) untuk tempah dewan dan fasiliti kerajaan, yang menurut eCentral.my boleh dilog masuk guna MyDigital ID, diperkenal pada 8 Dis 2026 dengan 2,639 agensi dan 1,147 fasiliti aktif (Bernama, 8 Dis). Pada 8 Dis 2026, CEO MyDigital ID berkata pendaftaran kini 15 juta (sasaran Perdana Menteri tercapai), kira-kira 235 app awam dan swasta dengan lebih 1,000 perkhidmatan sudah guna MyDigital ID, dan log masuk mingguan naik ke 3 juta (Bernama, 8 Dis). Bernama (8 Dis) juga lapor MyDigital ID akan diperluas tahun depan ke sektor kewangan, pasaran modal dan telekomunikasi, dan di bawah standard wajib MCMC, Maxis, CelcomDigi dan U Mobile mesti guna MyDigital ID untuk sahkan pembeli kad SIM secara online."
   },
   {
    "id": "mygov",
@@ -277,8 +285,8 @@
   {
    "id": "mysejahtera",
    "ideas": [
+    "Perijove Dikesan: Cara Tempah Klinik Guna MySejahtera",
     "Cara Semak Ubat & Rekod Kesihatan Dalam MySejahtera",
-    "Tempah Klinik Kesihatan Guna MySejahtera",
     "Kongsi Rekod Kesihatan Dengan Klinik Swasta"
    ],
    "name": "MySejahtera",
@@ -287,10 +295,18 @@
     {
      "name": "Malay Mail (24 Nov 2026)",
      "url": "https://www.malaymail.com/news/malaysia/2026/11/24/no-more-white-round-pills-mysejahteras-second-life-as-malaysias-digital-health-hub/243784"
+    },
+    {
+     "name": "Bernama (9 Dis 2026): KKM sahkan Perijove",
+     "url": "https://www.bernama.com/en/news.php?id=2646097"
+    },
+    {
+     "name": "eCentral.my: Subvarian COVID-19 Perijove",
+     "url": "https://ecentral.my/subvarian-covid-19-perijove/"
     }
    ],
    "what": "App KKM untuk rekod kesihatan, preskripsi ubat dan temujanji klinik kesihatan awam.",
-   "why": "Malay Mail (24 Nov 2026) lapor MySejahtera kini ada 12–15 juta pengguna aktif bulanan, dan lebih 15 juta orang boleh lihat preskripsi dan rekod kesihatan termasuk keputusan makmal. Pengguna boleh tempah klinik kesihatan dan pergigian awam serta kongsi rekod dengan lebih 50 hospital swasta dan 3,000 klinik melalui kod QR berkata laluan; integrasi ambulans 999 masih dalam perancangan tanpa tarikh."
+   "why": "Malay Mail (24 Nov 2026) lapor MySejahtera kini ada 12–15 juta pengguna aktif bulanan, dan lebih 15 juta orang boleh lihat preskripsi dan rekod kesihatan termasuk keputusan makmal. Pengguna boleh tempah klinik kesihatan dan pergigian awam serta kongsi rekod dengan lebih 50 hospital swasta dan 3,000 klinik melalui kod QR berkata laluan; integrasi ambulans 999 masih dalam perancangan tanpa tarikh. Pada 9 Dis 2026, KKM sahkan subvarian COVID-19 Perijove (PJ.2.1) dikesan di Malaysia tetapi belum dominan dan tiada sekatan perjalanan, serta galakkan golongan berisiko tinggi dapatkan vaksin (Bernama); topik ini antara paling trending di eCentral.my, jadi fungsi tempah klinik kesihatan dalam MySejahtera kembali relevan."
   },
   {
    "id": "tng",
@@ -330,13 +346,17 @@
   {
    "id": "shopeepay",
    "ideas": [
+    "Promosi Hujung Tahun ShopeePay: Cara Rebut Baucar",
     "ShopeePay Money+ 5% Setahun: Berbaloi Simpan?",
-    "Cara Set ShopeePay Dalam Samsung Wallet",
     "Cara Susun Baucar ShopeePay Untuk 12.12"
    ],
    "name": "ShopeePay",
    "seg": "ewallet",
    "sources": [
+    {
+     "name": "SAYS (9 Dis 2026): promosi hujung tahun ShopeePay",
+     "url": "https://says.com/my/lifestyle/shopeepay-is-wrapping-up-2026-with-up-to-rm350-off-daily-vouchers-more"
+    },
     {
      "name": "Lowyat.NET (7 Dis 2026)",
      "url": "https://www.lowyat.net/2026/410972/samsung-wallet-malaysia-shopeepay-qr/"
@@ -379,7 +399,7 @@
     }
    ],
    "what": "E-wallet dalam app Shopee, sesuai untuk susun baucar dan Shopee Coins.",
-   "why": "Pada 20 Okt 2026, had dompet ShopeePay Money+ dinaikkan kepada RM30,000 dengan kadar promosi pulangan harian sehingga 5% setahun (kadar promosi, boleh berubah). Ia juga pilihan utama untuk susun baucar menjelang jualan 12.12. Pada 7 Dis 2026, Lowyat.NET lapor bayaran QR ShopeePay melalui Samsung Wallet kini mula tersedia secara berperingkat untuk sebahagian pengguna (menu All > QR payments, kemudian sahkan akaun ShopeePay), dengan Shopee Coins untuk pembelian layak; Samsung Pay pula boleh dipilih di checkout Shopee untuk pengguna terpilih. Pada 19 Nov 2026, pembiayaan motosikal SPayLater Motorcycle (patuh Syariah, diperakui Amanie Advisors) diperluas ke seluruh negara, dengan had sehingga RM20,000 dan tempoh sehingga 60 bulan (Lowyat.NET). RinggitPlus (23 Nov) kira kadar efektif SPayLater Motorcycle sekitar 18.9%–19.9% setahun, jadi bandingkan kos sebelum mohon. Rates.my (4 Dis 2026) catat promosi Money+ sehingga 5.00% setahun berjalan hingga 31 Dis 2026 untuk RM10,000 pertama dengan baki minimum RM200; ia gabungan kira-kira 3% pulangan dana dan 2% bonus, dan dana itu tidak dilindungi PIDM. Untuk musim cuti, app ShopeePay juga jual Travel eSIM data sahaja bermula RM3.50 (1–31 hari) untuk destinasi seperti Singapura, Thailand, Jepun, Korea Selatan dan China, dibeli di bahagian Prepaid, Bills & Tickets (ecentral.my); semak telefon menyokong eSIM sebelum beli."
+   "why": "Pada 20 Okt 2026, had dompet ShopeePay Money+ dinaikkan kepada RM30,000 dengan kadar promosi pulangan harian sehingga 5% setahun (kadar promosi, boleh berubah). Ia juga pilihan utama untuk susun baucar menjelang jualan 12.12. Pada 7 Dis 2026, Lowyat.NET lapor bayaran QR ShopeePay melalui Samsung Wallet kini mula tersedia secara berperingkat untuk sebahagian pengguna (menu All > QR payments, kemudian sahkan akaun ShopeePay), dengan Shopee Coins untuk pembelian layak; Samsung Pay pula boleh dipilih di checkout Shopee untuk pengguna terpilih. Pada 19 Nov 2026, pembiayaan motosikal SPayLater Motorcycle (patuh Syariah, diperakui Amanie Advisors) diperluas ke seluruh negara, dengan had sehingga RM20,000 dan tempoh sehingga 60 bulan (Lowyat.NET). RinggitPlus (23 Nov) kira kadar efektif SPayLater Motorcycle sekitar 18.9%–19.9% setahun, jadi bandingkan kos sebelum mohon. Rates.my (4 Dis 2026) catat promosi Money+ sehingga 5.00% setahun berjalan hingga 31 Dis 2026 untuk RM10,000 pertama dengan baki minimum RM200; ia gabungan kira-kira 3% pulangan dana dan 2% bonus, dan dana itu tidak dilindungi PIDM. Untuk musim cuti, app ShopeePay juga jual Travel eSIM data sahaja bermula RM3.50 (1–31 hari) untuk destinasi seperti Singapura, Thailand, Jepun, Korea Selatan dan China, dibeli di bahagian Prepaid, Bills & Tickets (ecentral.my); semak telefon menyokong eSIM sebelum beli. Pada 9 Dis 2026, ShopeePay umum promosi hujung tahun (SAYS, kandungan tajaan): tawaran SPayLater sehingga RM350 di peniaga terpilih 1–31 Dis, baucar harian sehingga RM138 pukul 12 tengah hari pada 14–25 Dis, 12 Days Coins Rush (mata berganda 8–12 Dis, tebusan 13–15 Dis, 2 juta Shopee Coins) dan Coins Bonanza sehingga 20,000 Shopee Coins untuk bayaran DuitNow QR; semak terma dalam app."
   },
   {
    "id": "boost",
@@ -720,7 +740,7 @@
    },
    "deadline": "ECRL mula beroperasi esok, Sabtu 12 Dis 2026; kaunter stesen dibuka 12 Dis; diskaun 30% Ekonomi untuk perjalanan hingga 12 Jan 2027",
    "title": "Tiket ECRL dah dijual: cara beli online & dapat diskaun 30%",
-   "why": "Tiket ECRL laluan Gombak–Kota Bharu (523km, 16 stesen merentasi Selangor, Pahang, Terengganu dan Kelantan) mula dijual online di ecrl.com.my pada 5 Dis 2026 jam 12.01 tengah hari, dan operasi komersial bermula Sabtu 12 Dis dengan hanya tiga perkhidmatan pada hari pertama (RinggitPlus 3 Dis, SoyaCincau 5 Dis). Tambang Ekonomi sehala bermula RM125 (Transit, sehingga 5 jam) atau RM147 (Ekspres, kira-kira 4 jam) dan bersifat dinamik; dewasa warganegara dapat diskaun 30% Kelas Ekonomi untuk perjalanan 12 Dis 2026 hingga 12 Jan 2027, menjadikan tambang serendah kira-kira RM88. Laman tiket guna barisan menunggu dalam talian dan wartawan SoyaCincau diberi anggaran menunggu 3 jam 29 minit; kaunter stesen hanya dibuka 12 Dis dan jualan melalui app akan menyusul kemudian. Ringkasan ecentral.my (7 Dis) turut senaraikan tambang sehala Gombak–Kuala Terengganu RM95 (Transit) atau RM110 (Ekspres) dan Gombak–KotaSAS RM60 atau RM68, serta diskaun 50% untuk kanak-kanak 2–12 tahun, OKU, warga emas dan pesara kerajaan, dan 40% untuk pelajar 13–24 tahun. Business Today (4 Dis) lapor Perdana Menteri Anwar Ibrahim dijadual merasmikan ECRL bernilai RM75 bilion pada 12 Dis; fasa pertama 523km ini sebahagian daripada projek 665km, dan perjalanan Gombak–Kota Bharu kira-kira empat jam berbanding tujuh jam ikut jalan raya. Bernama (5 Dis) lapor pembeli di ecrl.com.my diletakkan dalam barisan maya dengan anggaran menunggu sehingga 4 jam pada hari pertama jualan, dan APAD sudah mengeluarkan lesen operasi kepada ECRL Operation Sdn Bhd, anak syarikat MRL. Ketua Setiausaha Negara Shamsul Azri Abu Bakar, yang juga pengerusi MRL, berkata lebih 70,000 tiket terjual sejak jualan dibuka tengah hari 5 Dis (Malaysiakini, 6 Dis). Ringkasan bantuan mingguan ecentral.my (7 Dis) mengesahkan jualan kaunter bermula 12 Dis, sama hari dengan operasi komersial.",
+   "why": "Tiket ECRL laluan Gombak–Kota Bharu (523km, 16 stesen merentasi Selangor, Pahang, Terengganu dan Kelantan) mula dijual online di ecrl.com.my pada 5 Dis 2026 jam 12.01 tengah hari, dan operasi komersial bermula Sabtu 12 Dis dengan hanya tiga perkhidmatan pada hari pertama (RinggitPlus 3 Dis, SoyaCincau 5 Dis). Tambang Ekonomi sehala bermula RM125 (Transit, sehingga 5 jam) atau RM147 (Ekspres, kira-kira 4 jam) dan bersifat dinamik; dewasa warganegara dapat diskaun 30% Kelas Ekonomi untuk perjalanan 12 Dis 2026 hingga 12 Jan 2027, menjadikan tambang serendah kira-kira RM88. Laman tiket guna barisan menunggu dalam talian dan wartawan SoyaCincau diberi anggaran menunggu 3 jam 29 minit; kaunter stesen hanya dibuka 12 Dis dan jualan melalui app akan menyusul kemudian. Ringkasan ecentral.my (7 Dis) turut senaraikan tambang sehala Gombak–Kuala Terengganu RM95 (Transit) atau RM110 (Ekspres) dan Gombak–KotaSAS RM60 atau RM68, serta diskaun 50% untuk kanak-kanak 2–12 tahun, OKU, warga emas dan pesara kerajaan, dan 40% untuk pelajar 13–24 tahun. Business Today (4 Dis) lapor Perdana Menteri Anwar Ibrahim dijadual merasmikan ECRL bernilai RM75 bilion pada 12 Dis; fasa pertama 523km ini sebahagian daripada projek 665km, dan perjalanan Gombak–Kota Bharu kira-kira empat jam berbanding tujuh jam ikut jalan raya. Bernama (5 Dis) lapor pembeli di ecrl.com.my diletakkan dalam barisan maya dengan anggaran menunggu sehingga 4 jam pada hari pertama jualan, dan APAD sudah mengeluarkan lesen operasi kepada ECRL Operation Sdn Bhd, anak syarikat MRL. Ketua Setiausaha Negara Shamsul Azri Abu Bakar, yang juga pengerusi MRL, berkata lebih 70,000 tiket terjual sejak jualan dibuka tengah hari 5 Dis (Malaysiakini, 6 Dis). Ringkasan bantuan mingguan ecentral.my (7 Dis) mengesahkan jualan kaunter bermula 12 Dis, sama hari dengan operasi komersial. Pengerusi MRL berkata 111,000 tiket sudah terjual dalam empat hari selepas jualan dibuka 5 Dis, dan diskaun 30% Ekonomi masih dibuka untuk perjalanan hingga 12 Jan 2027 (Bernama, 9 Dis). ECRL juga beri amaran tentang penipu yang menyamar sebagai wakilnya melalui e-mel, mesej dan panggilan, dan nasihatkan orang ramai jangan kongsi butiran bank atau OTP (NST, 6 Dis).",
    "angle": "Tutorial skrin penuh cara beli tiket ECRL di ecrl.com.my: masuk barisan, pilih Transit vs Ekspres, guna IC sendiri untuk diskaun 30%, dan elak ejen atau pautan tidak rasmi. Tambah perbandingan kos dengan memandu atau bas ke Pantai Timur.",
    "ideas": [
     "Cara Beli Tiket ECRL Online Step by Step",
@@ -772,7 +792,7 @@
      "Harga Ekonomi sehala bermula RM125 untuk Transit dan RM147 untuk Ekspres, tapi tambang dinamik jadi harga boleh berubah.",
      "Diskaun 30% hanya untuk dewasa warganegara Malaysia, Kelas Ekonomi, perjalanan 12 Disember 2026 hingga 12 Januari 2027, dan tiket mesti guna IC penumpang sendiri; serendah lebih kurang RM88.",
      "Beli di laman rasmi ecrl.com.my guna kad debit, kad kredit, perbankan online atau e-wallet; laman guna barisan menunggu, jadi jangan refresh dan jangan beli dari ejen atau pautan tak rasmi.",
-     "Hari pertama 12 Disember cuma ada tiga perkhidmatan, kaunter stesen buka 12 Disember, dan jualan dalam app akan menyusul kemudian."
+     "Hari pertama 12 Disember cuma ada tiga perkhidmatan dan kaunter stesen buka hari sama; 111,000 tiket dah terjual dalam empat hari pertama, jadi tempah awal dan hati-hati dengan penipu yang menyamar wakil ECRL minta OTP."
     ],
     "cta": "Share video ni dengan family yang nak balik Pantai Timur cuti sekolah ni, dan subscribe untuk tutorial jimat yang lain!"
    },
@@ -846,6 +866,14 @@
    ],
    "sources": [
     {
+     "name": "NST (6 Dis 2026): ECRL amaran penipu",
+     "url": "https://www.nst.com.my/amp/news/nation/2026/12/1593724/ecrl-warns-public-scammers-ticket-sales-go-online"
+    },
+    {
+     "name": "Bernama (9 Dis 2026): 111,000 tiket ECRL terjual",
+     "url": "https://bernama.com/en/news.php?id=2646117"
+    },
+    {
      "name": "SoyaCincau (5 Dis 2026)",
      "url": "https://soyacincau.com/2026/12/05/ecrl-tickets-now-on-sale-from-rm88-opening-day-schedule-online-queue/"
     },
@@ -886,7 +914,7 @@
      "url": "https://ecentral.my/senarai-bantuan-kerajaan-pengumuman-minggu-ini-7-dis-2026/"
     }
    ],
-   "prev_score": 98
+   "prev_score": 99
   },
   {
    "angle": "Video peringatan praktikal: semak baki SARA dalam MyKad sekarang, cari kedai SARA terdekat (termasuk kedai runcit kampung) dalam app MyKasih, dan rancang belanja barang keperluan sebelum kredit hangus 31 Disember.",
@@ -1056,8 +1084,8 @@
    "id": "jualan-1212-baucar-bank",
    "cat": "kewangan",
    "status": "panas",
-   "score": 90,
-   "prev_score": 86,
+   "score": 93,
+   "prev_score": 90,
    "icon": "cart",
    "app": {
     "name": "Shopee",
@@ -1065,7 +1093,7 @@
    },
    "deadline": "Jualan 12.12 esok (Sabtu 12 Dis); baucar BSN RM5 boleh susun mula hari ini (11–13 Dis), RM20 hingga 13 Dis, RM15 untuk 14–31 Dis",
    "title": "Jualan 12.12: susun baucar bank & e-wallet supaya betul-betul jimat",
-   "why": "Jualan 12.12 jatuh pada Sabtu 12 Dis 2026 dan bank sudah keluarkan baucar: pemegang kad kredit BSN boleh guna baucar Shopee RM20 (belanja minimum RM150, 1–13 Dis), RM5 yang boleh disusun (minimum RM280, 11–13 Dis) dan RM15 (minimum RM150, 14–31 Dis), setiap satu terhad 100 tebusan ikut siapa cepat dan hanya dalam app Shopee untuk produk terpilih (laman BSN). Pada 7 Dis 2026, Lowyat.NET lapor Samsung Wallet di Malaysia mula sokong bayaran QR ShopeePay secara berperingkat, dengan Shopee Coins untuk pembelian layak. Musim jualan ini bertembung dengan belanja cuti sekolah dan hujung tahun, jadi ramai cari cara gabung baucar bank dan e-wallet tanpa terlebih belanja.",
+   "why": "Jualan 12.12 jatuh pada Sabtu 12 Dis 2026 dan bank sudah keluarkan baucar: pemegang kad kredit BSN boleh guna baucar Shopee RM20 (belanja minimum RM150, 1–13 Dis), RM5 yang boleh disusun (minimum RM280, 11–13 Dis) dan RM15 (minimum RM150, 14–31 Dis), setiap satu terhad 100 tebusan ikut siapa cepat dan hanya dalam app Shopee untuk produk terpilih (laman BSN). Pada 7 Dis 2026, Lowyat.NET lapor Samsung Wallet di Malaysia mula sokong bayaran QR ShopeePay secara berperingkat, dengan Shopee Coins untuk pembelian layak. Musim jualan ini bertembung dengan belanja cuti sekolah dan hujung tahun, jadi ramai cari cara gabung baucar bank dan e-wallet tanpa terlebih belanja. ShopeePay pula umumkan promosi hujung tahun (SAYS, 9 Dis, kandungan tajaan): tawaran SPayLater sehingga RM350 di peniaga terpilih sepanjang 1–31 Dis, baucar harian sehingga RM138 pukul 12 tengah hari pada 14–25 Dis, dan 12 Days Coins Rush dengan mata berganda 8–12 Dis serta tebusan 13–15 Dis.",
    "angle": "Tutorial skrin telefon: cara kumpul dan susun baucar bank + Shopee untuk 12.12, kira harga akhir sebenar di halaman bayaran, dan senarai semak 'perlu ke beli ni' supaya korang tak terlebih belanja hujung tahun.",
    "ideas": [
     "Cara Susun Baucar 12.12 Supaya Jimat Maksimum",
@@ -1180,6 +1208,10 @@
    ],
    "sources": [
     {
+     "name": "SAYS (9 Dis 2026): promosi hujung tahun ShopeePay",
+     "url": "https://says.com/my/lifestyle/shopeepay-is-wrapping-up-2026-with-up-to-rm350-off-daily-vouchers-more"
+    },
+    {
      "name": "BSN – Promosi Shopee 12.12 (Dis 2026)",
      "url": "https://www.bsn.com.my/page/Shopee1212"
     },
@@ -1244,7 +1276,7 @@
     "Kena Sekat Ke Luar Negara Sebab PTPTN? Tonton Ni",
     "Penstrukturan Semula vs Penyatuan Pinjaman PTPTN"
    ],
-   "prev_score": 87,
+   "prev_score": 88,
    "quiz": [
     {
      "a": 1,
@@ -1338,163 +1370,11 @@
    "why": "PTPTN jalankan Bulan Mesra Peminjam (BMP) 2026 dari 1 Nov hingga 15 Dis 2026 untuk rundingan dan penstrukturan semula pinjaman, terutama bagi peminjam yang ada tunggakan (Bernama, 17 Nov). Peminjam boleh mula dengan bayar serendah 20% daripada jumlah tunggakan atau RM1,000, mana lebih tinggi, untuk penstrukturan semula, penyatuan pinjaman dan tukaran Ujrah. Sepanjang 1–15 Dis, kaunter pejabat negeri dan cawangan buka 8.30 pagi–6 petang (Terengganu, Kedah, Kelantan dan Sabah ikut Ahad–Khamis), dan kaunter terpilih buka 5 dan 12 Dis, 9 pagi–5 petang; tunggakan PTPTN juga antara sebab rakyat disekat ke luar negara (RinggitPlus, 25 Nov)."
   },
   {
-   "id": "ringgit-lemah-fed-naik-kadar",
-   "cat": "kewangan",
-   "status": "naik",
-   "score": 82,
-   "prev_score": 86,
-   "icon": "chart",
-   "title": "Fed naik kadar ke 4.00%–4.25%: apa kesan pada ringgit & poket korang?",
-   "why": "Rizab Persekutuan AS (Fed) menaikkan kadar faedah 25 mata asas ke julat 4.00%–4.25% pada 9 Dis 2026 waktu AS (awal pagi 10 Dis waktu Malaysia) dengan undian sebulat suara 12-0, kenaikan kedua dalam kitaran ini selepas September; unjuran median Fed menunjukkan kenaikan 50 mata asas lagi pada 2027 (CoinDesk, 9 Dis). Sebelum keputusan, ringgit sempat mengukuh ke 4.1605/1645 setiap dolar AS pada 7 Dis berbanding 4.1855/1900 pada 4 Dis, selepas data gaji bukan ladang AS jatuh 6,000 pada November dan Fitch menaikkan tinjauan penarafan Malaysia dari stabil ke positif (Bernama, 7 Dis); pada 4 Dis ringgit mencecah paras terendah setahun RM4.1807 dan Indeks Dolar AS hampir 105, tertinggi bagi 2026 (The Star, Bernama). OPR Bank Negara kekal 2.75% selepas mesyuarat 5 Nov (The Star) dan BNM belum mengumumkan sebarang perubahan, jadi kesan segera paling terasa pada kadar tukaran untuk belanja luar negara, barang import dan langganan dalam USD. Pada pagi 8 Dis, sebelum keputusan, ringgit dibuka pada 4.1575/1650 setiap dolar AS dan ketua ekonomi Bank Muamalat jangka ia dagang antara 4.15 dan 4.17 hari itu (Bernama, 8 Dis).",
-   "angle": "Video 'Fed naik kadar lagi, kenapa korang kena ambil tahu': terangkan dengan contoh mudah kesan dolar kuat pada belanja cuti luar negara, barang import dan langganan app dalam USD, serta maksud jika OPR naik untuk pinjaman kadar terapung. Tegaskan unjuran Fed dan penganalisis bukan jaminan, OPR belum berubah, dan jangan buat keputusan tukar wang atau melabur secara panik.",
-   "ideas": [
-    "Fed Naik Kadar Lagi: Apa Kesan Pada Duit Korang?",
-    "Ringgit Naik Turun Minggu Ini: Kenapa Jadi Begini?",
-    "Langganan App Dalam USD Makin Mahal?",
-    "OPR Naik? Kesan Pada Pinjaman Rumah & Kereta",
-    "Tukar Duit Untuk Cuti: Sekarang Atau Tunggu?"
-   ],
-   "competition": {
-    "level": "sederhana",
-    "note": "Ada beberapa klip berita ringkas tentang unjuran ringgit mingguan, tetapi belum jumpa video BM yang terangkan kesan kenaikan kadar Fed pada belanja harian. Sudut 'apa jadi pada poket korang' masih kosong.",
-    "checked": "8 Dis 2026"
-   },
-   "seo": {
-    "keywords": [
-     "fed naik kadar disember 2026",
-     "ringgit hari ini dolar",
-     "kesan kadar faedah naik",
-     "opr naik pinjaman rumah",
-     "kadar tukaran ringgit dolar"
-    ],
-    "tags": [
-     "ringgit",
-     "kadar tukaran",
-     "fed",
-     "kadar faedah",
-     "opr",
-     "bank negara",
-     "ekonomi malaysia",
-     "tips kewangan"
-    ],
-    "hashtags": [
-     "#Ringgit",
-     "#KadarFaedah",
-     "#Fed",
-     "#TipsKewangan",
-     "#ImranWafi"
-    ],
-    "thumbs": [
-     "FED NAIK LAGI!",
-     "RINGGIT MACAM MANA?",
-     "POKET KORANG TERKESAN?"
-    ]
-   },
-   "shorts": [
-    {
-     "title": "Fed Naik Kadar, Ringgit Kena Tempias",
-     "hook": "Bank pusat Amerika naik kadar malam tadi, tapi korang kat Malaysia pun boleh rasa.",
-     "beat": "Terangkan ringkas: Fed naik 25 mata asas ke 4.00%–4.25% pada 9 Dis; kadar AS lebih tinggi buat dolar lebih menarik, jadi ringgit cenderung tertekan. OPR Malaysia masih 2.75%."
-    },
-    {
-     "title": "Kira: Belanja USD1,000, Beza Berapa?",
-     "hook": "Dalam 3 hari je, kos tukar 1,000 dolar dah berubah.",
-     "beat": "Kira atas skrin guna kadar Bernama: USD1,000 × 4.1855 (4 Dis) = RM4,185.50 berbanding × 4.1605 (7 Dis) = RM4,160.50, beza RM25. Kadar boleh berubah lagi selepas keputusan Fed."
-    },
-    {
-     "title": "3 Silap Bila Ringgit Bergoyang",
-     "hook": "Ringgit naik turun, jangan buat keputusan panik macam ni.",
-     "beat": "Jangan tukar semua duit sekali gus ikut khabar angin, jangan masuk skim forex yang janji untung tetap, dan semak kadar sebenar di app bank atau pengurup wang berlesen."
-    }
-   ],
-   "faq": [
-    {
-     "q": "Fed buat apa sebenarnya?",
-     "a": "Fed menaikkan kadar faedah 25 mata asas ke julat 4.00%–4.25% pada 9 Dis 2026 dengan undian 12-0 (CoinDesk)."
-    },
-    {
-     "q": "Kenapa ringgit lemah sejak Oktober?",
-     "a": "Pasaran menjangka kadar faedah AS naik jadi dolar kukuh; ringgit susut kira-kira 2% sejak Oktober sebelum melantun sedikit ke 4.1605 pada 7 Dis (The Star, Bernama)."
-    },
-    {
-     "q": "OPR Malaysia akan naik ke?",
-     "a": "Belum diumumkan; OPR kekal 2.75% selepas mesyuarat BNM 5 Nov, jadi tunggu keputusan rasmi BNM."
-    },
-    {
-     "q": "Fed akan naik kadar lagi ke?",
-     "a": "Unjuran median Fed tunjuk kenaikan 50 mata asas lagi pada 2027, tetapi itu unjuran, bukan janji."
-    },
-    {
-     "q": "Patut tukar duit untuk cuti sekarang?",
-     "a": "Tiada masa paling tepat; tukar sedikit demi sedikit dan bandingkan kadar app bank, kad travel dan pengurup berlesen sebelum tukar."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Julat kadar faedah Fed selepas 9 Dis 2026?",
-     "o": [
-      "3.75%–4.00%",
-      "4.00%–4.25%",
-      "4.25%–4.50%"
-     ],
-     "a": 1
-    },
-    {
-     "q": "Berapa OPR Bank Negara sekarang?",
-     "o": [
-      "2.75%",
-      "3.50%",
-      "2.00%"
-     ],
-     "a": 0
-    },
-    {
-     "q": "Fitch ubah tinjauan penarafan Malaysia kepada…",
-     "o": [
-      "Negatif",
-      "Stabil",
-      "Positif"
-     ],
-     "a": 2
-    }
-   ],
-   "sources": [
-    {
-     "name": "CoinDesk (9 Dis 2026): Fed naikkan kadar 25 mata asas",
-     "url": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected"
-    },
-    {
-     "name": "Bernama (7 Dis 2026): ringgit ditutup lebih tinggi",
-     "url": "https://www.bernama.com/en/news.php?id=2645071"
-    },
-    {
-     "name": "The Star (7 Dis 2026)",
-     "url": "https://www.thestar.com.my/business/business-news/2026/12/07/ringgit-ends-higher-against-us-other-major-currencies"
-    },
-    {
-     "name": "The Star (5 Nov 2026): OPR kekal 2.75%",
-     "url": "https://www.thestar.com.my/business/business-news/2026/11/05/bank-negara-keeps-opr-steady-at-275"
-    },
-    {
-     "name": "The Star (4 Dis 2026): Looming Fed hike weighs on ringgit",
-     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/looming-fed-hike-weighs-on-ringgit"
-    },
-    {
-     "name": "Bernama (4 Dis 2026)",
-     "url": "https://www.bernama.com/en/news.php?id=2643849"
-    },
-    {
-     "name": "Bernama (8 Dis 2026): ringgit dibuka lebih tinggi",
-     "url": "https://bernama.com/en/news.php?id=2645230"
-    }
-   ]
-  },
-  {
    "id": "simpanan-6-peratus-boost-m2u",
    "cat": "kewangan",
    "status": "naik",
-   "score": 82,
-   "prev_score": 83,
+   "score": 81,
+   "prev_score": 82,
    "icon": "chart",
    "app": {
     "name": "Boost Bank / MAE (M2U Savers)"
@@ -1669,7 +1549,7 @@
     "PTPTN Boleh Sekat Ke Luar Negara? Ini Syaratnya",
     "5 Sebab Korang Boleh Ditahan di Airport"
    ],
-   "prev_score": 83,
+   "prev_score": 81,
    "quiz": [
     {
      "a": 1,
@@ -1699,7 +1579,7 @@
      "q": "Sekatan sebab cukai boleh dimohon batal melalui…"
     }
    ],
-   "score": 81,
+   "score": 80,
    "seo": {
     "hashtags": [
      "#sekatanperjalanan",
@@ -1809,7 +1689,7 @@
     "Kad Travel Baharu: iFAST vs Wise vs YouTrip",
     "Tempah Grab Luar Negara Guna TNG: Tutorial"
    ],
-   "prev_score": 81,
+   "prev_score": 80,
    "quiz": [
     {
      "a": 1,
@@ -1890,6 +1770,18 @@
    ],
    "sources": [
     {
+     "name": "Lowyat.NET (9 Dis 2026): iFAST Pay dilancar",
+     "url": "https://www.lowyat.net/2026/411260/ifast-pay-malaysia-officially-launches/"
+    },
+    {
+     "name": "Bernama (9 Dis 2026): Kenanga jangka ringgit 4.15 hujung tahun",
+     "url": "https://www.bernama.com/tv/news.php?id=2645749"
+    },
+    {
+     "name": "Bernama (9 Dis 2026): ringgit ditutup 4.1310 sebelum keputusan Fed",
+     "url": "https://bernama.com/en/news.php?id=2646000"
+    },
+    {
      "name": "The Star (4 Dis 2026, penutup ringgit)",
      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/ringgit-ends-lower-against-us-dollar-as-cautious-sentiment-persists-ahead-of-fomc-meeting"
     },
@@ -1932,7 +1824,150 @@
    ],
    "status": "naik",
    "title": "Cuti hujung tahun: bayar di luar negara guna e-wallet & app bank",
-   "why": "Menjelang musim cuti, Wise naikkan had e-wallet untuk pengguna Malaysia kepada RM50,000 secara automatik pada 24 Nov 2026, dengan kempen cuti 16 Nov–5 Jan 2027 yang tawar hadiah tunai sehingga RM10,000 untuk pembelian luar negara layak (Lowyat.NET), manakala Merchantrade Money naikkan had dari RM20,000 ke RM30,000 pada 18 Nov (The Star). Sejak 28 Okt, pengguna app Maybank, CIMB dan Hong Leong Bank boleh imbas DuitNow QR di kedai berlogo Alipay+ di China, Hong Kong, Korea Selatan, Filipina dan Laos tanpa app tambahan, dan sejak 5 Nov TNG eWallet boleh tempah e-hailing di 47 negara (Lowyat.NET). Tinjauan Versa (24 Nov 2026, 2,000 pengguna app) pula dapati 59% responden akan bercuti Disember ini dan 88% kata sekurang-kurangnya satu kos utama cuti lebih mahal berbanding sebelum ini (RinggitPlus, 25 Nov). Ringgit terus lemah: selepas jatuh ke RM4.1575 setiap dolar AS pada 2 Dis (FMT), ia mencecah paras terendah setahun baharu RM4.1807 pada pagi 4 Dis dan ditutup lebih lemah pada 4.1855/4.1900 petang itu, dengan pasaran berhati-hati menjelang mesyuarat FOMC AS 8–9 Dis (The Star), jadi kos belanja dalam mata wang asing makin terasa; YouTrip pula baru dapat kelulusan BNM untuk beroperasi di Malaysia (Lowyat.NET, 2 Dis). Pada 8 Dis 2026, iFAST Pay lancar iFAST Global Card, kad prabayar Visa pelbagai mata wang (9 mata wang) untuk pengguna FSMOne dengan yuran tukaran mata wang diketepikan buat sementara, tetapi tiada pengeluaran ATM dan belum sokong Apple Pay/Google Pay (RinggitPlus, 9 Dis); YouTrip pula gandakan akses awal ke 10,000 slot (Lowyat.NET, 4 Dis). Pada 9 Dis waktu AS, Fed menaikkan kadar ke 4.00%–4.25% (CoinDesk), jadi kadar tukaran ringgit masih perlu dipantau sebelum tukar duit untuk bercuti."
+   "why": "Menjelang musim cuti, Wise naikkan had e-wallet untuk pengguna Malaysia kepada RM50,000 secara automatik pada 24 Nov 2026, dengan kempen cuti 16 Nov–5 Jan 2027 yang tawar hadiah tunai sehingga RM10,000 untuk pembelian luar negara layak (Lowyat.NET), manakala Merchantrade Money naikkan had dari RM20,000 ke RM30,000 pada 18 Nov (The Star). Sejak 28 Okt, pengguna app Maybank, CIMB dan Hong Leong Bank boleh imbas DuitNow QR di kedai berlogo Alipay+ di China, Hong Kong, Korea Selatan, Filipina dan Laos tanpa app tambahan, dan sejak 5 Nov TNG eWallet boleh tempah e-hailing di 47 negara (Lowyat.NET). Tinjauan Versa (24 Nov 2026, 2,000 pengguna app) pula dapati 59% responden akan bercuti Disember ini dan 88% kata sekurang-kurangnya satu kos utama cuti lebih mahal berbanding sebelum ini (RinggitPlus, 25 Nov). Ringgit terus lemah: selepas jatuh ke RM4.1575 setiap dolar AS pada 2 Dis (FMT), ia mencecah paras terendah setahun baharu RM4.1807 pada pagi 4 Dis dan ditutup lebih lemah pada 4.1855/4.1900 petang itu, dengan pasaran berhati-hati menjelang mesyuarat FOMC AS 8–9 Dis (The Star), jadi kos belanja dalam mata wang asing makin terasa; YouTrip pula baru dapat kelulusan BNM untuk beroperasi di Malaysia (Lowyat.NET, 2 Dis). Pada 8 Dis 2026, iFAST Pay lancar iFAST Global Card, kad prabayar Visa pelbagai mata wang (9 mata wang) untuk pengguna FSMOne dengan yuran tukaran mata wang diketepikan buat sementara, tetapi tiada pengeluaran ATM dan belum sokong Apple Pay/Google Pay (RinggitPlus, 9 Dis); YouTrip pula gandakan akses awal ke 10,000 slot (Lowyat.NET, 4 Dis). Pada 9 Dis waktu AS, Fed menaikkan kadar ke 4.00%–4.25% (CoinDesk), jadi kadar tukaran ringgit masih perlu dipantau sebelum tukar duit untuk bercuti. Sebelum keputusan Fed, ringgit sempat ditutup lebih kukuh pada 4.1310/1350 setiap dolar AS pada 9 Dis (Bernama), dan Kenanga IB jangka ringgit sekitar 4.15 menjelang hujung 2026 (Bernama, 9 Dis). iFAST Pay Malaysia pula dilancar secara rasmi (Lowyat.NET, 9 Dis) sebagai e-wallet pelbagai mata wang yang disambung kepada akaun pelaburan FSMOne, dengan kad iFAST Global Card yang boleh guna di mana-mana Visa diterima."
+  },
+  {
+   "id": "mydigital-id-15-juta-bank",
+   "cat": "tutorial",
+   "status": "naik",
+   "score": 80,
+   "prev_score": 77,
+   "icon": "id",
+   "app": {
+    "name": "MyDigital ID"
+   },
+   "title": "MyDigital ID capai 15 juta pengguna, bakal masuk bank & beli SIM online",
+   "why": "Pada 8 Dis 2026, CEO MyDigital ID Nik Hisham Nik Ibrahim berkata pendaftaran naik dari 7 juta pada hujung 2025 kepada 15 juta, sekitar 235 app sektor awam dan swasta kini guna MyDigital ID dengan lebih 1,000 perkhidmatan, dan log masuk mingguan naik ke 3 juta (hampir 120 juta log masuk setakat ini); pengesahan biometrik muka ditawarkan sebagai alternatif kata laluan (Bernama, 8 Dis). Kementerian Kewangan pula beritahu Dewan Negara (Lowyat.NET, 4 Dis) MyDigital ID sedang diintegrasi berperingkat ke sektor kewangan sebagai lapisan tambahan eKYC untuk kurangkan penipuan identiti, masih dalam ujian terkawal; 15 bank termasuk Maybank, CIMB dan Public Bank sudah tandatangan MoU, tetapi belum ada tarikh dan ia belum diwajibkan. Bernama (8 Dis) juga lapor MyDigital ID akan diperluas tahun depan ke sektor kewangan, pasaran modal dan telekomunikasi; di bawah standard wajib MCMC, Maxis, CelcomDigi dan U Mobile mesti guna MyDigital ID untuk sahkan pembeli kad SIM secara online, dan sesiapa yang terima notifikasi pengesahan tanpa membeli diminta lapor ke info@myid.my.",
+   "angle": "Tutorial praktikal: cara daftar dan aktifkan MyDigital ID, cara log masuk app kerajaan seperti MyGOV guna muka atau kata laluan, dan apa maksud integrasi dengan bank (belum wajib, belum ada tarikh). Tekankan jangan kongsi kod atau imbas muka atas arahan orang yang tak dikenali.",
+   "ideas": [
+    "Cara Daftar MyDigital ID Dalam 5 Minit (2026)",
+    "MyDigital ID Masuk Bank? Ini Fakta Sebenar",
+    "235 App Guna MyDigital ID: Apa Yang Korang Boleh Buat",
+    "Log Masuk Guna Muka: Selamat Ke MyDigital ID?",
+    "Belum Daftar MyDigital ID? Ini Yang Korang Rugi"
+   ],
+   "competition": {
+    "level": "sederhana",
+    "note": "Carian 11 Dis jumpa beberapa tutorial BM 'cara daftar MyDigital ID' dan guna untuk MyJPJ, tetapi tiada video BM terangkan angka 15 juta pengguna, 235 app dan rancangan integrasi dengan bank. Sudut 'apa berubah untuk akaun bank korang' masih kosong.",
+    "checked": "11 Dis 2026"
+   },
+   "seo": {
+    "keywords": [
+     "cara daftar mydigital id",
+     "mydigital id bank",
+     "mydigital id 2026",
+     "log masuk mygov mydigital id",
+     "mydigital id selamat ke"
+    ],
+    "tags": [
+     "mydigital id",
+     "identiti digital",
+     "mygov",
+     "tutorial app kerajaan",
+     "ekyc bank",
+     "daftar mydigital id",
+     "biometrik muka",
+     "imran wafi"
+    ],
+    "hashtags": [
+     "#MyDigitalID",
+     "#MyGOV",
+     "#TutorialApp",
+     "#IdentitiDigital",
+     "#ImranWafi"
+    ],
+    "thumbs": [
+     "15 JUTA DAH DAFTAR!",
+     "MASUK BANK?",
+     "CARA DAFTAR"
+    ]
+   },
+   "shorts": [
+    {
+     "title": "MyDigital ID Wajib Untuk Bank? Fakta!",
+     "hook": "Dengar cerita nanti nak buka akaun bank kena ada MyDigital ID?",
+     "beat": "Mitos vs fakta: MOF kata integrasi dengan sektor kewangan masih ujian terkawal, 15 bank dah tandatangan MoU, tapi belum wajib dan belum ada tarikh."
+    },
+    {
+     "title": "15 Juta Dah Daftar, Korang Dah?",
+     "hook": "15 juta rakyat Malaysia dah ada MyDigital ID. Korang dalam senarai tu?",
+     "beat": "Kongsi angka Bernama 8 Dis: 235 app, lebih 1,000 perkhidmatan, 3 juta log masuk seminggu, kemudian tunjuk pantas skrin pendaftaran."
+    },
+    {
+     "title": "Dapat Notifikasi MyDigital ID Pelik? Buat Ni",
+     "hook": "Tiba-tiba dapat notifikasi pengesahan MyDigital ID padahal korang tak beli apa-apa?",
+     "beat": "Terangkan telco kini guna MyDigital ID untuk sahkan pembeli SIM online; kalau dapat notifikasi tanpa membeli, jangan luluskan dan lapor ke info@myid.my."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Berapa ramai dah daftar MyDigital ID?",
+     "a": "Sekitar 15 juta pendaftaran setakat awal Disember 2026, naik dari 7 juta pada hujung 2025 (Bernama, 8 Dis)."
+    },
+    {
+     "q": "MyDigital ID boleh guna untuk apa?",
+     "a": "Ia digunakan oleh kira-kira 235 app sektor awam dan swasta dengan lebih 1,000 perkhidmatan, termasuk log masuk app kerajaan."
+    },
+    {
+     "q": "Lepas ni buka akaun bank wajib MyDigital ID ke?",
+     "a": "Belum; MOF kata integrasi dengan sektor kewangan masih diuji secara terkawal dan belum diwajibkan, tanpa tarikh rasmi."
+    },
+    {
+     "q": "Bank mana yang terlibat?",
+     "a": "15 bank dan institusi kewangan sudah tandatangan MoU, termasuk Maybank, CIMB, Public Bank, RHB, Hong Leong, AmBank dan Bank Islam (Lowyat.NET, 4 Dis)."
+    },
+    {
+     "q": "Beli SIM kad online kena guna MyDigital ID ke?",
+     "a": "Ya, di bawah standard wajib MCMC, telco seperti Maxis, CelcomDigi dan U Mobile mesti guna MyDigital ID untuk sahkan pembeli SIM secara online (Bernama, 8 Dis)."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Berapa pendaftaran MyDigital ID setakat awal Dis 2026?",
+     "o": [
+      "15 juta",
+      "7 juta",
+      "25 juta"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Lebih kurang berapa app kini guna MyDigital ID?",
+     "o": [
+      "35",
+      "1,000",
+      "235"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Adakah MyDigital ID sudah wajib untuk eKYC bank?",
+     "o": [
+      "Ya, mulai Jan 2027",
+      "Belum, masih ujian terkawal",
+      "Ya, sejak Okt 2026"
+     ],
+     "a": 1
+    }
+   ],
+   "sources": [
+    {
+     "name": "Bernama (8 Dis 2026): MyDigital ID ke 3 sektor baharu",
+     "url": "https://bernama.com/en/news.php?id=2645335"
+    },
+    {
+     "name": "Bernama (8 Dis 2026): MyDigital ID kini 235 app",
+     "url": "https://www.bernama.com/en/news.php?id=2645322"
+    },
+    {
+     "name": "Lowyat.NET (4 Dis 2026): integrasi MyDigital ID ke sektor kewangan",
+     "url": "https://www.lowyat.net/2026/410919/govt-mydigital-id-financial-sector/"
+    },
+    {
+     "name": "NST (Dis 2026): integrasi berperingkat – MOF",
+     "url": "https://www.nst.com.my/amp/news/nation/2026/12/1592316/govt-integrating-mydigital-id-financial-sector-phases-%E2%80%93-mof"
+    }
+   ]
   },
   {
    "angle": "Video amaran pendek: buka dengan fakta TikTok kini platform nombor satu scammer, kemudian 3 taktik terkini (iklan pelaburan palsu di media sosial, SMS saman palsu, 'tap kad pada telefon') dan kenapa 24 jam pertama penting untuk lapor ke NSRC 997. Mudah dikongsi di WhatsApp keluarga.",
@@ -1977,7 +2012,7 @@
     "Dah Terklik Link Scam? Buat 4 Benda Ni Segera",
     "'Polis' Suruh Tinggal Kad ATM? Ini Scam RM1 Juta"
    ],
-   "prev_score": 81,
+   "prev_score": 80,
    "quiz": [
     {
      "a": 0,
@@ -2007,7 +2042,7 @@
      "q": "Ikut KDN, bila waktu terbaik lapor scam kepada NSRC 997?"
     }
    ],
-   "score": 80,
+   "score": 79,
    "seo": {
     "hashtags": [
      "#scammalaysia",
@@ -2057,6 +2092,10 @@
     }
    ],
    "sources": [
+    {
+     "name": "NST (6 Dis 2026): ECRL amaran penipu",
+     "url": "https://www.nst.com.my/amp/news/nation/2026/12/1593724/ecrl-warns-public-scammers-ticket-sales-go-online"
+    },
     {
      "name": "Malay Mail (4 Dis 2026)",
      "url": "https://www.malaymail.com/news/malaysia/2026/12/04/scam-takedown-requests-double-to-208658-as-tiktok-tops-the-list-with-rm17-billion-lost-so-far/245900"
@@ -2148,7 +2187,7 @@
    ],
    "status": "naik",
    "title": "Amaran scam: TikTok kini sarang utama scammer, rugi RM1.7 bilion 2026",
-   "why": "Timbalan Menteri Komunikasi Teo Nie Ching pada 4 Dis 2026 berkata kerugian scam dalam talian tahun ini mencecah RM1.7 bilion daripada 61,876 kes setakat November, dengan skim pelaburan palsu paling teruk (lebih RM672 juta); permintaan turun kandungan scam naik dua kali ganda kepada 208,658 (setakat 15 Nov) dan TikTok (103,149) kini mengatasi Facebook (85,203) sebagai platform utama scammer (Malay Mail). Laporan 'State of Scams in Malaysia 2026' (GASA) pula dapati 53% mangsa rugi lebih sekali (purata 2.3 kali), manakala KDN beritahu Dewan Rakyat pada 25 Nov rakyat rugi RM7.33 bilion akibat scam dalam talian sejak 2023 (192,869 kes). Taktik semasa termasuk SMS 'saman PDRM' RM150 ke laman MyBayar palsu (MyCERT), app palsu 'BNM Mobile Security' yang curi data kad melalui NFC, dan 'polis' palsu yang suruh mangsa tinggalkan kad ATM sehingga dua mangsa rugi lebih RM1.18 juta (Bernama, 17 Nov). Pada 3 Dis, Menteri Luar Mohamad Hasan beritahu Dewan Rakyat 1,798 rakyat Malaysia mangsa sindiket scam kerja luar negara telah diselamatkan, dan nasihatkan keluarga jangan bayar pihak yang minta RM10,000 atau RM20,000 kononnya untuk bebaskan ahli keluarga (Malay Mail). Laporan GASA yang sama (Bernama, 26 Nov) dapati separuh mangsa yang rugi tidak membuat laporan, tetapi 28% daripada yang melapor berjaya dapat balik sebahagian atau semua wang, jadi lapor segera ke 997 masih penting."
+   "why": "Timbalan Menteri Komunikasi Teo Nie Ching pada 4 Dis 2026 berkata kerugian scam dalam talian tahun ini mencecah RM1.7 bilion daripada 61,876 kes setakat November, dengan skim pelaburan palsu paling teruk (lebih RM672 juta); permintaan turun kandungan scam naik dua kali ganda kepada 208,658 (setakat 15 Nov) dan TikTok (103,149) kini mengatasi Facebook (85,203) sebagai platform utama scammer (Malay Mail). Laporan 'State of Scams in Malaysia 2026' (GASA) pula dapati 53% mangsa rugi lebih sekali (purata 2.3 kali), manakala KDN beritahu Dewan Rakyat pada 25 Nov rakyat rugi RM7.33 bilion akibat scam dalam talian sejak 2023 (192,869 kes). Taktik semasa termasuk SMS 'saman PDRM' RM150 ke laman MyBayar palsu (MyCERT), app palsu 'BNM Mobile Security' yang curi data kad melalui NFC, dan 'polis' palsu yang suruh mangsa tinggalkan kad ATM sehingga dua mangsa rugi lebih RM1.18 juta (Bernama, 17 Nov). Pada 3 Dis, Menteri Luar Mohamad Hasan beritahu Dewan Rakyat 1,798 rakyat Malaysia mangsa sindiket scam kerja luar negara telah diselamatkan, dan nasihatkan keluarga jangan bayar pihak yang minta RM10,000 atau RM20,000 kononnya untuk bebaskan ahli keluarga (Malay Mail). Laporan GASA yang sama (Bernama, 26 Nov) dapati separuh mangsa yang rugi tidak membuat laporan, tetapi 28% daripada yang melapor berjaya dapat balik sebahagian atau semua wang, jadi lapor segera ke 997 masih penting. Ketika tiket ECRL laris, ECRL sendiri beri amaran tentang penipu yang menyamar wakilnya melalui e-mel, mesej dan panggilan untuk minta butiran bank atau OTP (NST, 6 Dis)."
   },
   {
    "angle": "Tutorial praktikal hujung tahun: senarai pelepasan yang masih sempat digunakan sebelum 31 Dis, beza TP1, TP2 dan TP3, dan bila hantar TP1 kepada HR supaya sempat gaji Disember. Ingatkan tuntut yang benar sahaja, simpan resit 7 tahun, dan e-Filing tetap wajib.",
@@ -2220,7 +2259,7 @@
      "q": "Borang untuk pekerja yang tukar kerja pertengahan tahun ialah…"
     }
    ],
-   "score": 80,
+   "score": 79,
    "seo": {
     "hashtags": [
      "#PCB",
@@ -2330,7 +2369,7 @@
     "Harga Beli vs Jual Balik Emas: Jangan Tertipu",
     "Akaun Emas Bank vs Emas Fizikal: Mana Sesuai?"
    ],
-   "prev_score": 80,
+   "prev_score": 78,
    "quiz": [
     {
      "a": 2,
@@ -2360,7 +2399,7 @@
      "q": "Saiz bar emas yang popular dalam kalangan pembeli muda?"
     }
    ],
-   "score": 78,
+   "score": 77,
    "seo": {
     "hashtags": [
      "#HargaEmas",
@@ -2411,6 +2450,10 @@
    ],
    "sources": [
     {
+     "name": "Mitrade (10 Dis 2026): emas turun selepas Fed",
+     "url": "https://www.mitrade.com/insights/news/live-news/article-2-2306550-20261210"
+    },
+    {
      "name": "Rates.my (3 Dis 2026)",
      "url": "https://rates.my/gold-prices"
     },
@@ -2457,14 +2500,14 @@
    ],
    "status": "naik",
    "title": "Harga emas kembali atas RM500/g: beli atau tunggu?",
-   "why": "The Star (30 Nov 2026) lapor harga emas 916 turun dari kira-kira RM530 ke RM450 segram dalam penurunan terkini, berbanding sekitar RM700 pada Jan–Feb 2026, selepas emas dunia jatuh dari puncak lebih US$5,500 seauns pada Mac; peniaga kata jualan bar kecil 0.2g, 0.5g dan 1g naik semula. Harga kini terus melantun: selepas jatuh pada 1 Dis (Kosmo), harga jual MKS di hargaemas.com.my naik ke RM501.57 segram pada malam 3 Dis dan RM510.74 segram (harga beli balik RM504.05) pada 8.33 malam 4 Dis, belum termasuk upah dan premium kedai. Rates.my (3 Dis) pula catat harga beli 916 di kedai besar sekitar RM565–RM572 segram tetapi harga jual balik hanya RM443.54, jadi beza beli dan jual balik besar; Penasihat Persatuan Tukang Emas jangka emas dunia sekitar US$3,600–US$3,700 seauns hingga hujung tahun, bergantung kadar faedah AS. Niaga hadapan emas Bursa Malaysia ditutup lebih tinggi pada 3 Dis dengan kontrak Disember di US$3,676.60 seauns, selepas emas sempat jatuh bawah US$3,500 akibat tekanan kecairan (Bernama). Minggu ini, keputusan kadar faedah Fed (mesyuarat 8–9 Dis, pasaran jangka kenaikan 25 mata asas) boleh menggerakkan harga emas dan ringgit (The Star, 4 Dis). Bernama (4 Dis) lapor niaga hadapan emas Bursa Malaysia ditutup lebih rendah dengan kontrak Disember di US$3,644.50 seauns, manakala harga fizikal LBMA ditetapkan US$3,765.05 seauns pada 3 Dis. Pada awal 7 Dis, emas spot turun 0.8% ke US$3,759.57 seauns selepas naik kira-kira 3.7% minggu sebelumnya (Business Recorder), dan pada 9 Dis waktu AS Fed menaikkan kadar ke 4.00%–4.25% serta mengunjurkan kenaikan 50 mata asas lagi pada 2027 (CoinDesk); kadar faedah lebih tinggi biasanya menekan harga emas kerana pulangan simpanan tunai jadi lebih menarik."
+   "why": "The Star (30 Nov 2026) lapor harga emas 916 turun dari kira-kira RM530 ke RM450 segram dalam penurunan terkini, berbanding sekitar RM700 pada Jan–Feb 2026, selepas emas dunia jatuh dari puncak lebih US$5,500 seauns pada Mac; peniaga kata jualan bar kecil 0.2g, 0.5g dan 1g naik semula. Harga kini terus melantun: selepas jatuh pada 1 Dis (Kosmo), harga jual MKS di hargaemas.com.my naik ke RM501.57 segram pada malam 3 Dis dan RM510.74 segram (harga beli balik RM504.05) pada 8.33 malam 4 Dis, belum termasuk upah dan premium kedai. Rates.my (3 Dis) pula catat harga beli 916 di kedai besar sekitar RM565–RM572 segram tetapi harga jual balik hanya RM443.54, jadi beza beli dan jual balik besar; Penasihat Persatuan Tukang Emas jangka emas dunia sekitar US$3,600–US$3,700 seauns hingga hujung tahun, bergantung kadar faedah AS. Niaga hadapan emas Bursa Malaysia ditutup lebih tinggi pada 3 Dis dengan kontrak Disember di US$3,676.60 seauns, selepas emas sempat jatuh bawah US$3,500 akibat tekanan kecairan (Bernama). Minggu ini, keputusan kadar faedah Fed (mesyuarat 8–9 Dis, pasaran jangka kenaikan 25 mata asas) boleh menggerakkan harga emas dan ringgit (The Star, 4 Dis). Bernama (4 Dis) lapor niaga hadapan emas Bursa Malaysia ditutup lebih rendah dengan kontrak Disember di US$3,644.50 seauns, manakala harga fizikal LBMA ditetapkan US$3,765.05 seauns pada 3 Dis. Pada awal 7 Dis, emas spot turun 0.8% ke US$3,759.57 seauns selepas naik kira-kira 3.7% minggu sebelumnya (Business Recorder), dan pada 9 Dis waktu AS Fed menaikkan kadar ke 4.00%–4.25% serta mengunjurkan kenaikan 50 mata asas lagi pada 2027 (CoinDesk); kadar faedah lebih tinggi biasanya menekan harga emas kerana pulangan simpanan tunai jadi lebih menarik. Selepas keputusan Fed, emas dunia turun kira-kira 0.92% dan bergerak antara US$3,730 dan US$3,780 seauns (Mitrade, 10 Dis), jadi harga emas tempatan dijangka ikut tertekan dalam jangka pendek."
   },
   {
    "id": "tabung-haji-rm15000-giliran",
    "cat": "kewangan",
    "status": "naik",
-   "score": 77,
-   "prev_score": 79,
+   "score": 75,
+   "prev_score": 77,
    "icon": "salary",
    "app": {
     "name": "THiJARI (Tabung Haji)",
@@ -2605,150 +2648,11 @@
    ]
   },
   {
-   "id": "mydigital-id-15-juta-bank",
-   "cat": "tutorial",
-   "status": "naik",
-   "score": 77,
-   "prev_score": null,
-   "icon": "id",
-   "app": {
-    "name": "MyDigital ID"
-   },
-   "title": "MyDigital ID capai 15 juta pengguna, kini untuk 235 app & bakal masuk bank",
-   "why": "Pada 8 Dis 2026, CEO MyDigital ID Nik Hisham Nik Ibrahim berkata pendaftaran naik dari 7 juta pada hujung 2025 kepada 15 juta, sekitar 235 app sektor awam dan swasta kini guna MyDigital ID dengan lebih 1,000 perkhidmatan, dan log masuk mingguan naik ke 3 juta (hampir 120 juta log masuk setakat ini); pengesahan biometrik muka ditawarkan sebagai alternatif kata laluan (Bernama, 8 Dis). Kementerian Kewangan pula beritahu Dewan Negara (Lowyat.NET, 4 Dis) MyDigital ID sedang diintegrasi berperingkat ke sektor kewangan sebagai lapisan tambahan eKYC untuk kurangkan penipuan identiti, masih dalam ujian terkawal; 15 bank termasuk Maybank, CIMB dan Public Bank sudah tandatangan MoU, tetapi belum ada tarikh dan ia belum diwajibkan.",
-   "angle": "Tutorial praktikal: cara daftar dan aktifkan MyDigital ID, cara log masuk app kerajaan seperti MyGOV guna muka atau kata laluan, dan apa maksud integrasi dengan bank (belum wajib, belum ada tarikh). Tekankan jangan kongsi kod atau imbas muka atas arahan orang yang tak dikenali.",
-   "ideas": [
-    "Cara Daftar MyDigital ID Dalam 5 Minit (2026)",
-    "MyDigital ID Masuk Bank? Ini Fakta Sebenar",
-    "235 App Guna MyDigital ID: Apa Yang Korang Boleh Buat",
-    "Log Masuk Guna Muka: Selamat Ke MyDigital ID?",
-    "Belum Daftar MyDigital ID? Ini Yang Korang Rugi"
-   ],
-   "competition": {
-    "level": "sederhana",
-    "note": "Carian 11 Dis jumpa beberapa tutorial BM 'cara daftar MyDigital ID' dan guna untuk MyJPJ, tetapi tiada video BM terangkan angka 15 juta pengguna, 235 app dan rancangan integrasi dengan bank. Sudut 'apa berubah untuk akaun bank korang' masih kosong.",
-    "checked": "11 Dis 2026"
-   },
-   "seo": {
-    "keywords": [
-     "cara daftar mydigital id",
-     "mydigital id bank",
-     "mydigital id 2026",
-     "log masuk mygov mydigital id",
-     "mydigital id selamat ke"
-    ],
-    "tags": [
-     "mydigital id",
-     "identiti digital",
-     "mygov",
-     "tutorial app kerajaan",
-     "ekyc bank",
-     "daftar mydigital id",
-     "biometrik muka",
-     "imran wafi"
-    ],
-    "hashtags": [
-     "#MyDigitalID",
-     "#MyGOV",
-     "#TutorialApp",
-     "#IdentitiDigital",
-     "#ImranWafi"
-    ],
-    "thumbs": [
-     "15 JUTA DAH DAFTAR!",
-     "MASUK BANK?",
-     "CARA DAFTAR"
-    ]
-   },
-   "shorts": [
-    {
-     "title": "MyDigital ID Wajib Untuk Bank? Fakta!",
-     "hook": "Dengar cerita nanti nak buka akaun bank kena ada MyDigital ID?",
-     "beat": "Mitos vs fakta: MOF kata integrasi dengan sektor kewangan masih ujian terkawal, 15 bank dah tandatangan MoU, tapi belum wajib dan belum ada tarikh."
-    },
-    {
-     "title": "15 Juta Dah Daftar, Korang Dah?",
-     "hook": "15 juta rakyat Malaysia dah ada MyDigital ID. Korang dalam senarai tu?",
-     "beat": "Kongsi angka Bernama 8 Dis: 235 app, lebih 1,000 perkhidmatan, 3 juta log masuk seminggu, kemudian tunjuk pantas skrin pendaftaran."
-    },
-    {
-     "title": "Log Masuk Guna Muka: Elak Kesilapan Ni",
-     "hook": "MyDigital ID boleh log masuk guna muka, tapi jangan buat kesilapan ni.",
-     "beat": "Terangkan biometrik muka ialah alternatif, kata laluan masih boleh guna; amaran jangan imbas muka atau beri kod atas arahan panggilan atau mesej orang tak dikenali."
-    }
-   ],
-   "faq": [
-    {
-     "q": "Berapa ramai dah daftar MyDigital ID?",
-     "a": "Sekitar 15 juta pendaftaran setakat awal Disember 2026, naik dari 7 juta pada hujung 2025 (Bernama, 8 Dis)."
-    },
-    {
-     "q": "MyDigital ID boleh guna untuk apa?",
-     "a": "Ia digunakan oleh kira-kira 235 app sektor awam dan swasta dengan lebih 1,000 perkhidmatan, termasuk log masuk app kerajaan."
-    },
-    {
-     "q": "Lepas ni buka akaun bank wajib MyDigital ID ke?",
-     "a": "Belum; MOF kata integrasi dengan sektor kewangan masih diuji secara terkawal dan belum diwajibkan, tanpa tarikh rasmi."
-    },
-    {
-     "q": "Bank mana yang terlibat?",
-     "a": "15 bank dan institusi kewangan sudah tandatangan MoU, termasuk Maybank, CIMB, Public Bank, RHB, Hong Leong, AmBank dan Bank Islam (Lowyat.NET, 4 Dis)."
-    },
-    {
-     "q": "Kena guna muka ke nak log masuk?",
-     "a": "Tidak semestinya; biometrik muka ditawarkan sebagai alternatif dan log masuk guna kata laluan masih ada."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Berapa pendaftaran MyDigital ID setakat awal Dis 2026?",
-     "o": [
-      "15 juta",
-      "7 juta",
-      "25 juta"
-     ],
-     "a": 0
-    },
-    {
-     "q": "Lebih kurang berapa app kini guna MyDigital ID?",
-     "o": [
-      "35",
-      "1,000",
-      "235"
-     ],
-     "a": 2
-    },
-    {
-     "q": "Adakah MyDigital ID sudah wajib untuk eKYC bank?",
-     "o": [
-      "Ya, mulai Jan 2027",
-      "Belum, masih ujian terkawal",
-      "Ya, sejak Okt 2026"
-     ],
-     "a": 1
-    }
-   ],
-   "sources": [
-    {
-     "name": "Bernama (8 Dis 2026): MyDigital ID kini 235 app",
-     "url": "https://www.bernama.com/en/news.php?id=2645322"
-    },
-    {
-     "name": "Lowyat.NET (4 Dis 2026): integrasi MyDigital ID ke sektor kewangan",
-     "url": "https://www.lowyat.net/2026/410919/govt-mydigital-id-financial-sector/"
-    },
-    {
-     "name": "NST (Dis 2026): integrasi berperingkat – MOF",
-     "url": "https://www.nst.com.my/amp/news/nation/2026/12/1592316/govt-integrating-mydigital-id-financial-sector-phases-%E2%80%93-mof"
-    }
-   ]
-  },
-  {
    "id": "bap-rm200-2027",
    "cat": "kewangan",
    "status": "naik",
-   "score": 76,
-   "prev_score": 78,
+   "score": 75,
+   "prev_score": 76,
    "icon": "learn",
    "deadline": "Sesi persekolahan 2027 bermula 4 Jan 2027; tarikh agihan BAP belum diumumkan",
    "title": "BAP RM200 2027: ibu bapa kena ambil sendiri di sekolah",
@@ -2881,192 +2785,287 @@
    ]
   },
   {
-   "angle": "Video tenang dan praktikal: apa yang berlaku (gangguan + rancangan jual pegangan BigPay), apa yang masih boleh guna, cara minta keluarkan wang secara rasmi, dan amaran scammer yang menyamar 'support BigPay'. Ingatkan jangan simpan semua duit dalam satu e-wallet dan jangan panik ikut khabar angin.",
+   "id": "covid-perijove-mysejahtera",
+   "cat": "tutorial",
+   "status": "naik",
+   "score": 74,
+   "prev_score": null,
+   "icon": "shield",
    "app": {
-    "name": "BigPay"
+    "name": "MySejahtera"
    },
-   "cat": "kewangan",
+   "title": "Subvarian COVID Perijove (PJ.2.1) dikesan di Malaysia: apa perlu buat",
+   "why": "Pada 9 Dis 2026, KKM sahkan subvarian PJ.2.1 atau Perijove (cabang Omicron JN.1) dikesan di Malaysia; sampel klinikal pertama disahkan melalui penjujukan genom pada 5 Nov, dan ia juga dijumpai dalam tiga sampel air sisa pesawat dari tiga negara di KLIA pada hari sama (Bernama, RTM). Setakat Minggu Epidemiologi 48/2026, Perijove belum dominan; varian paling banyak dikesan ialah NB.1.8.1 (31.8%), BA.3.2 (22.7%) dan JN.1 (17.2%). KKM kata tiada saringan tambahan atau sekatan perjalanan diperlukan kerana WHO menilai risiko global rendah, tetapi minta orang ramai pakai pelitup muka bila bergejala di tempat sesak dan golongan berisiko tinggi dapatkan vaksin; eCentral.my senaraikan topik ini antara yang paling trending.",
+   "angle": "Video tenang, bukan menakutkan: terangkan fakta rasmi KKM (belum dominan, tiada sekatan perjalanan), kemudian tutorial pantas guna MySejahtera untuk tempah temujanji klinik kesihatan dan semak rekod kesihatan, sesuai untuk musim cuti sekolah dan perjalanan hujung tahun.",
+   "ideas": [
+    "Perijove Dikesan Di Malaysia: Fakta Sebenar KKM",
+    "Perlu Risau COVID Perijove? Ini Kata KKM",
+    "Cara Tempah Klinik Kesihatan Guna MySejahtera",
+    "Nak Bercuti Hujung Tahun? Ini Nasihat KKM",
+    "Mitos vs Fakta Subvarian Perijove (PJ.2.1)"
+   ],
    "competition": {
     "level": "tinggi",
-    "note": "Carian 10 Dis hanya jumpa satu Shorts Bahasa Inggeris tentang gangguan BigPay dan tutorial lama cara reload/withdraw; tiada video BM terkini terangkan gangguan dan langkah selamat. Sudut 'apa nak buat sekarang' masih kosong.",
-    "checked": "10 Dis 2026"
+    "note": "Carian 11 Dis hanya jumpa satu video BM umum tentang subvarian COVID; kebanyakan video Perijove dalam Bahasa Inggeris dan fokus AS. Sudut fakta KKM + tutorial MySejahtera masih kosong.",
+    "checked": "11 Dis 2026"
    },
-   "deadline": "Tiada tarikh pemulihan lagi (kemas kini terakhir yang dijumpai: 7 Dis 2026)",
-   "faq": [
-    {
-     "a": "BigPay sekat sementara top-up dompet termasuk DuitNow masuk sambil membaiki masalah pada saluran top-up (Lowyat.NET, 2 Dis).",
-     "q": "Kenapa BigPay tak boleh top-up sekarang?"
-    },
-    {
-     "a": "BigPay kata dana sedia ada termasuk dalam Stash kekal selamat, walaupun pengeluaran Stash lambat.",
-     "q": "Duit dalam BigPay dengan Stash selamat ke?"
-    },
-    {
-     "a": "Ya, BigPay kata akses akaun dan belanja guna kad tidak terjejas.",
-     "q": "Kad BigPay masih boleh guna untuk belanja?"
-    },
-    {
-     "a": "Pastikan butiran akaun bank dalam app sudah disahkan kerana pengeluaran hanya diproses untuk akaun yang disahkan, kemudian e-mel support.my@bigpayme.com.",
-     "q": "Macam mana nak keluarkan duit kalau perlu segera?"
-    },
-    {
-     "a": "Belum diumumkan; setakat petang 7 Dis gangguan top-up masih berterusan dan BigPay hanya kata akan maklumkan secepat mungkin (Lowyat.NET).",
-     "q": "Bila BigPay pulih sepenuhnya?"
-    }
-   ],
-   "icon": "card",
-   "id": "bigpay-gangguan-topup-stash",
-   "ideas": [
-    "BigPay Bermasalah: Duit Korang Selamat Ke?",
-    "Cara Keluarkan Duit Dari Stash BigPay Sekarang",
-    "BNM Campur Tangan Isu BigPay: Apa Maksudnya?",
-    "Amaran: Scammer Menyamar Support BigPay",
-    "Jangan Simpan Semua Duit Dalam Satu E-Wallet"
-   ],
-   "prev_score": 75,
-   "quiz": [
-    {
-     "a": 0,
-     "o": [
-      "Top-up dompet",
-      "Belanja guna kad",
-      "Log masuk akaun"
-     ],
-     "q": "Ciri BigPay mana yang disekat sementara?"
-    },
-    {
-     "a": 2,
-     "o": [
-      "@gmail.com",
-      "@bigpay-support.com",
-      "@bigpayme.com"
-     ],
-     "q": "E-mel rasmi BigPay mesti berakhir dengan…"
-    },
-    {
-     "a": 1,
-     "o": [
-      "Dibatalkan terus",
-      "Lambat kerana permintaan tinggi",
-      "Kena caj 10%"
-     ],
-     "q": "Apa jadi pada pengeluaran dari Stash?"
-    }
-   ],
-   "score": 73,
    "seo": {
-    "hashtags": [
-     "#BigPay",
-     "#EWallet",
-     "#DuitNow",
-     "#TipsKewangan",
-     "#ImranWafi"
-    ],
     "keywords": [
-     "bigpay tak boleh top up",
-     "bigpay stash tak boleh keluar",
-     "bigpay masalah 2026",
-     "cara keluarkan duit bigpay",
-     "bigpay selamat ke"
+     "perijove malaysia",
+     "subvarian covid perijove",
+     "pj.2.1 covid",
+     "covid terkini malaysia",
+     "tempah klinik mysejahtera"
     ],
     "tags": [
-     "bigpay",
-     "bigpay stash",
-     "bigpay top up",
-     "e-wallet malaysia",
-     "duitnow",
-     "masalah bigpay",
-     "tips kewangan",
+     "perijove",
+     "covid-19",
+     "pj.2.1",
+     "kkm",
+     "mysejahtera",
+     "kesihatan",
+     "cuti sekolah",
      "imran wafi"
     ],
+    "hashtags": [
+     "#Perijove",
+     "#COVID19",
+     "#KKM",
+     "#MySejahtera",
+     "#ImranWafi"
+    ],
     "thumbs": [
-     "BIGPAY BERMASALAH!",
-     "DUIT SELAMAT KE?",
-     "STASH TAK KELUAR?"
+     "PERIJOVE DAH MASUK!",
+     "PERLU RISAU?",
+     "FAKTA KKM"
     ]
    },
    "shorts": [
     {
-     "beat": "Mitos vs fakta: BigPay kata dana termasuk Stash kekal selamat dan kad masih boleh guna, cuma top-up dan pengeluaran Stash terganggu (Lowyat.NET, 2 Dis).",
-     "hook": "Ramai panik BigPay tak boleh top-up. Duit korang hilang ke?",
-     "title": "BigPay Down: Duit Hilang? Fakta!"
+     "title": "Perijove: Mitos vs Fakta KKM",
+     "hook": "Ada yang kata COVID varian baru ni akan buat sekatan perjalanan balik?",
+     "beat": "Mitos vs fakta: KKM kata Perijove belum dominan, varian utama ialah NB.1.8.1, dan tiada saringan tambahan atau sekatan perjalanan buat masa ini."
     },
     {
-     "beat": "Tunjuk skrin e-mel ke support.my@bigpayme.com dan pantau saluran rasmi BigPay; terangkan tiada tarikh pemulihan penuh lagi.",
-     "hook": "Nak keluarkan duit dari BigPay sekarang? Ini saluran rasmi.",
-     "title": "Cara Minta Keluar Duit BigPay"
+     "title": "3 Langkah Ikut Nasihat KKM",
+     "hook": "KKM dah keluarkan nasihat. Ni 3 benda korang boleh buat sekarang.",
+     "beat": "Senarai pantas: jaga kebersihan tangan, pakai pelitup bila bergejala di tempat sesak, dan golongan berisiko tinggi dapatkan vaksin; tunjuk skrin tempah klinik dalam MySejahtera."
     },
     {
-     "beat": "BigPay pesan hanya percaya e-mel berakhir @bigpayme.com dan media sosial rasmi; jangan beri OTP atau kata laluan kepada sesiapa yang tawar 'bantu keluarkan duit'.",
-     "hook": "Bila app bermasalah, scammer pun mula muncul.",
-     "title": "Awas Support BigPay Palsu!"
+     "title": "Perijove Dah Masuk Sejak 5 Nov?",
+     "hook": "Rupanya Perijove pertama kali dikesan di Malaysia sejak 5 November.",
+     "beat": "Terangkan garis masa: sampel klinikal 5 Nov, tiga sampel air sisa pesawat di KLIA, pengumuman KKM 9 Dis, dan WHO nilai risiko global rendah."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Perijove ni apa sebenarnya?",
+     "a": "Ia subvarian SARS-CoV-2 bernama PJ.2.1, cabang daripada Omicron JN.1 (KKM, 9 Dis)."
+    },
+    {
+     "q": "Bila Perijove mula dikesan di Malaysia?",
+     "a": "Sampel klinikal pertama disahkan melalui penjujukan genom pada 5 Nov 2026."
+    },
+    {
+     "q": "Ada sekatan perjalanan tak?",
+     "a": "Tiada; KKM kata saringan tambahan atau sekatan perjalanan tidak diperlukan buat masa ini."
+    },
+    {
+     "q": "Varian apa paling banyak sekarang?",
+     "a": "Setakat Minggu Epidemiologi 48/2026, NB.1.8.1 (31.8%), BA.3.2 (22.7%) dan JN.1 (17.2%), dan Perijove belum dominan."
+    },
+    {
+     "q": "Siapa yang digalakkan ambil vaksin?",
+     "a": "Golongan berisiko tinggi seperti warga emas, pesakit kronik dan mereka yang imuniti lemah."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Perijove ialah nama lain untuk subvarian apa?",
+     "o": [
+      "NB.1.8.1",
+      "PJ.2.1",
+      "BA.3.2"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Adakah KKM kenakan sekatan perjalanan kerana Perijove?",
+     "o": [
+      "Ya, mulai Januari",
+      "Ya, untuk penerbangan dari AS",
+      "Tidak, buat masa ini"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Varian mana paling banyak dikesan (ME 48/2026)?",
+     "o": [
+      "NB.1.8.1",
+      "PJ.2.1",
+      "Delta"
+     ],
+     "a": 0
     }
    ],
    "sources": [
     {
-     "name": "NST (7 Dis 2026)",
-     "url": "https://www.nst.com.my/amp/business/corporate/2026/12/1594365/bank-negara-reiterates-directive-bigpay-resolve-customers-fund"
+     "name": "Bernama (9 Dis 2026): KKM sahkan subvarian Perijove",
+     "url": "https://www.bernama.com/en/news.php?id=2646097"
     },
     {
-     "name": "Lowyat.NET (7 Dis 2026)",
-     "url": "https://www.lowyat.net/2026/411019/bigpay-service-disruption-ongoing/"
+     "name": "Berita RTM (9 Dis 2026): Perijove dikesan, tiada sekatan perjalanan",
+     "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/subvarian-covid-19-perijove-dikesan-di-malaysia-tiada-sekatan-perjalanan/"
     },
     {
-     "name": "Berita Harian (Dis 2026)",
-     "url": "https://www.bharian.com.my/bisnes/lain-lain/2026/12/1742429/bnm-arah-bigpay-jelaskan-punca-gangguan-perkhidmatan-percepat"
+     "name": "Kosmo (9 Dis 2026)",
+     "url": "https://www.kosmo.com.my/2026/12/09/perijove-dikesan-di-malaysia/"
     },
     {
-     "name": "Malaysian Review (4 Dis 2026)",
-     "url": "https://www.malaysianreview.com/tech/bigpay-disruption/"
+     "name": "eCentral.my: Subvarian COVID-19 Perijove",
+     "url": "https://ecentral.my/subvarian-covid-19-perijove/"
+    }
+   ]
+  },
+  {
+   "id": "myfasa-tempah-fasiliti-kerajaan",
+   "cat": "tutorial",
+   "status": "naik",
+   "score": 72,
+   "prev_score": null,
+   "icon": "link",
+   "app": {
+    "name": "MyFaSA",
+    "url": "https://myfasa.gov.my"
+   },
+   "title": "MyFaSA: tempah dewan & fasiliti kerajaan secara online",
+   "why": "Pada 8 Dis 2026, kerajaan perkenal MyFaSA (Sistem Tempahan Fasiliti Sektor Awam) di myfasa.gov.my, platform sehenti untuk cari dan tempah dewan, auditorium, bilik mesyuarat dan seminar, latihan, penginapan serta fasiliti sukan dan rekreasi milik kerajaan di seluruh negara (Bernama, 8 Dis). Kementerian Digital kata 2,639 agensi kerajaan sudah menyertai dan 1,147 fasiliti aktif untuk ditempah, dengan carian bersepadu, tempahan online, semakan status dan bayaran elektronik. Panduan eCentral.my (8 Dis) menyatakan pengguna boleh log masuk guna MyDigital ID, dan kadar sewa ditetapkan oleh setiap fasiliti.",
+   "angle": "Tutorial skrin telefon langkah demi langkah: log masuk MyFaSA guna MyDigital ID, cari dewan atau gelanggang berdekatan, semak kekosongan, tempah dan bayar online. Sesuai untuk penonton yang nak buat majlis kenduri, mesyuarat persatuan atau aktiviti sukan dengan bajet jimat.",
+   "ideas": [
+    "Cara Tempah Dewan Kerajaan Online Guna MyFaSA",
+    "MyFaSA: 1,147 Fasiliti Kerajaan Boleh Ditempah",
+    "Buat Kenduri Jimat: Sewa Dewan Kerajaan Online",
+    "Log Masuk MyFaSA Guna MyDigital ID (Step by Step)",
+    "Tempah Gelanggang & Fasiliti Sukan Kerajaan Online"
+   ],
+   "competition": {
+    "level": "tinggi",
+    "note": "Carian 11 Dis tidak jumpa video BM tentang MyFaSA; yang ada hanya tutorial lama sistem tempahan fasiliti lain. Tutorial pertama MyFaSA masih kosong.",
+    "checked": "11 Dis 2026"
+   },
+   "seo": {
+    "keywords": [
+     "myfasa",
+     "cara tempah dewan kerajaan",
+     "myfasa.gov.my",
+     "sewa dewan kerajaan online",
+     "tempah fasiliti kerajaan"
+    ],
+    "tags": [
+     "myfasa",
+     "tempah dewan",
+     "fasiliti kerajaan",
+     "mydigital id",
+     "tutorial portal kerajaan",
+     "sewa dewan",
+     "kenduri jimat",
+     "imran wafi"
+    ],
+    "hashtags": [
+     "#MyFaSA",
+     "#TempahDewan",
+     "#MyDigitalID",
+     "#TutorialApp",
+     "#ImranWafi"
+    ],
+    "thumbs": [
+     "TEMPAH DEWAN ONLINE",
+     "PORTAL BARU KERAJAAN",
+     "1,147 FASILITI!"
+    ]
+   },
+   "shorts": [
+    {
+     "title": "Sewa Dewan Kerajaan Kini Online!",
+     "hook": "Nak sewa dewan untuk kenduri tapi malas pergi pejabat? Sekarang boleh online.",
+     "beat": "Tutorial pantas skrin telefon: buka myfasa.gov.my, log masuk guna MyDigital ID, cari fasiliti, pilih tarikh dan hantar permohonan."
     },
     {
-     "name": "Fintech News Malaysia (4 Dis 2026)",
-     "url": "https://fintechnews.my/62814/payments-remittance-malaysia/bigpay-disruption-bnm/"
+     "title": "MyFaSA Dalam Angka",
+     "hook": "2,639 agensi kerajaan dah masuk satu portal. Ni yang korang boleh tempah.",
+     "beat": "Kira angka: 1,147 fasiliti aktif termasuk dewan, auditorium, bilik seminar, penginapan dan fasiliti sukan, dengan semakan status dan bayaran online."
     },
     {
-     "name": "Fintech News Malaysia (3 Dis 2026)",
-     "url": "https://fintechnews.my/62773/e-wallets-malaysia/bigpay-disruption/"
-    },
-    {
-     "name": "NST (Dis 2026): BNM arah BigPay jelaskan gangguan",
-     "url": "https://www.nst.com.my/business/corporate/2026/12/1591421/bank-negara-orders-bigpay-explain-service-disruptions-expedite"
-    },
-    {
-     "name": "Lowyat.NET (2 Dis 2026)",
-     "url": "https://www.lowyat.net/2026/410723/bigpay-wallet-top-up-withdrawal-issues/"
-    },
-    {
-     "name": "The Star (2 Dis 2026)",
-     "url": "https://www.thestar.com.my/business/business-news/2026/12/02/airasia-co-founder-fernandes-faces-fresh-trouble-at-fintech-arm"
-    },
-    {
-     "name": "NST (1 Dis 2026)",
-     "url": "https://www.nst.com.my/news/nation/2026/12/1590443/bigpay-users-fume-over-fund-access-transaction-problems"
-    },
-    {
-     "name": "Business Today (2 Dis 2026)",
-     "url": "https://www.businesstoday.com.my/2026/12/02/tony-fernandes-bigpay-suffers-days-of-service-disruption/"
-    },
-    {
-     "name": "Bloomberg (2 Dis 2026)",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-02/airasia-co-founder-fernandes-faces-fresh-trouble-at-fintech-arm"
-    },
-    {
-     "name": "New Fortune Times (2 Dis 2026)",
-     "url": "https://www.newfortunetimes.com/bigpay-service-disruptions-hit-customers-as-capital-a-unit-seeks-stake-sale/"
-    },
-    {
-     "name": "The Edge (Dis 2026)",
-     "url": "https://theedgemalaysia.com/node/828215"
-    },
-    {
-     "name": "ecentral.my – Senarai bantuan & pengumuman minggu ini (7 Dis 2026)",
-     "url": "https://ecentral.my/senarai-bantuan-kerajaan-pengumuman-minggu-ini-7-dis-2026/"
+     "title": "Kesilapan Bila Tempah MyFaSA",
+     "hook": "Jangan terus bayar sebelum semak benda ni dalam MyFaSA.",
+     "beat": "Amaran: semak kadar sewa yang ditetapkan setiap fasiliti dan status kelulusan; guna hanya laman rasmi myfasa.gov.my, bukan pautan dari mesej."
     }
    ],
-   "status": "naik",
-   "title": "BigPay sekat top-up & pengeluaran Stash lambat: apa nak buat",
-   "why": "BigPay mengesahkan sejak 1 Dis 2026 bahawa top-up dompet dan pindahan DuitNow masuk disekat sementara dan pengeluaran Stash lambat, dan kemas kini Lowyat.NET (7 Dis, 4.26 petang) menyatakan gangguan masih berterusan tanpa tarikh pemulihan; BigPay mohon maaf kerana jumlah permintaan yang luar biasa tinggi melambatkan respons, dan menegaskan dana pengguna kekal dilindungi. Bayaran DuitNow QR, pindahan antarabangsa, bayar bil, belanja guna kad BigPay dan MovePay dalam app AirAsia MOVE masih berfungsi, manakala BNM sudah mengarahkan BigPay menjelaskan punca gangguan dan mempercepat pemulihan (Fintech News Malaysia, 4 Dis). NST (2 Dis) lapor BigPay ada kira-kira 1.7 juta pengguna aktif pada suku kedua 2026 dan Capital A mendahulukan RM9.82 juta kepadanya antara Julai dan September ketika pegangan BigPay dirancang untuk dijual; pengeluaran Stash dipohon melalui e-mel support.my@bigpayme.com dengan butiran bank untuk pengesahan (ecentral.my, 7 Dis). Pada malam 7 Dis, BNM sekali lagi mengarahkan BigPay menyelesaikan masalah pindahan dan pengeluaran dana, berkata ia memantau proses permohonan pengeluaran dan akan ambil tindakan penyeliaan serta penguatkuasaan jika institusi gagal patuhi keperluan (NST/Bernama, 7 Dis). Sehingga pagi 11 Dis, carian berita masih tidak menemui kenyataan pemulihan penuh atau kemas kini baharu selepas 7 Dis; pengguna yang perlukan dana segera disaran guna saluran yang masih berfungsi atau mohon pengeluaran Stash melalui e-mel."
+   "faq": [
+    {
+     "q": "MyFaSA tu apa?",
+     "a": "Sistem Tempahan Fasiliti Sektor Awam, platform sehenti untuk cari dan tempah fasiliti kerajaan di myfasa.gov.my."
+    },
+    {
+     "q": "Boleh tempah apa dalam MyFaSA?",
+     "a": "Dewan, auditorium, bilik mesyuarat dan seminar, latihan, penginapan serta fasiliti sukan dan rekreasi kerajaan."
+    },
+    {
+     "q": "Berapa banyak fasiliti dah ada?",
+     "a": "1,147 fasiliti aktif daripada 2,639 agensi yang sudah menyertai, menurut Kementerian Digital (Bernama, 8 Dis)."
+    },
+    {
+     "q": "Kena bayar berapa nak sewa?",
+     "a": "Kadar sewa ditetapkan oleh setiap fasiliti, jadi semak harga pada halaman fasiliti itu sebelum tempah."
+    },
+    {
+     "q": "Macam mana nak log masuk?",
+     "a": "Menurut panduan eCentral.my, pengguna boleh log masuk guna MyDigital ID."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Apakah laman rasmi MyFaSA?",
+     "o": [
+      "myfasa.com.my",
+      "myfasa.gov.my",
+      "fasiliti.my"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Berapa fasiliti aktif dalam MyFaSA semasa pelancaran?",
+     "o": [
+      "1,147",
+      "2,639",
+      "500"
+     ],
+     "a": 0
+    },
+    {
+     "q": "MyFaSA digunakan untuk apa?",
+     "o": [
+      "Mohon bantuan tunai",
+      "Bayar saman",
+      "Tempah fasiliti kerajaan"
+     ],
+     "a": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "Bernama (8 Dis 2026): MyFaSA platform sehenti tempahan fasiliti awam",
+     "url": "https://www.bernama.com/en/news.php?id=2645438"
+    },
+    {
+     "name": "NST (Dis 2026): MyFasa permudah tempahan fasiliti awam",
+     "url": "https://www.nst.com.my/amp/news/nation/2026/12/1595234/myfasa-ease-booking-public-facilities"
+    },
+    {
+     "name": "eCentral.my: MyFaSA",
+     "url": "https://ecentral.my/myfasa/"
+    }
+   ]
   }
  ],
  "upcoming": [
@@ -3076,7 +3075,7 @@
    "lead": 5,
    "topic": "ecrl-tiket-online",
    "label": "ECRL mula operasi komersial (Gombak–Kota Bharu) & jualan 12.12",
-   "note": "Perdana Menteri dijadual rasmikan ECRL (Business Today, 4 Dis); hanya 3 perkhidmatan hari pertama; diskaun 30% Kelas Ekonomi untuk perjalanan hingga 12 Jan 2027 (SoyaCincau, 5 Dis). Jualan 12.12 hari sama: tips belanja, baucar dan cashback e-wallet. Pemegang kad kredit BSN boleh guna baucar Shopee RM20 (min RM150, 1–13 Dis) dan RM5 boleh susun (min RM280, 11–13 Dis), terhad 100 tebusan setiap satu (laman BSN)."
+   "note": "Perdana Menteri dijadual rasmikan ECRL (Business Today, 4 Dis); hanya 3 perkhidmatan hari pertama; 111,000 tiket terjual dalam 4 hari pertama (Bernama, 9 Dis); diskaun 30% Kelas Ekonomi untuk perjalanan hingga 12 Jan 2027 (SoyaCincau, 5 Dis). Jualan 12.12 hari sama: tips belanja, baucar dan cashback e-wallet. Pemegang kad kredit BSN boleh guna baucar Shopee RM20 (min RM150, 1–13 Dis) dan RM5 boleh susun (min RM280, 11–13 Dis), terhad 100 tebusan setiap satu (laman BSN)."
   },
   {
    "date": "15 Dis 2026",
@@ -3134,5 +3133,5 @@
    "note": "Untuk penerbangan berlepas mulai 15 Jan 2027; Premium Flatbed dua kali ganda (The Star, 4 Dis)."
   }
  ],
- "updated_label": "11 Dis 2026, 7 pagi"
+ "updated_label": "11 Dis 2026, 7 petang"
 }
