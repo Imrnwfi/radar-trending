@@ -120,7 +120,7 @@
    "seg": "bank",
    "name": "BSN eWallet & myBSN",
    "what": "Dua app BSN: BSN eWallet untuk urus kad dan luluskan bayaran online, myBSN untuk perbankan harian seperti DuitNow, bayar pinjaman dan beli e-SSP.",
-   "why": "Mulai hari ini, 15 Dis 2026, BSN berhenti guna SMS OTP untuk transaksi e-dagang dengan kad debit dan kredit BSN; pemegang kad mesti muat turun dan daftar BSN eWallet untuk luluskan bayaran melalui BSNSecure, jika tidak pembelian online akan gagal (The Star, 11 Nov 2026; eCentral). BSNSecure dalam myBSN pula meluluskan transaksi perbankan internet seperti pindahan dana dan pembelian e-SSP, dan satu IC hanya boleh dipautkan pada satu peranti pada satu masa (eCentral, FAQ BSN).",
+   "why": "Sejak 15 Dis 2026, BSN berhenti guna SMS OTP untuk transaksi e-dagang dengan kad debit dan kredit BSN; pemegang kad mesti muat turun dan daftar BSN eWallet untuk luluskan bayaran melalui BSNSecure, jika tidak pembelian online akan gagal (The Star, 11 Nov 2026; eCentral). BSNSecure dalam myBSN pula meluluskan transaksi perbankan internet seperti pindahan dana dan pembelian e-SSP, dan satu IC hanya boleh dipautkan pada satu peranti pada satu masa (eCentral, FAQ BSN).",
    "ideas": [
     "SMS OTP BSN Dah Tamat: Cara Daftar BSNSecure",
     "BSN eWallet vs myBSN: Mana Satu Untuk Apa?",
@@ -311,7 +311,7 @@
    "seg": "kerajaan",
    "name": "Sahabat MADANI",
    "what": "App sukarelawan komuniti untuk belia 18–40 tahun: cari program ikut kawasan Parlimen/DUN, imbas QR untuk hadir, kad keahlian digital dan e-Sijil.",
-   "why": "Gerakan Sahabat MADANI dilancarkan Perdana Menteri di Pulau Pinang pada Ogos 2026 dan kemudian diperluas ke Selangor (Bernama, 17 Okt 2026). Pada 15 Dis, panduan app Sahabat MADANI menjadi antara artikel 'Terkini' di halaman utama eCentral.my: pendaftaran percuma guna butiran MyKad dan OTP, untuk warganegara 18–40 tahun, dengan mata ganjaran yang menurut eCentral boleh ditebus sebagai kredit TNG eWallet (50 mata atau RM5 untuk lengkapkan profil). Butiran ganjaran ini belum disahkan sumber rasmi lain, jadi semak dengan Sekretariat Khas MADANI, ICU JPM sebelum buat video.",
+   "why": "Gerakan Sahabat MADANI dilancarkan Perdana Menteri di Pulau Pinang pada Ogos 2026 dan kemudian diperluas ke Selangor (Bernama, 17 Okt 2026). Pada 15–16 Dis, panduan app Sahabat MADANI kekal ditonjolkan di halaman utama eCentral.my (bahagian Info & Panduan): pendaftaran percuma guna butiran MyKad dan OTP, untuk warganegara 18–40 tahun, dengan mata ganjaran yang menurut eCentral boleh ditebus sebagai kredit TNG eWallet (50 mata atau RM5 untuk lengkapkan profil). Butiran ganjaran ini belum disahkan sumber rasmi lain, jadi semak dengan Sekretariat Khas MADANI, ICU JPM sebelum buat video.",
    "ideas": [
     "App Sahabat MADANI: Cara Daftar & Guna",
     "Sahabat MADANI Boleh Tebus TNG? Ni Faktanya",
@@ -547,7 +547,7 @@
   {
    "id": "tiktok-shop",
    "ideas": [
-    "Yuran TikTok Shop Naik? Ni Kesan Pada Peniaga Kecil",
+    "RUU E-Dagang: Apa Berubah Untuk Pembeli TikTok Shop?",
     "Cara Beli Selamat Masa Live TikTok Shop",
     "Shopee vs TikTok Shop: Saya Banding Harga Sebenar"
    ],
@@ -565,10 +565,18 @@
     {
      "name": "Bernama (15 Nov 2026)",
      "url": "https://bernama.com/bm/news.php?id=2634633"
+    },
+    {
+     "name": "NST/Bernama (1 Dis 2026): Kerajaan rangka RUU E-Dagang",
+     "url": "https://www.nst.com.my/amp/news/nation/2026/12/1589990/govt-drafting-e-commerce-bill-ensure-fairer-competition-foreign"
+    },
+    {
+     "name": "Lowyat.NET (27 Nov 2026): RUU E-Dagang sekat diskriminasi harga algoritma",
+     "url": "https://www.lowyat.net/2026/410536/govt-finalising-e-commerce-bill/"
     }
    ],
    "what": "Belanja terus dari video dan live TikTok, kini dengan app sendiri.",
-   "why": "Penggunaan TikTok Shop naik dari 53% ke 64% responden (Vodus 2026), dan app TikTok Shop sendiri keluar pada 27 Okt 2026. Pada 15 Nov 2026, Menteri KUSKOP Steven Sim lancar program TikTok Shop Live Hub x TEKUN di Bukit Mertajam dan minta platform e-dagang turunkan yuran dan komisen untuk peniaga kecil; KPDN sedang draf Rang Undang-Undang E-Dagang yang dijangka dibentang awal tahun depan (Bernama)."
+   "why": "Penggunaan TikTok Shop naik dari 53% ke 64% responden (Vodus 2026), dan app TikTok Shop sendiri keluar pada 27 Okt 2026. Pada 15 Nov 2026, Menteri KUSKOP Steven Sim lancar program TikTok Shop Live Hub x TEKUN di Bukit Mertajam dan minta platform e-dagang turunkan yuran dan komisen untuk peniaga kecil; KPDN sedang draf Rang Undang-Undang E-Dagang yang dijangka dibentang awal tahun depan (Bernama). Pada 1 Dis 2026, Menteri Kewangan II Amir Hamzah Azizan beritahu Dewan Negara KPDN sedang merangka RUU E-Dagang yang memberi tumpuan kepada akauntabiliti platform, kebolehkesanan penjual dan perlindungan pengguna, termasuk platform asing tanpa wakil tempatan, manakala pindaan Akta Cukai Pendapatan dicadang supaya penyedia platform asing berdaftar dengan LHDN dan keluarkan e-Invois (NST/Bernama); KPDN juga kata RUU itu akan sekat diskriminasi harga melalui algoritma (Lowyat.NET, 27 Nov). Tiada tarikh kuat kuasa diumumkan."
   },
   {
    "id": "lazada",
@@ -719,7 +727,7 @@
    ],
    "url": "https://www.myasnb.com.my",
    "what": "App rasmi ASNB untuk melabur dalam ASB, ASM dan dana lain dari kira-kira RM10.",
-   "why": "Setakat 14 Dis 2026, PNB belum umum dividen ASB 2026 (eCentral); tahun lepas ia diumumkan pada 19 Dis 2025 dengan 5.75 sen seunit, dan dividen biasanya dikreditkan 1 Januari. Transaksi ASB biasanya digantung beberapa hari pada hujung Disember, jadi semak notis rasmi ASNB dalam app. Mulai Dis 2026, app myASNB hanya boleh diakses pada satu peranti berdaftar: menurut eCentral, pengguna sedia ada akan diminta daftar telefon sebagai peranti utama, tetapkan PIN 6 digit baharu dan lengkapkan eKYC (MyKad dan swafoto) jika diminta, dan tukar telefon akan memutuskan peranti lama secara automatik dengan tempoh bertenang sebelum transaksi online dibenarkan; dan sejak 4 Nov akaun ASNB juga boleh dibuka melalui MAE. Pada 22 Nov 2026, ASNB lancar kempen 'Juh, Melabur Menang Mas' untuk pemegang unit Sarawak yang layak (1 Nov–31 Dis), di mana setiap RM5,000 pelaburan bersih beri satu penyertaan cabutan bertuah (RinggitPlus, 24 Nov). Semak status Syariah setiap dana di laman ASNB, dan ingat nilai pelaburan boleh turun. Menurut eCentral (memetik ASNB), had pengeluaran ASB online melalui app myASNB dinaikkan dari RM2,000 ke RM5,000 sebulan sejak 1 Mac 2026. Setakat 15 Dis 2026, PNB belum umum agihan ASB 2026; eCentral.my (14 Dis) ingatkan transaksi ASB disambung semula selepas agihan, jadi semak notis ASNB dalam app untuk tarikh tepat."
+   "why": "Setakat 14 Dis 2026, PNB belum umum dividen ASB 2026 (eCentral); tahun lepas ia diumumkan pada 19 Dis 2025 dengan 5.75 sen seunit, dan dividen biasanya dikreditkan 1 Januari. Transaksi ASB biasanya digantung beberapa hari pada hujung Disember, jadi semak notis rasmi ASNB dalam app. Mulai Dis 2026, app myASNB hanya boleh diakses pada satu peranti berdaftar: menurut eCentral, pengguna sedia ada akan diminta daftar telefon sebagai peranti utama, tetapkan PIN 6 digit baharu dan lengkapkan eKYC (MyKad dan swafoto) jika diminta, dan tukar telefon akan memutuskan peranti lama secara automatik dengan tempoh bertenang sebelum transaksi online dibenarkan; dan sejak 4 Nov akaun ASNB juga boleh dibuka melalui MAE. Pada 22 Nov 2026, ASNB lancar kempen 'Juh, Melabur Menang Mas' untuk pemegang unit Sarawak yang layak (1 Nov–31 Dis), di mana setiap RM5,000 pelaburan bersih beri satu penyertaan cabutan bertuah (RinggitPlus, 24 Nov). Semak status Syariah setiap dana di laman ASNB, dan ingat nilai pelaburan boleh turun. Menurut eCentral (memetik ASNB), had pengeluaran ASB online melalui app myASNB dinaikkan dari RM2,000 ke RM5,000 sebulan sejak 1 Mac 2026. Setakat petang 16 Dis 2026, PNB masih belum umum agihan ASB 2026; ringkasan mingguan eCentral.my (14 Dis) menyebut transaksi digital digantung hujung Disember dan disambung 1 Jan 2027 (kaunter dan ejen 4 Jan 2027), tetapi tarikh ini belum disahkan notis rasmi, jadi semak notis ASNB dalam app."
   },
   {
    "id": "thijari",
@@ -852,7 +860,7 @@
     "5 Silap Guna SARA Yang Buat Kredit Hangus",
     "SARA Kini Di Kedai Runcit Kampung: Cara Semak"
    ],
-   "prev_score": 96,
+   "prev_score": 97,
    "quiz": [
     {
      "a": 1,
@@ -985,10 +993,166 @@
    }
   },
   {
-   "id": "tng-caj-mdr-qr-2027",
+   "id": "dividen-asb-2026",
    "cat": "kewangan",
    "status": "panas",
    "score": 91,
+   "prev_score": 90,
+   "icon": "chart",
+   "app": {
+    "name": "myASNB",
+    "url": "https://www.myasnb.com.my"
+   },
+   "deadline": "Tarikh pengumuman dividen ASB 2026 belum diumumkan PNB (tahun lepas 19 Dis)",
+   "title": "Dividen ASB 2026: bila diumum & cara semak dalam myASNB",
+   "why": "Setakat petang 16 Dis 2026, PNB belum umum agihan pendapatan ASB bagi 2026; carian berita hanya menunjukkan pengumuman tahun lepas, dan halaman tarikh pengumuman dividen ASB masih antara artikel terkini di eCentral.my (anggaran penganalisis di situ tidak rasmi). Sebagai rujukan, ASB 2025 diumumkan pada 19 Dis 2025 dengan 5.75 sen seunit dan jumlah agihan rekod RM10.4 bilion (Business Today, 19 Dis 2025). Transaksi ASB biasanya digantung beberapa hari pada hujung Disember sebelum agihan dikreditkan, jadi semak notis rasmi ASNB untuk tarikh tepat. Ringkasan mingguan eCentral.my (14 Dis) pula menyebut transaksi digital ASB digantung pada hujung Disember dan disambung semula 1 Jan 2027, manakala kaunter dan ejen dibuka semula 4 Jan 2027; tarikh ini belum disahkan notis rasmi ASNB.",
+   "angle": "Video persediaan: bila dividen ASB biasanya diumum, cara kira anggaran dividen ikut baki purata bulanan, dan cara semak dalam app myASNB. Tegaskan kadar 2026 belum diumum, prestasi lepas bukan jaminan dan nilai pelaburan boleh berubah.",
+   "ideas": [
+    "Dividen ASB 2026: Bila Umum & Apa Nak Buat Sekarang",
+    "Cara Kira Dividen ASB Ikut Baki Purata Bulanan",
+    "Cara Semak Dividen ASB Dalam App myASNB",
+    "ASB 2025 Bayar RM10.4 Bilion: Tahun Ni Macam Mana?",
+    "Transaksi ASB Digantung Hujung Tahun? Ini Sebabnya"
+   ],
+   "competition": {
+    "level": "tinggi",
+    "checked": "15 Dis 2026",
+    "note": "Carian 15 Dis hanya jumpa tutorial lama 'Cara Semak Dividen ASB di MyASNB' dan klip berita tahun-tahun lepas; tiada video BM 60 hari terakhir untuk dividen 2026. Sudut kira anggaran ikut baki purata bulanan dan persediaan sebelum transaksi digantung masih kosong."
+   },
+   "seo": {
+    "keywords": [
+     "dividen asb 2026",
+     "bila dividen asb diumumkan",
+     "cara semak dividen asb",
+     "cara kira dividen asb",
+     "myasnb semak dividen"
+    ],
+    "tags": [
+     "dividen asb",
+     "asb 2026",
+     "myasnb",
+     "pnb",
+     "asnb",
+     "amanah saham bumiputera",
+     "pelaburan malaysia",
+     "kira dividen asb"
+    ],
+    "hashtags": [
+     "#dividenasb",
+     "#asb2026",
+     "#myasnb",
+     "#pelaburan",
+     "#kewanganperibadi"
+    ],
+    "thumbs": [
+     "DIVIDEN ASB BILA?",
+     "KIRA DIVIDEN KORANG",
+     "SEMAK DALAM MYASNB"
+    ]
+   },
+   "shorts": [
+    {
+     "title": "Dividen ASB 2026 Belum Umum!",
+     "hook": "Ramai dah tanya: dividen ASB 2026 berapa? Jawapannya: belum diumumkan.",
+     "beat": "Terangkan PNB belum umum setakat 16 Dis, tahun lepas diumum 19 Dis dengan 5.75 sen seunit, dan angka yang tular hanya anggaran."
+    },
+    {
+     "title": "Cara Semak Dividen ASB 30 Saat",
+     "hook": "Nak tahu dapat berapa? Buka app ni je.",
+     "beat": "Tutorial skrin pantas: log masuk myASNB, buka bahagian prestasi atau penyata, dan tunjuk di mana agihan akan keluar selepas diumum."
+    },
+    {
+     "title": "ASB 2025 Bayar RM10.4 Bilion",
+     "hook": "Tahun lepas ASB bayar rekod RM10.4 bilion. Korang dapat berapa?",
+     "beat": "Kira contoh mudah dengan 5.75 sen seunit, kemudian ingatkan kadar 2026 belum tentu sama dan nilai pelaburan boleh berubah."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Bila dividen ASB 2026 nak umum?",
+     "a": "Belum diumumkan secara rasmi; sebagai rujukan, ASB 2025 diumumkan pada 19 Dis 2025."
+    },
+    {
+     "q": "Tahun lepas ASB bagi berapa?",
+     "a": "Agihan ASB 2025 ialah 5.75 sen seunit dengan jumlah bayaran rekod RM10.4 bilion."
+    },
+    {
+     "q": "Betul ke dividen tahun ni 5.80 sen?",
+     "a": "Itu hanya anggaran penganalisis yang tidak rasmi; tunggu pengumuman PNB."
+    },
+    {
+     "q": "Macam mana nak semak dividen ASB?",
+     "a": "Selepas diumum dan dikreditkan, semak dalam app myASNB atau penyata di laman myasnb.com.my."
+    },
+    {
+     "q": "Boleh ke keluar masuk duit ASB hujung Disember?",
+     "a": "Transaksi ASB biasanya digantung beberapa hari hujung tahun, jadi semak notis rasmi ASNB untuk tarikh tepat."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Berapa sen seunit agihan ASB bagi 2025?",
+     "o": [
+      "5.25 sen",
+      "5.75 sen",
+      "6.15 sen"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Bila agihan ASB 2025 diumumkan?",
+     "o": [
+      "19 Dis 2025",
+      "1 Jan 2026",
+      "30 Nov 2025"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Berapa jumlah agihan rekod ASB bagi 2025?",
+     "o": [
+      "RM5.2 bilion",
+      "RM7.8 bilion",
+      "RM10.4 bilion"
+     ],
+     "a": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "eCentral.my – Tarikh pengumuman dividen ASB 2026",
+     "url": "https://ecentral.my/tarikh-pengumuman-dividen-asb/"
+    },
+    {
+     "name": "Business Today (19 Dis 2025)",
+     "url": "https://www.businesstoday.com.my/2025/12/19/pnb-declares-5-75-asb-dividend-for-2025-payout-hits-record-rm10-4-billion/"
+    },
+    {
+     "name": "The Star (19 Dis 2025)",
+     "url": "https://www.thestar.com.my/business/business-news/2025/12/19/amanah-saham-nasional-declares-575-senunit-dividend-for-asb-fund"
+    },
+    {
+     "name": "eCentral.my: Senarai bantuan kerajaan/pengumuman minggu ini (14 Dis 2026)",
+     "url": "https://ecentral.my/senarai-bantuan-kerajaan-pengumuman-minggu-ini-14-dis-2026/"
+    }
+   ],
+   "script": {
+    "hook": "Minggu ni ramai tunggu satu pengumuman: dividen ASB 2026. Tahun lepas ia keluar 19 Disember, jadi jom bersedia dari sekarang supaya korang tak terkejut.",
+    "points": [
+     "Setakat 16 Disember, PNB belum umum kadar ASB 2026, jadi angka yang tular di media sosial hanyalah anggaran tidak rasmi.",
+     "Sebagai rujukan, ASB 2025 bagi 5.75 sen seunit dengan jumlah agihan rekod RM10.4 bilion, diumumkan pada 19 Disember 2025.",
+     "Dividen ASB dikira ikut baki purata bulanan, jadi duit yang masuk lewat dalam tahun dapat bahagian lebih kecil.",
+     "Transaksi ASB biasanya digantung beberapa hari hujung Disember sebelum agihan dikreditkan, jadi rancang pengeluaran lebih awal dan semak notis ASNB.",
+     "Selepas diumum, semak agihan dalam app myASNB; ingat prestasi lepas bukan jaminan dan nilai pelaburan boleh berubah."
+    ],
+    "cta": "Share video ni dengan kawan yang ada ASB, dan subscribe supaya korang dapat update sebaik sahaja PNB umum dividen!"
+   }
+  },
+  {
+   "id": "tng-caj-mdr-qr-2027",
+   "cat": "kewangan",
+   "status": "panas",
+   "score": 90,
    "icon": "card",
    "app": {
     "name": "TNG eWallet",
@@ -1147,7 +1311,7 @@
      "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/peniaga-tng-ewallet-akan-dicaj-50-sen-bagi-setiap-rm100-mulai-2027.html"
     }
    ],
-   "prev_score": 92,
+   "prev_score": 91,
    "script": {
     "hook": "Mulai 1 Januari ni, setiap kali korang scan QR TNG eWallet kat kedai, peniaga akan kena caj 0.5%. Persoalannya: korang sebagai pembeli kena bayar lebih ke? Jom aku terangkan dalam 3 minit.",
     "points": [
@@ -1161,166 +1325,10 @@
    }
   },
   {
-   "id": "dividen-asb-2026",
-   "cat": "kewangan",
-   "status": "panas",
-   "score": 90,
-   "prev_score": 88,
-   "icon": "chart",
-   "app": {
-    "name": "myASNB",
-    "url": "https://www.myasnb.com.my"
-   },
-   "deadline": "Tarikh pengumuman dividen ASB 2026 belum diumumkan PNB (tahun lepas 19 Dis)",
-   "title": "Dividen ASB 2026: bila diumum & cara semak dalam myASNB",
-   "why": "Setakat pagi 16 Dis 2026, PNB belum umum agihan pendapatan ASB bagi 2026; carian berita hanya menunjukkan pengumuman tahun lepas, dan halaman tarikh pengumuman dividen ASB masih antara artikel terkini di eCentral.my (anggaran penganalisis di situ tidak rasmi). Sebagai rujukan, ASB 2025 diumumkan pada 19 Dis 2025 dengan 5.75 sen seunit dan jumlah agihan rekod RM10.4 bilion (Business Today, 19 Dis 2025). Transaksi ASB biasanya digantung beberapa hari pada hujung Disember sebelum agihan dikreditkan, jadi semak notis rasmi ASNB untuk tarikh tepat.",
-   "angle": "Video persediaan: bila dividen ASB biasanya diumum, cara kira anggaran dividen ikut baki purata bulanan, dan cara semak dalam app myASNB. Tegaskan kadar 2026 belum diumum, prestasi lepas bukan jaminan dan nilai pelaburan boleh berubah.",
-   "ideas": [
-    "Dividen ASB 2026: Bila Umum & Apa Nak Buat Sekarang",
-    "Cara Kira Dividen ASB Ikut Baki Purata Bulanan",
-    "Cara Semak Dividen ASB Dalam App myASNB",
-    "ASB 2025 Bayar RM10.4 Bilion: Tahun Ni Macam Mana?",
-    "Transaksi ASB Digantung Hujung Tahun? Ini Sebabnya"
-   ],
-   "competition": {
-    "level": "tinggi",
-    "checked": "15 Dis 2026",
-    "note": "Carian 15 Dis hanya jumpa tutorial lama 'Cara Semak Dividen ASB di MyASNB' dan klip berita tahun-tahun lepas; tiada video BM 60 hari terakhir untuk dividen 2026. Sudut kira anggaran ikut baki purata bulanan dan persediaan sebelum transaksi digantung masih kosong."
-   },
-   "seo": {
-    "keywords": [
-     "dividen asb 2026",
-     "bila dividen asb diumumkan",
-     "cara semak dividen asb",
-     "cara kira dividen asb",
-     "myasnb semak dividen"
-    ],
-    "tags": [
-     "dividen asb",
-     "asb 2026",
-     "myasnb",
-     "pnb",
-     "asnb",
-     "amanah saham bumiputera",
-     "pelaburan malaysia",
-     "kira dividen asb"
-    ],
-    "hashtags": [
-     "#dividenasb",
-     "#asb2026",
-     "#myasnb",
-     "#pelaburan",
-     "#kewanganperibadi"
-    ],
-    "thumbs": [
-     "DIVIDEN ASB BILA?",
-     "KIRA DIVIDEN KORANG",
-     "SEMAK DALAM MYASNB"
-    ]
-   },
-   "shorts": [
-    {
-     "title": "Dividen ASB 2026 Belum Umum!",
-     "hook": "Ramai dah tanya: dividen ASB 2026 berapa? Jawapannya: belum diumumkan.",
-     "beat": "Terangkan PNB belum umum setakat 16 Dis, tahun lepas diumum 19 Dis dengan 5.75 sen seunit, dan angka yang tular hanya anggaran."
-    },
-    {
-     "title": "Cara Semak Dividen ASB 30 Saat",
-     "hook": "Nak tahu dapat berapa? Buka app ni je.",
-     "beat": "Tutorial skrin pantas: log masuk myASNB, buka bahagian prestasi atau penyata, dan tunjuk di mana agihan akan keluar selepas diumum."
-    },
-    {
-     "title": "ASB 2025 Bayar RM10.4 Bilion",
-     "hook": "Tahun lepas ASB bayar rekod RM10.4 bilion. Korang dapat berapa?",
-     "beat": "Kira contoh mudah dengan 5.75 sen seunit, kemudian ingatkan kadar 2026 belum tentu sama dan nilai pelaburan boleh berubah."
-    }
-   ],
-   "faq": [
-    {
-     "q": "Bila dividen ASB 2026 nak umum?",
-     "a": "Belum diumumkan secara rasmi; sebagai rujukan, ASB 2025 diumumkan pada 19 Dis 2025."
-    },
-    {
-     "q": "Tahun lepas ASB bagi berapa?",
-     "a": "Agihan ASB 2025 ialah 5.75 sen seunit dengan jumlah bayaran rekod RM10.4 bilion."
-    },
-    {
-     "q": "Betul ke dividen tahun ni 5.80 sen?",
-     "a": "Itu hanya anggaran penganalisis yang tidak rasmi; tunggu pengumuman PNB."
-    },
-    {
-     "q": "Macam mana nak semak dividen ASB?",
-     "a": "Selepas diumum dan dikreditkan, semak dalam app myASNB atau penyata di laman myasnb.com.my."
-    },
-    {
-     "q": "Boleh ke keluar masuk duit ASB hujung Disember?",
-     "a": "Transaksi ASB biasanya digantung beberapa hari hujung tahun, jadi semak notis rasmi ASNB untuk tarikh tepat."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Berapa sen seunit agihan ASB bagi 2025?",
-     "o": [
-      "5.25 sen",
-      "5.75 sen",
-      "6.15 sen"
-     ],
-     "a": 1
-    },
-    {
-     "q": "Bila agihan ASB 2025 diumumkan?",
-     "o": [
-      "19 Dis 2025",
-      "1 Jan 2026",
-      "30 Nov 2025"
-     ],
-     "a": 0
-    },
-    {
-     "q": "Berapa jumlah agihan rekod ASB bagi 2025?",
-     "o": [
-      "RM5.2 bilion",
-      "RM7.8 bilion",
-      "RM10.4 bilion"
-     ],
-     "a": 2
-    }
-   ],
-   "sources": [
-    {
-     "name": "eCentral.my – Tarikh pengumuman dividen ASB 2026",
-     "url": "https://ecentral.my/tarikh-pengumuman-dividen-asb/"
-    },
-    {
-     "name": "Business Today (19 Dis 2025)",
-     "url": "https://www.businesstoday.com.my/2025/12/19/pnb-declares-5-75-asb-dividend-for-2025-payout-hits-record-rm10-4-billion/"
-    },
-    {
-     "name": "The Star (19 Dis 2025)",
-     "url": "https://www.thestar.com.my/business/business-news/2025/12/19/amanah-saham-nasional-declares-575-senunit-dividend-for-asb-fund"
-    },
-    {
-     "name": "eCentral.my: Senarai bantuan kerajaan/pengumuman minggu ini (14 Dis 2026)",
-     "url": "https://ecentral.my/senarai-bantuan-kerajaan-pengumuman-minggu-ini-14-dis-2026/"
-    }
-   ],
-   "script": {
-    "hook": "Minggu ni ramai tunggu satu pengumuman: dividen ASB 2026. Tahun lepas ia keluar 19 Disember, jadi jom bersedia dari sekarang supaya korang tak terkejut.",
-    "points": [
-     "Setakat 16 Disember, PNB belum umum kadar ASB 2026, jadi angka yang tular di media sosial hanyalah anggaran tidak rasmi.",
-     "Sebagai rujukan, ASB 2025 bagi 5.75 sen seunit dengan jumlah agihan rekod RM10.4 bilion, diumumkan pada 19 Disember 2025.",
-     "Dividen ASB dikira ikut baki purata bulanan, jadi duit yang masuk lewat dalam tahun dapat bahagian lebih kecil.",
-     "Transaksi ASB biasanya digantung beberapa hari hujung Disember sebelum agihan dikreditkan, jadi rancang pengeluaran lebih awal dan semak notis ASNB.",
-     "Selepas diumum, semak agihan dalam app myASNB; ingat prestasi lepas bukan jaminan dan nilai pelaburan boleh berubah."
-    ],
-    "cta": "Share video ni dengan kawan yang ada ASB, dan subscribe supaya korang dapat update sebaik sahaja PNB umum dividen!"
-   }
-  },
-  {
    "id": "ecrl-tiket-online",
    "cat": "tutorial",
    "status": "panas",
-   "score": 89,
+   "score": 88,
    "icon": "map",
    "app": {
     "name": "Laman rasmi ECRL",
@@ -1511,14 +1519,147 @@
      "url": "https://ecentral.my/senarai-bantuan-kerajaan-pengumuman-minggu-ini-7-dis-2026/"
     }
    ],
-   "prev_score": 91
+   "prev_score": 89
+  },
+  {
+   "id": "diskaun-tol-krismas-cny-2027",
+   "cat": "kewangan",
+   "status": "panas",
+   "score": 87,
+   "prev_score": null,
+   "icon": "map",
+   "deadline": "Krismas 23–24 Dis 2026; Tahun Baharu Cina 4–5 Feb 2027",
+   "title": "Diskaun tol 50% Krismas (23–24 Dis) & Tahun Baharu Cina (4–5 Feb)",
+   "why": "Pada 16 Dis 2026, Kerajaan MADANI bersetuju meneruskan diskaun tol 50% sempena Krismas pada 23–24 Disember 2026 dan Tahun Baharu Cina pada 4–5 Februari 2027, dijangka memanfaatkan sekitar 6.6 juta kenderaan dengan kos pampasan kepada syarikat konsesi kira-kira RM38.6 juta (MKN, infografik Kementerian Kerja Raya). Menurut eCentral.my, diskaun diberi untuk kenderaan persendirian Kelas 1 (serta Kelas 2 di Jambatan Pulau Pinang) dari 12 tengah malam hingga 11.59 malam, kecuali di Plaza Tol Bangunan Sultan Iskandar dan Tanjung Kupang, dengan anggaran 3.4 juta kenderaan (RM20.13 juta) untuk Krismas dan 3.2 juta kenderaan (RM18.47 juta) untuk Tahun Baharu Cina; diskaun automatik tanpa pendaftaran. Sahkan senarai plaza yang dikecualikan dengan kenyataan rasmi KKR sebelum buat video.",
+   "angle": "Video pantas 'tarikh & syarat diskaun tol 50%' plus tips rancang balik kampung: semak baki Touch 'n Go/RFID, elak waktu puncak dan semak plaza yang dikecualikan. Jangan reka kadar tol; tunjuk cara semak sendiri.",
+   "ideas": [
+    "Diskaun Tol 50% 23–24 Dis: Plaza Mana Tak Dapat?",
+    "Balik Kampung TBC 2027: Tarikh Tol Separuh Harga",
+    "Diskaun Tol 50%: Kena Daftar Ke? Ni Jawapannya",
+    "Kelas 1 Je Ke? Syarat Diskaun Tol Krismas 2026",
+    "Tips Jimat Tol & Minyak Cuti Hujung Tahun"
+   ],
+   "competition": {
+    "level": "tinggi",
+    "note": "Carian YouTube hanya jumpa video BM tentang diskaun tol TBC dan Mac 2026 yang lebih lama dari 60 hari; belum ada video untuk diskaun Krismas 2026/TBC 2027 yang baru diumumkan hari ini.",
+    "checked": "16 Dis 2026"
+   },
+   "seo": {
+    "keywords": [
+     "diskaun tol 50 krismas 2026",
+     "diskaun tol tahun baru cina 2027",
+     "tarikh diskaun tol disember 2026",
+     "plaza tol tidak dapat diskaun",
+     "tol separuh harga 23 24 disember"
+    ],
+    "tags": [
+     "diskaun tol",
+     "tol 50 peratus",
+     "krismas 2026",
+     "tahun baru cina 2027",
+     "balik kampung",
+     "lebuhraya",
+     "touch n go",
+     "jimat duit"
+    ],
+    "hashtags": [
+     "#DiskaunTol",
+     "#Tol50Peratus",
+     "#Krismas2026",
+     "#TBC2027",
+     "#JimatDuit"
+    ],
+    "thumbs": [
+     "TOL SEPARUH HARGA!",
+     "23–24 DIS SAHAJA",
+     "PLAZA MANA TAK DAPAT?"
+    ]
+   },
+   "shorts": [
+    {
+     "title": "Tol 50% Krismas: Tarikh Tepat",
+     "hook": "Tol separuh harga dua hari je, jangan silap tarikh!",
+     "beat": "Tunjuk kalendar: 23–24 Dis 2026 untuk Krismas dan 4–5 Feb 2027 untuk Tahun Baharu Cina, sepanjang hari dari 12 tengah malam hingga 11.59 malam menurut eCentral.my."
+    },
+    {
+     "title": "Plaza Tol Yang Tak Dapat Diskaun",
+     "hook": "Lalu Johor Bahru? Diskaun ni mungkin tak kena kat korang.",
+     "beat": "Terangkan menurut eCentral.my Plaza Tol Bangunan Sultan Iskandar dan Tanjung Kupang dikecualikan, dan ingatkan penonton semak kenyataan rasmi KKR."
+    },
+    {
+     "title": "Kena Daftar Ke Untuk Diskaun Tol?",
+     "hook": "Ramai tanya kena daftar ke tak. Jawapannya mudah je.",
+     "beat": "Tak perlu daftar, diskaun automatik untuk kenderaan persendirian Kelas 1; tunjuk cara semak baki Touch 'n Go atau RFID dalam app sebelum bertolak."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Bila diskaun tol 50% Krismas?",
+     "a": "Pada 23 dan 24 Disember 2026, dan untuk Tahun Baharu Cina pada 4 dan 5 Februari 2027 (MKN, 16 Dis)."
+    },
+    {
+     "q": "Kena daftar ke untuk dapat diskaun?",
+     "a": "Tidak, menurut eCentral.my diskaun diberi secara automatik tanpa pendaftaran."
+    },
+    {
+     "q": "Kenderaan apa yang layak?",
+     "a": "Menurut eCentral.my, kenderaan persendirian Kelas 1 serta Kelas 2 di Jambatan Pulau Pinang; sahkan dengan kenyataan rasmi KKR."
+    },
+    {
+     "q": "Ada plaza tol yang tak dapat diskaun?",
+     "a": "Menurut eCentral.my, Plaza Tol Bangunan Sultan Iskandar dan Tanjung Kupang di Johor dikecualikan."
+    },
+    {
+     "q": "Berapa kos kerajaan untuk diskaun ni?",
+     "a": "Kira-kira RM38.6 juta pampasan kepada syarikat konsesi untuk sekitar 6.6 juta kenderaan (MKN)."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Bila diskaun tol 50% sempena Krismas 2026?",
+     "o": [
+      "24–25 Dis",
+      "23–24 Dis",
+      "25–26 Dis"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Berapa anggaran kenderaan yang untung (Krismas + TBC)?",
+     "o": [
+      "6.6 juta",
+      "3.2 juta",
+      "10 juta"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Perlu daftar untuk dapat diskaun tol ini?",
+     "o": [
+      "Ya, dalam app MyGOV",
+      "Ya, di kaunter tol",
+      "Tidak, automatik"
+     ],
+     "a": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "MKN (16 Dis 2026): Diskaun tol 50 peratus sempena Krismas 2026 dan Tahun Baharu Cina 2027",
+     "url": "https://www.mkn.gov.my/web/ms/2026/12/16/diskaun-tol-50-peratus-sempena-krismas-2026-dan-tahun-baharu-cina-2027/"
+    },
+    {
+     "name": "eCentral.my: Diskaun tol 50% Hari Krismas 2026 & Tahun Baru Cina 2027",
+     "url": "https://ecentral.my/diskaun-tol-krismas-tahun-baru-cina/"
+    }
+   ]
   },
   {
    "id": "sara-pasar-tani-2027",
    "cat": "kewangan",
    "status": "naik",
-   "score": 83,
-   "prev_score": 85,
+   "score": 82,
+   "prev_score": 83,
    "icon": "cart",
    "app": {
     "name": "Portal SARA / app MyKasih",
@@ -1654,8 +1795,8 @@
    "id": "str-sara-2027-kadar",
    "cat": "kewangan",
    "status": "naik",
-   "score": 81,
-   "prev_score": 82,
+   "score": 82,
+   "prev_score": 81,
    "icon": "aid",
    "app": {
     "name": "Portal STR (HASiL)",
@@ -1847,7 +1988,7 @@
     "Beli Phone & Laptop, Boleh Kurangkan PCB?",
     "Dapat E-mel CP500? Ini Penjelasan LHDN"
    ],
-   "prev_score": 80,
+   "prev_score": 81,
    "quiz": [
     {
      "a": 1,
@@ -1877,7 +2018,7 @@
      "q": "Borang untuk pekerja yang tukar kerja pertengahan tahun ialah…"
     }
    ],
-   "score": 81,
+   "score": 82,
    "seo": {
     "hashtags": [
      "#PCB",
@@ -1956,8 +2097,8 @@
    "id": "prs-jimat-cukai-31-dis",
    "cat": "kewangan",
    "status": "naik",
-   "score": 80,
-   "prev_score": 79,
+   "score": 81,
+   "prev_score": 80,
    "icon": "tax",
    "deadline": "Caruman PRS untuk YA2026 sebelum 31 Dis 2026 (penyedia mungkin tutup lebih awal)",
    "title": "Carum PRS sebelum 31 Dis: jimat cukai sampai RM750?",
@@ -2277,7 +2418,7 @@
     "Dah Terklik Link Scam? Buat 4 Benda Ni Segera",
     "Petani Rugi RM698,000: Taktik 'Audit Bank Negara'"
    ],
-   "prev_score": 80,
+   "prev_score": 78,
    "quiz": [
     {
      "a": 0,
@@ -2307,7 +2448,7 @@
      "a": 2
     }
    ],
-   "score": 78,
+   "score": 79,
    "seo": {
     "hashtags": [
      "#scammalaysia",
@@ -2357,6 +2498,10 @@
     }
    ],
    "sources": [
+    {
+     "name": "Bernama (12 Dis 2026): Warga emas rugi RM860,000 kepada sindiket 'polis China'",
+     "url": "https://bernama.com/en/news.php?id=2647246"
+    },
     {
      "name": "The Star (13 Dis 2026): Scammers dupe farmer of RM698,000 in new tactic",
      "url": "https://www.thestar.com.my/news/nation/2026/12/13/scammers-dupe-farmer-of-rm698000-in-new-tactic"
@@ -2456,14 +2601,14 @@
    ],
    "status": "naik",
    "title": "Amaran scam: petani rugi RM698,000 kena tipu 'pegawai bank & polis'",
-   "why": "Pada 13 Dis 2026, The Star lapor seorang petani berusia 57 tahun di Grisek, Tangkak, Johor rugi RM698,000 (RM600,000 tunai yang ditinggalkan di bawah pokok berhampiran sekolah dan RM98,000 dipindah ke akaun keldai) selepas ditipu pemanggil yang menyamar pegawai bank dan polis dari 17 Nov hingga 10 Dis, dengan alasan dia terlibat kes pengubahan wang haram dan wang itu untuk 'audit Bank Negara'; kes disiasat di bawah Seksyen 420 Kanun Keseksaan. Timbalan Menteri Komunikasi Teo Nie Ching pada 4 Dis 2026 berkata kerugian scam dalam talian tahun ini mencecah RM1.7 bilion daripada 61,876 kes setakat November, dengan skim pelaburan palsu paling teruk (lebih RM672 juta); permintaan turun kandungan scam naik dua kali ganda kepada 208,658 (setakat 15 Nov) dan TikTok (103,149) kini mengatasi Facebook (85,203) sebagai platform utama scammer (Malay Mail). Laporan 'State of Scams in Malaysia 2026' (GASA) pula dapati 53% mangsa rugi lebih sekali (purata 2.3 kali), manakala KDN beritahu Dewan Rakyat pada 25 Nov rakyat rugi RM7.33 bilion akibat scam dalam talian sejak 2023 (192,869 kes). Taktik semasa termasuk SMS 'saman PDRM' RM150 ke laman MyBayar palsu (MyCERT), app palsu 'BNM Mobile Security' yang curi data kad melalui NFC, dan 'polis' palsu yang suruh mangsa tinggalkan kad ATM sehingga dua mangsa rugi lebih RM1.18 juta (Bernama, 17 Nov). Pada 3 Dis, Menteri Luar Mohamad Hasan beritahu Dewan Rakyat 1,798 rakyat Malaysia mangsa sindiket scam kerja luar negara telah diselamatkan, dan nasihatkan keluarga jangan bayar pihak yang minta RM10,000 atau RM20,000 kononnya untuk bebaskan ahli keluarga (Malay Mail). Laporan GASA yang sama (Bernama, 26 Nov) dapati separuh mangsa yang rugi tidak membuat laporan, tetapi 28% daripada yang melapor berjaya dapat balik sebahagian atau semua wang, jadi lapor segera ke 997 masih penting. Ketika tiket ECRL laris, ECRL sendiri beri amaran tentang penipu yang menyamar wakilnya melalui e-mel, mesej dan panggilan untuk minta butiran bank atau OTP (NST, 6 Dis)."
+   "why": "Pada 13 Dis 2026, The Star lapor seorang petani berusia 57 tahun di Grisek, Tangkak, Johor rugi RM698,000 (RM600,000 tunai yang ditinggalkan di bawah pokok berhampiran sekolah dan RM98,000 dipindah ke akaun keldai) selepas ditipu pemanggil yang menyamar pegawai bank dan polis dari 17 Nov hingga 10 Dis, dengan alasan dia terlibat kes pengubahan wang haram dan wang itu untuk 'audit Bank Negara'; kes disiasat di bawah Seksyen 420 Kanun Keseksaan. Timbalan Menteri Komunikasi Teo Nie Ching pada 4 Dis 2026 berkata kerugian scam dalam talian tahun ini mencecah RM1.7 bilion daripada 61,876 kes setakat November, dengan skim pelaburan palsu paling teruk (lebih RM672 juta); permintaan turun kandungan scam naik dua kali ganda kepada 208,658 (setakat 15 Nov) dan TikTok (103,149) kini mengatasi Facebook (85,203) sebagai platform utama scammer (Malay Mail). Laporan 'State of Scams in Malaysia 2026' (GASA) pula dapati 53% mangsa rugi lebih sekali (purata 2.3 kali), manakala KDN beritahu Dewan Rakyat pada 25 Nov rakyat rugi RM7.33 bilion akibat scam dalam talian sejak 2023 (192,869 kes). Taktik semasa termasuk SMS 'saman PDRM' RM150 ke laman MyBayar palsu (MyCERT), app palsu 'BNM Mobile Security' yang curi data kad melalui NFC, dan 'polis' palsu yang suruh mangsa tinggalkan kad ATM sehingga dua mangsa rugi lebih RM1.18 juta (Bernama, 17 Nov). Pada 3 Dis, Menteri Luar Mohamad Hasan beritahu Dewan Rakyat 1,798 rakyat Malaysia mangsa sindiket scam kerja luar negara telah diselamatkan, dan nasihatkan keluarga jangan bayar pihak yang minta RM10,000 atau RM20,000 kononnya untuk bebaskan ahli keluarga (Malay Mail). Laporan GASA yang sama (Bernama, 26 Nov) dapati separuh mangsa yang rugi tidak membuat laporan, tetapi 28% daripada yang melapor berjaya dapat balik sebahagian atau semua wang, jadi lapor segera ke 997 masih penting. Ketika tiket ECRL laris, ECRL sendiri beri amaran tentang penipu yang menyamar wakilnya melalui e-mel, mesej dan panggilan untuk minta butiran bank atau OTP (NST, 6 Dis). Di Taiping, Bernama (12 Dis) lapor seorang suri rumah berusia 78 tahun rugi RM860,000 selepas sindiket menyamar polis China menuduhnya terlibat pengubahan wang haram, lalu dia buat 12 pengeluaran tunai dari tiga akaun bank antara 23 Okt dan 24 Nov dan serahkan wang kepada dua individu; polis ingatkan pihak berkuasa tidak akan minta wang tunai atau pindahan atas alasan siasatan."
   },
   {
    "id": "bank-amaran-ai-agent",
    "cat": "tutorial",
    "status": "naik",
-   "score": 75,
-   "prev_score": 77,
+   "score": 73,
+   "prev_score": 75,
    "icon": "shield",
    "title": "Bank amaran: jangan bagi AI log masuk akaun bank korang",
    "why": "Pada 11 Dis 2026, Persatuan Bank-Bank Malaysia (ABM) dan AIBIM keluarkan nasihat bersama supaya pengguna tidak beri butiran log masuk perbankan online kepada app AI, chatbot atau sambungan pelayar, kerana membenarkan ejen AI log masuk atau bertindak bagi pihak pengguna boleh membawa kepada akses dan transaksi tanpa kebenaran, terutama menjelang musim belanja hujung tahun (Malay Mail, 11 Dis). Bank juga tegaskan mereka tidak akan minta kata laluan, PIN atau OTP melalui telefon, e-mel atau aplikasi mesej, dan transaksi mencurigakan perlu dilapor segera kepada bank atau NSRC 997. Menurut KDN di Dewan Rakyat (25 Nov), 56,802 kes penipuan dalam talian dengan kerugian RM1.56 bilion direkodkan dalam 10 bulan pertama 2026.",
@@ -2602,8 +2747,8 @@
    "id": "jualan-1212-baucar-bank",
    "cat": "kewangan",
    "status": "naik",
-   "score": 74,
-   "prev_score": 76,
+   "score": 72,
+   "prev_score": 74,
    "icon": "cart",
    "app": {
     "name": "ShopeePay",
@@ -2744,142 +2889,6 @@
    ]
   },
   {
-   "id": "simpanan-6-peratus-boost-m2u",
-   "cat": "kewangan",
-   "status": "naik",
-   "score": 71,
-   "prev_score": 74,
-   "icon": "chart",
-   "app": {
-    "name": "Boost Bank / MAE (M2U Savers)"
-   },
-   "deadline": "TimeJar 6% Boost Bank dibuka 7 Dis 2026–28 Feb 2027 atau sehingga had kempen RM200 juta penuh",
-   "title": "Simpanan '6%' Boost Bank & M2U Savers: berbaloi atau banyak syarat?",
-   "why": "Pada 9 Dis 2026, RinggitPlus lapor dua tawaran simpanan '6%' serentak. Boost Bank buka TimeJar 6% dari 7 Dis 2026 hingga 28 Feb 2027 untuk duit baharu minimum RM5,000 selama 90 hari (2.50% faedah asas + 3.50% bonus sekali, dikreditkan hari ke-91), satu TimeJar setiap pelanggan dan had kempen RM200 juta; contohnya RM10,000 dapat kira-kira RM147.94 sebelum cukai, tetapi tutup awal hilang bonus. Maybank pula (kenyataan 8 Dis) tawarkan M2U Savers/Savers-i sehingga 6.00% setahun, tetapi kadar itu hanya untuk pelanggan Maybank Wealth Premier yang lengkapkan semua misi pada tier baki tertinggi; pelanggan biasa perlu deposit sekurang-kurangnya RM1,500 sebulan melalui gaji atau DuitNow dari bank lain untuk bonus berperingkat 0.20%–4.50%, dan contoh baki RM10,000 hanya dapat kira-kira RM20–RM110 setahun. Kedua-duanya deposit bank yang dilindungi PIDM sehingga RM250,000 setiap pendeposit.",
-   "angle": "Video 'kira betul-betul': bandingkan ringgit sebenar yang dapat dari RM5,000 dan RM10,000 dalam TimeJar 90 hari vs M2U Savers ikut tier, dan terangkan syarat yang buat kadar 6% sukar dicapai. Ingatkan kadar promosi boleh berubah, simpan dana kecemasan di tempat mudah keluar, dan baca terma penuh bank.",
-   "ideas": [
-    "Simpanan 6% Boost Bank: Kira Untung Sebenar",
-    "M2U Savers 6%: Siapa Je Yang Betul-Betul Layak?",
-    "TimeJar vs M2U Savers: Mana Lebih Untung?",
-    "Ada RM5,000? Ini Cara Dapat Faedah Lebih",
-    "Kadar 6% Tapi 90 Hari Je? Faham Dulu"
-   ],
-   "competition": {
-    "level": "tinggi",
-    "note": "Carian 13 Dis jumpa Short Bahasa Inggeris '6% savings, what's the catch' dan video rasmi M2U Savers serta Boost; tiada ulasan BM 60 hari terakhir. Sudut kira untung sebenar RM5,000–RM10,000 dalam BM masih kosong.",
-    "checked": "13 Dis 2026"
-   },
-   "seo": {
-    "keywords": [
-     "boost bank timejar 6%",
-     "m2u savers 6 peratus",
-     "akaun simpanan faedah tinggi 2026",
-     "simpanan terbaik disember 2026",
-     "bank digital faedah tinggi"
-    ],
-    "tags": [
-     "boost bank",
-     "timejar",
-     "m2u savers",
-     "maybank",
-     "simpanan",
-     "faedah tinggi",
-     "bank digital",
-     "tips kewangan"
-    ],
-    "hashtags": [
-     "#BoostBank",
-     "#M2USavers",
-     "#Simpanan",
-     "#TipsKewangan",
-     "#ImranWafi"
-    ],
-    "thumbs": [
-     "6% BETUL KE?",
-     "KIRA UNTUNG SEBENAR",
-     "JANGAN TERTIPU KADAR"
-    ]
-   },
-   "shorts": [
-    {
-     "title": "RM10,000 Dalam TimeJar 6%, Dapat Berapa?",
-     "hook": "6% setahun bunyi besar, tapi duit korang duduk 90 hari je.",
-     "beat": "Kira atas skrin: RM5,000 dapat kira-kira RM73.97 dan RM10,000 kira-kira RM147.94 selepas 90 hari sebelum cukai (RinggitPlus). Tutup awal, bonus 3.50% hilang."
-    },
-    {
-     "title": "Mitos: M2U Savers Terus Dapat 6%",
-     "hook": "Ramai ingat buka M2U Savers terus dapat 6%. Salah.",
-     "beat": "Fakta: 6% hanya untuk Wealth Premier yang lengkap semua misi; pelanggan biasa perlu deposit RM1,500 sebulan melalui gaji atau DuitNow dan dapat bonus berperingkat 0.20%–4.50%."
-    },
-    {
-     "title": "3 Syarat TimeJar Yang Ramai Terlepas",
-     "hook": "Sebelum masukkan RM5,000, baca 3 syarat ni dulu.",
-     "beat": "Hanya duit baharu melebihi baki akhir 6 Dis dikira, satu TimeJar setiap orang tanpa tambah atau keluar separa, dan had kempen RM200 juta mungkin penuh tanpa notis."
-    }
-   ],
-   "faq": [
-    {
-     "q": "TimeJar 6% Boost Bank tu betul ke dapat 6%?",
-     "a": "Ia kadar setahun gabungan 2.50% faedah dan 3.50% bonus sekali untuk tempoh 90 hari sahaja, jadi RM10,000 dapat kira-kira RM147.94 sebelum cukai."
-    },
-    {
-     "q": "Berapa minimum nak masuk TimeJar?",
-     "a": "Minimum RM5,000 duit baharu yang melebihi baki gabungan akaun Boost Bank korang pada hujung 6 Dis 2026."
-    },
-    {
-     "q": "Bila tarikh akhir TimeJar 6%?",
-     "a": "Kempen dibuka 7 Dis 2026 hingga 28 Feb 2027, atau lebih awal jika had deposit RM200 juta penuh."
-    },
-    {
-     "q": "M2U Savers boleh dapat 6% untuk semua orang ke?",
-     "a": "Tidak, 6% hanya untuk pelanggan Maybank Wealth Premier yang lengkapkan semua misi pada tier baki tertinggi."
-    },
-    {
-     "q": "Duit dalam akaun ni selamat ke?",
-     "a": "Kedua-duanya deposit bank yang dilindungi PIDM sehingga RM250,000 setiap pendeposit, tertakluk terma PIDM."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Berapa lama tempoh TimeJar 6% Boost Bank?",
-     "o": [
-      "30 hari",
-      "90 hari",
-      "12 bulan"
-     ],
-     "a": 1
-    },
-    {
-     "q": "Deposit minimum TimeJar 6%?",
-     "o": [
-      "RM5,000",
-      "RM500",
-      "RM50,000"
-     ],
-     "a": 0
-    },
-    {
-     "q": "Deposit bulanan minimum misi wajib M2U Savers untuk pelanggan Maybank biasa?",
-     "o": [
-      "RM500",
-      "RM5,000",
-      "RM1,500"
-     ],
-     "a": 2
-    }
-   ],
-   "sources": [
-    {
-     "name": "RinggitPlus (9 Dis 2026): TimeJar Boost Bank 6%",
-     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/timejar-boost-bank-kini-beri-6-untuk-simpanan-rm5000-ke-atas.html"
-    },
-    {
-     "name": "RinggitPlus (9 Dis 2026): M2U Savers sehingga 6%",
-     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/bonus-m2u-savers-kini-sehingga-6-setahun-mula-dengan-deposit-rm1500-sebulan.html"
-    }
-   ]
-  },
-  {
    "angle": "Tutorial perbandingan praktikal: pilihan bayar di luar negara (kad multi-mata wang, e-wallet, DuitNow QR app bank) dan cara semak kadar tukaran serta caj sebelum bayar. Ingatkan jangan simpan semua duit dalam satu e-wallet dan semak syarat kempen sebelum sertai.",
    "app": {
     "name": "Wise / Merchantrade Money / app bank (DuitNow QR)"
@@ -2922,7 +2931,7 @@
     "Kad Travel Baharu: iFAST vs Wise vs YouTrip",
     "Tempah Grab Luar Negara Guna TNG: Tutorial"
    ],
-   "prev_score": 72,
+   "prev_score": 73,
    "quiz": [
     {
      "a": 1,
@@ -2952,7 +2961,7 @@
      "q": "TNG eWallet kini boleh tempah e-hailing di berapa negara?"
     }
    ],
-   "score": 73,
+   "score": 72,
    "seo": {
     "hashtags": [
      "#tipscuti",
@@ -3085,7 +3094,7 @@
    },
    "faq": [
     {
-     "a": "Pada 8.33 malam 4 Dis, harga jual MKS di hargaemas.com.my ialah RM510.74 segram (beli balik RM504.05), tanpa upah dan premium kedai; semak harga kedai sebelum beli.",
+     "a": "Menurut eCentral.my pada 5.59 petang 15 Dis, emas 999 sekitar RM497.23 segram dan 916 sekitar RM455.92 segram, belum termasuk upah dan premium kedai; semak harga kedai sebelum beli.",
      "q": "Harga emas sekarang berapa segram?"
     },
     {
@@ -3114,7 +3123,7 @@
     "Harga Beli vs Jual Balik Emas: Jangan Tertipu",
     "Akaun Emas Bank vs Emas Fizikal: Mana Sesuai?"
    ],
-   "prev_score": 73,
+   "prev_score": 70,
    "quiz": [
     {
      "a": 2,
@@ -3144,7 +3153,7 @@
      "q": "Saiz bar emas yang popular dalam kalangan pembeli muda?"
     }
    ],
-   "score": 70,
+   "score": 71,
    "seo": {
     "hashtags": [
      "#HargaEmas",
@@ -3194,6 +3203,14 @@
     }
    ],
    "sources": [
+    {
+     "name": "The Edge Malaysia (14 Dis 2026): Emas jatuh, risau kenaikan kadar",
+     "url": "https://theedgemalaysia.com/node/829544"
+    },
+    {
+     "name": "eCentral.my: Harga emas Malaysia (15 Dis 2026, 5.59 petang)",
+     "url": "https://ecentral.my/gold-price-malaysia/"
+    },
     {
      "name": "eCentral.my – Harga emas hari ini",
      "url": "https://ecentral.my/harga-emas/"
@@ -3269,7 +3286,7 @@
    ],
    "status": "stabil",
    "title": "Emas tertekan lepas Fed naik kadar: beli atau tunggu?",
-   "why": "Harga emas tempatan terus lemah selepas Fed menaikkan kadar ke 4.00%–4.25% pada 9 Dis dan mengunjurkan kenaikan lagi pada 2027 (CoinDesk): emas spot jatuh 1.8% ke US$3,767.13 seauns pada 10 Dis (The Edge) dan sekitar US$3,665.84 pada 11 Dis, menuju kerugian mingguan kira-kira 3.3% (The Star, 11 Dis). Meltvalue (14 Dis, 6 petang) catat harga rujukan 999 sekitar RM495 segram dan 916 sekitar RM454 segram, turun kira-kira 2.1% dalam seminggu dan 3% dalam sebulan, berbanding sekitar RM700 pada Jan–Feb 2026 (The Star, 30 Nov). Harga rujukan ini belum termasuk upah dan premium kedai; Rates.my (3 Dis) catat harga beli 916 di kedai besar sekitar RM565–RM572 segram tetapi harga jual balik hanya RM443.54, jadi jurang beli dan jual balik besar. Halaman harga emas eCentral.my (dilihat sekitar 15 Dis) pula papar emas 999 sekitar RM500.07 segram dan 916 sekitar RM458.52 segram, sedikit lebih tinggi berbanding 14 Dis tetapi masih jauh bawah paras awal 2026."
+   "why": "Harga emas tempatan terus lemah selepas Fed menaikkan kadar ke 4.00%–4.25% pada 9 Dis dan mengunjurkan kenaikan lagi pada 2027 (CoinDesk): emas spot jatuh 1.8% ke US$3,767.13 seauns pada 10 Dis (The Edge) dan sekitar US$3,665.84 pada 11 Dis, menuju kerugian mingguan kira-kira 3.3% (The Star, 11 Dis). Meltvalue (14 Dis, 6 petang) catat harga rujukan 999 sekitar RM495 segram dan 916 sekitar RM454 segram, turun kira-kira 2.1% dalam seminggu dan 3% dalam sebulan, berbanding sekitar RM700 pada Jan–Feb 2026 (The Star, 30 Nov). Harga rujukan ini belum termasuk upah dan premium kedai; Rates.my (3 Dis) catat harga beli 916 di kedai besar sekitar RM565–RM572 segram tetapi harga jual balik hanya RM443.54, jadi jurang beli dan jual balik besar. Halaman harga emas eCentral.my (dilihat sekitar 15 Dis) pula papar emas 999 sekitar RM500.07 segram dan 916 sekitar RM458.52 segram, sedikit lebih tinggi berbanding 14 Dis tetapi masih jauh bawah paras awal 2026. Pada 14 Dis, emas spot turun lagi 1% ke US$3,694.1 seauns kerana pasaran meletakkan peluang 83% Fed naikkan kadar lagi pada Januari (The Edge), tetapi halaman harga emas eCentral.my (dikemas kini 15 Dis, 5.59 petang) catat emas 999 naik 1.09% ke RM497.23 segram dan 916 ke RM455.92 segram."
   }
  ],
  "upcoming": [
@@ -3286,23 +3303,23 @@
    "date": "Pertengahan Dis 2026",
    "label": "Pengumuman agihan pendapatan (dividen) ASB 2026 dijangka",
    "lead": 7,
-   "note": "Anggaran berdasarkan tahun lepas: ASB 2025 diumum 19 Dis 2025 (5.75 sen seunit). Setakat pagi 16 Dis 2026 tarikh rasmi belum diumumkan; nilai pelaburan boleh turun naik.",
+   "note": "Anggaran berdasarkan tahun lepas: ASB 2025 diumum 19 Dis 2025 (5.75 sen seunit). Setakat petang 16 Dis 2026 tarikh rasmi belum diumumkan; nilai pelaburan boleh turun naik.",
    "when": "2026-12-19",
    "topic": "dividen-asb-2026"
   },
   {
-   "date": "25 Dis 2026",
-   "when": "2026-12-25",
-   "lead": 5,
-   "topic": "jualan-1212-baucar-bank",
-   "label": "Hari terakhir baucar harian ShopeePay (12 tengah hari)",
-   "note": "Baucar harian sehingga RM138 setiap 12 tengah hari pada 14–25 Dis; tawaran SPayLater sehingga RM350 di peniaga terpilih hingga 31 Dis (SAYS, 9 Dis, kandungan tajaan). Semak terma dalam app."
+   "date": "23–24 Dis 2026",
+   "when": "2026-12-23",
+   "lead": 7,
+   "topic": "diskaun-tol-krismas-cny-2027",
+   "label": "Diskaun tol 50% sempena Krismas",
+   "note": "Diskaun sama untuk Tahun Baharu Cina pada 4–5 Feb 2027; sekitar 6.6 juta kenderaan, pampasan kira-kira RM38.6 juta (MKN, 16 Dis). Menurut eCentral.my, Plaza Tol BSI dan Tanjung Kupang dikecualikan."
   },
   {
    "date": "31 Dis 2026",
    "label": "Baki SARA 2026 luput; tarikh akhir belanja pelepasan cukai & caruman PRS YA2026",
    "lead": 10,
-   "note": "Video 'guna baki SARA sebelum hangus' dan 'belanja pelepasan cukai sebelum 31 Dis'. Caruman PRS sehingga RM3,000 juga mesti dibuat sebelum 31 Dis untuk YA2026, penyedia mungkin tutup lebih awal (RinggitPlus, 14 Dis). Promosi ShopeePay Money+ 5% juga tamat (Rates.my).",
+   "note": "Video 'guna baki SARA sebelum hangus' dan 'belanja pelepasan cukai sebelum 31 Dis'. Caruman PRS sehingga RM3,000 juga mesti dibuat sebelum 31 Dis untuk YA2026, penyedia mungkin tutup lebih awal (RinggitPlus, 14 Dis). Promosi ShopeePay Money+ 5% juga tamat (Rates.my). Baucar harian ShopeePay pula tamat 25 Dis (SAYS, kandungan tajaan).",
    "topic": "sara-guna-sebelum-31-dis",
    "when": "2026-12-31"
   },
@@ -3339,5 +3356,5 @@
    "note": "Diskaun untuk dewasa warganegara, perjalanan 12 Dis 2026–12 Jan 2027 (Bernama, 9 Dis); jualan tiket TBC dan Raya belum dibuka (The Star, 13 Dis)."
   }
  ],
- "updated_label": "16 Dis 2026, 7 pagi"
+ "updated_label": "16 Dis 2026, 7 petang"
 }
