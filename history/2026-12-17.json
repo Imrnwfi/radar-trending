@@ -249,11 +249,15 @@
     {
      "name": "ecentral.my – Pengumuman minggu ini (30 Nov 2026)",
      "url": "https://ecentral.my/senarai-bantuan-kerajaan-pengumuman-minggu-ini-30-nov-2026/"
+    },
+    {
+     "name": "eCentral.my: Semak wang tak dituntut di eGUMIS & MyGOV",
+     "url": "https://ecentral.my/semak-wang-tak-dituntut/"
     }
    ],
    "url": "https://www.mygov.gov.my",
    "what": "Satu app untuk banyak urusan kerajaan, log masuk guna MyDigital ID.",
-   "why": "Pada 24 Nov 2026, Menteri Digital Gobind Singh Deo beritahu Dewan Rakyat kerajaan sedang kaji pindaan undang-undang supaya MyKad boleh ditunjuk secara digital dalam MyGOV, dengan cadangan satu app untuk MyKad, pasport, sijil lahir dan sijil nikah (Malay Mail, 25 Nov); ia belum dilancarkan. Pada hari sama, MyGOV versi 2.1.4 tambah fungsi renew pasport dan bayar terus dalam app (ambil buat masa ini di Pejabat Imigresen Shaftsbury, Putrajaya). Setakat 8 Okt 2026, app ini ada 3.2 juta muat turun, 3 juta pengguna aktif dan 62 perkhidmatan dari 22 agensi (The Star, 23 Okt). Ringkasan mingguan ecentral.my (30 Nov) turut ingatkan app MyGOV boleh digunakan untuk semak sekatan perjalanan, status bantuan kerajaan, saman dan wang tidak dituntut, selain renew pasport. Pada 25 Nov 2026, Ketua Setiausaha Kementerian Digital Fabian Bigar berkata MyGOV kini ada 68 perkhidmatan dari 28 agensi (naik dari 62), dan chatbot AI sedang diuji untuk bantu pengguna terus ke pautan yang betul (Berita RTM)."
+   "why": "Pada 24 Nov 2026, Menteri Digital Gobind Singh Deo beritahu Dewan Rakyat kerajaan sedang kaji pindaan undang-undang supaya MyKad boleh ditunjuk secara digital dalam MyGOV, dengan cadangan satu app untuk MyKad, pasport, sijil lahir dan sijil nikah (Malay Mail, 25 Nov); ia belum dilancarkan. Pada hari sama, MyGOV versi 2.1.4 tambah fungsi renew pasport dan bayar terus dalam app (ambil buat masa ini di Pejabat Imigresen Shaftsbury, Putrajaya). Setakat 8 Okt 2026, app ini ada 3.2 juta muat turun, 3 juta pengguna aktif dan 62 perkhidmatan dari 22 agensi (The Star, 23 Okt). Ringkasan mingguan ecentral.my (30 Nov) turut ingatkan app MyGOV boleh digunakan untuk semak sekatan perjalanan, status bantuan kerajaan, saman dan wang tidak dituntut, selain renew pasport. Pada 25 Nov 2026, Ketua Setiausaha Kementerian Digital Fabian Bigar berkata MyGOV kini ada 68 perkhidmatan dari 28 agensi (naik dari 62), dan chatbot AI sedang diuji untuk bantu pengguna terus ke pautan yang betul (Berita RTM). Panduan eCentral.my turut terangkan cara semak wang tidak dituntut melalui eGUMIS dan MyGOV."
   },
   {
    "id": "mystr",
@@ -343,6 +347,10 @@
    "seg": "ewallet",
    "sources": [
     {
+     "name": "Focus Malaysia: MCM gesa TNG pertimbang semula caj (17 Dis 2026)",
+     "url": "https://focusmalaysia.my/mcm-urges-touch-n-go-to-reconsider-0-5-merchant-qr-payment-fee/"
+    },
+    {
      "name": "The Rakyat Post (16 Dis 2026): Notis 'tunai sahaja' sebelum caj TNG",
      "url": "https://www.therakyatpost.com/news/malaysia/2026/12/16/cash-only-signs-appear-at-coffee-shops-ahead-of-0-5-per-cent-tng-fee/"
     },
@@ -393,7 +401,7 @@
    ],
    "url": "https://www.tngdigital.com.my",
    "what": "E-wallet utama Malaysia untuk tol, parkir, bayar QR, bil dan pelaburan GOfinance.",
-   "why": "Kajian Ipsos 2026 dapati 81% rakyat Malaysia guna e-wallet, dan Touch 'n Go kekal paling dominan dengan lebih 27 juta pengguna disahkan. Pada 2 Nov 2026, TNG lancar kad bisnes digital RM49.90 yang boleh kongsi maklumat melalui NFC/QR dan juga bayar tol serta parkir; pada 5 Nov ia lancar tempahan e-hailing luar negara di 47 negara melalui Alipay+. The Rakyat Post (19 Nov 2026) lapor TNG Digital ada 26 juta pengguna disahkan dan 13.5 juta pengguna aktif bulanan; GO+ menawarkan unjuran pulangan sehingga 3.2% setahun yang dikreditkan harian, tetapi ia produk pelaburan (dana pasaran wang Principal e-Cash) yang tidak dilindungi PIDM. Pada 8 Dis 2026, PayLater TNG Digital menjadi penyedia BNPL kedua yang mendapat lesen Suruhanjaya Kredit Pengguna di bawah Akta Kredit Pengguna 2025, selepas SPayLater (Berita RTM, 9 Dis). Pada 10 Dis 2026, TNG Digital umum caj peniaga (MDR) 0.5% untuk bayaran QR dan pautan bayaran TNG eWallet mulai 1 Jan 2027; peniaga dengan RM4,000 ke bawah sebulan dapat rebat penuh dan surcaj kepada pembeli dilarang (Malay Mail, 10 Dis), manakala FOMCA gesa pengecualian dikekalkan untuk peniaga kecil (The Star, 12 Dis). Pada 12 Dis 2026, Lowyat.NET memetik Bloomberg melaporkan TNG Digital bersiap untuk IPO seawal 2027 yang boleh mengumpul sehingga US$1 bilion (kira-kira RM4.17 bilion), dibantu CIMB, Citigroup, RHB dan UBS; ia belum dimuktamadkan. RinggitPlus (14 Dis) ringkaskan caj MDR itu sebagai 50 sen bagi setiap RM100 transaksi peniaga. Pada 15–16 Dis, notis 'tunai sahaja, tiada TNG' mula tular di beberapa kedai kopi; ACCCIM minta caj ditangguh, dan Lim Guan Eng gesa BNM minta had rebat dinaikkan ke RM500,000 setahun sambil menyebut TNG ada 26 juta pengguna disahkan (The Rakyat Post, 16 Dis; NST, 16 Dis). TNG eWallet juga jadi destinasi tebusan mata app Sahabat MADANI yang tular minggu ini (eCentral.my)."
+   "why": "Kajian Ipsos 2026 dapati 81% rakyat Malaysia guna e-wallet, dan Touch 'n Go kekal paling dominan dengan lebih 27 juta pengguna disahkan. Pada 2 Nov 2026, TNG lancar kad bisnes digital RM49.90 yang boleh kongsi maklumat melalui NFC/QR dan juga bayar tol serta parkir; pada 5 Nov ia lancar tempahan e-hailing luar negara di 47 negara melalui Alipay+. The Rakyat Post (19 Nov 2026) lapor TNG Digital ada 26 juta pengguna disahkan dan 13.5 juta pengguna aktif bulanan; GO+ menawarkan unjuran pulangan sehingga 3.2% setahun yang dikreditkan harian, tetapi ia produk pelaburan (dana pasaran wang Principal e-Cash) yang tidak dilindungi PIDM. Pada 8 Dis 2026, PayLater TNG Digital menjadi penyedia BNPL kedua yang mendapat lesen Suruhanjaya Kredit Pengguna di bawah Akta Kredit Pengguna 2025, selepas SPayLater (Berita RTM, 9 Dis). Pada 10 Dis 2026, TNG Digital umum caj peniaga (MDR) 0.5% untuk bayaran QR dan pautan bayaran TNG eWallet mulai 1 Jan 2027; peniaga dengan RM4,000 ke bawah sebulan dapat rebat penuh dan surcaj kepada pembeli dilarang (Malay Mail, 10 Dis), manakala FOMCA gesa pengecualian dikekalkan untuk peniaga kecil (The Star, 12 Dis). Pada 12 Dis 2026, Lowyat.NET memetik Bloomberg melaporkan TNG Digital bersiap untuk IPO seawal 2027 yang boleh mengumpul sehingga US$1 bilion (kira-kira RM4.17 bilion), dibantu CIMB, Citigroup, RHB dan UBS; ia belum dimuktamadkan. RinggitPlus (14 Dis) ringkaskan caj MDR itu sebagai 50 sen bagi setiap RM100 transaksi peniaga. Pada 15–16 Dis, notis 'tunai sahaja, tiada TNG' mula tular di beberapa kedai kopi; ACCCIM minta caj ditangguh, dan Lim Guan Eng gesa BNM minta had rebat dinaikkan ke RM500,000 setahun sambil menyebut TNG ada 26 juta pengguna disahkan (The Rakyat Post, 16 Dis; NST, 16 Dis). TNG eWallet juga jadi destinasi tebusan mata app Sahabat MADANI yang tular minggu ini (eCentral.my). Pada 17 Dis 2026, Gerakan Pengguna Malaysia (MCM) pula gesa TNG Digital pertimbang semula caj 0.5% peniaga, dan Timbalan Presiden MCA Mah Hang Soon minta ia ditangguh untuk dikaji (Focus Malaysia; theSun, 16 Dis)."
   },
   {
    "id": "shopeepay",
@@ -876,7 +884,7 @@
     "5 Silap Guna SARA Yang Buat Kredit Hangus",
     "SARA Kini Di Kedai Runcit Kampung: Cara Semak"
    ],
-   "prev_score": 97,
+   "prev_score": 98,
    "quiz": [
     {
      "q": "Berapa ramai penerima belum guna SARA Untuk Semua setakat 15 Dis 2026?",
@@ -1020,7 +1028,7 @@
    "id": "tng-caj-mdr-qr-2027",
    "cat": "kewangan",
    "status": "panas",
-   "score": 93,
+   "score": 94,
    "icon": "card",
    "app": {
     "name": "TNG eWallet",
@@ -1028,7 +1036,7 @@
    },
    "deadline": "Caj MDR 0.5% untuk peniaga bermula 1 Jan 2027 (tinggal 15 hari)",
    "title": "TNG eWallet caj peniaga 0.5% mulai 1 Jan: pembeli kena bayar lebih ke?",
-   "why": "Menjelang 1 Jan 2027, notis 'tunai sahaja, tiada TNG' mula muncul di beberapa kedai kopi dan tular di media sosial (The Vibes, 15 Dis; The Rakyat Post, 16 Dis), walaupun identiti kedai belum disahkan; ACCCIM minta caj ditangguh atau dikaji semula kerana had RM4,000 sebulan hanya kira-kira RM133 jualan sehari, manakala Ahli Parlimen Bagan Lim Guan Eng gesa BNM minta had rebat dinaikkan dari RM48,000 ke RM500,000 setahun, sambil menyebut TNG ada 26 juta pengguna disahkan (NST/The Rakyat Post, 16 Dis). Pada 10 Dis 2026, TNG Digital umum pengecualian caj peniaga (MDR) untuk bayaran QR dan pautan bayaran TNG eWallet tamat 31 Dis, dan mulai 1 Jan 2027 peniaga dicaj 0.5% setiap transaksi, contohnya RM0.25 untuk bayaran RM50 (Malay Mail, 10 Dis; Lowyat.NET, 11 Dis). Peniaga yang terima RM4,000 atau kurang sebulan melalui TNG eWallet dapat rebat penuh secara automatik sebelum 20 hari bulan berikutnya, tetapi jika melebihi RM4,000 caj dikenakan atas semua bayaran bulan itu; derma kepada badan kebajikan dan rumah ibadat yang diluluskan dikecualikan, dan menurut SoyaCincau (11 Dis) lebih 60% peniaga berada dalam kumpulan rebat. Peniaga TIDAK dibenarkan kenakan surcaj kepada pembeli di bawah fasal 4.5 perjanjian peniaga, namun FOMCA pada 12 Dis gesa TNG kekalkan pengecualian untuk peniaga kecil kerana bimbang kos dipindah kepada pengguna atau peniaga kembali ke tunai (The Star, 12 Dis), dan Pemuda MCA minta BNM beri penjelasan (Malaysiakini). Pada 12 Dis, Lowyat.NET memetik Bloomberg (11 Dis) melaporkan TNG Digital sedang bersiap untuk IPO seawal 2027 yang boleh mengumpul sehingga US$1 bilion, dengan CIMB, Citigroup, RHB dan UBS membantu; masa dan saiz masih dibincang. RinggitPlus (14 Dis) ringkaskan caj itu sebagai 50 sen bagi setiap RM100 transaksi peniaga mulai 2027, dan senarai pengumuman mingguan eCentral.my (14 Dis) turut menyenaraikannya.",
+   "why": "Pada 17 Dis 2026, Gerakan Pengguna Malaysia (MCM) gesa TNG Digital pertimbang semula caj 0.5% kerana bimbang ia menjejaskan kemajuan pembayaran tanpa tunai dan menekan peniaga kecil (Focus Malaysia), manakala Timbalan Presiden MCA Mah Hang Soon minta pelaksanaan ditangguh sementara dikaji dan dicadangkan kadar berperingkat untuk peniaga mikro, dengan contoh peniaga RM100,000 sebulan menanggung kira-kira RM6,000 setahun (theSun, 16 Dis); NST turut lapor penjaja mengugut boikot TNG. Menjelang 1 Jan 2027, notis 'tunai sahaja, tiada TNG' mula muncul di beberapa kedai kopi dan tular di media sosial (The Vibes, 15 Dis; The Rakyat Post, 16 Dis), walaupun identiti kedai belum disahkan; ACCCIM minta caj ditangguh atau dikaji semula kerana had RM4,000 sebulan hanya kira-kira RM133 jualan sehari, manakala Ahli Parlimen Bagan Lim Guan Eng gesa BNM minta had rebat dinaikkan dari RM48,000 ke RM500,000 setahun, sambil menyebut TNG ada 26 juta pengguna disahkan (NST/The Rakyat Post, 16 Dis). Pada 10 Dis 2026, TNG Digital umum pengecualian caj peniaga (MDR) untuk bayaran QR dan pautan bayaran TNG eWallet tamat 31 Dis, dan mulai 1 Jan 2027 peniaga dicaj 0.5% setiap transaksi, contohnya RM0.25 untuk bayaran RM50 (Malay Mail, 10 Dis; Lowyat.NET, 11 Dis). Peniaga yang terima RM4,000 atau kurang sebulan melalui TNG eWallet dapat rebat penuh secara automatik sebelum 20 hari bulan berikutnya, tetapi jika melebihi RM4,000 caj dikenakan atas semua bayaran bulan itu; derma kepada badan kebajikan dan rumah ibadat yang diluluskan dikecualikan, dan menurut SoyaCincau (11 Dis) lebih 60% peniaga berada dalam kumpulan rebat. Peniaga TIDAK dibenarkan kenakan surcaj kepada pembeli di bawah fasal 4.5 perjanjian peniaga, namun FOMCA pada 12 Dis gesa TNG kekalkan pengecualian untuk peniaga kecil kerana bimbang kos dipindah kepada pengguna atau peniaga kembali ke tunai (The Star, 12 Dis), dan Pemuda MCA minta BNM beri penjelasan (Malaysiakini). Pada 12 Dis, Lowyat.NET memetik Bloomberg (11 Dis) melaporkan TNG Digital sedang bersiap untuk IPO seawal 2027 yang boleh mengumpul sehingga US$1 bilion, dengan CIMB, Citigroup, RHB dan UBS membantu; masa dan saiz masih dibincang. RinggitPlus (14 Dis) ringkaskan caj itu sebagai 50 sen bagi setiap RM100 transaksi peniaga mulai 2027, dan senarai pengumuman mingguan eCentral.my (14 Dis) turut menyenaraikannya.",
    "angle": "Video penerang untuk pengguna DAN peniaga kecil: pembeli tak patut kena caj tambahan, siapa yang dapat rebat RM4,000, kira berapa sebenarnya kos peniaga, dan bandingkan dengan kadar e-wallet lain. Sudut 'kalau kedai minta tambah 50 sen, buat apa?' paling mudah viral.",
    "ideas": [
     "TNG Caj 0.5% Mulai 1 Jan: Pembeli Kena Bayar Ke?",
@@ -1143,6 +1151,18 @@
    ],
    "sources": [
     {
+     "name": "NST: Penjaja ugut boikot TNG",
+     "url": "https://www.nst.com.my/news/nation/2026/12/1601233/hawkers-threaten-boycott-tng-over-05pc-merchant-fee"
+    },
+    {
+     "name": "theSun: Kerajaan digesa kaji caj TNG (16 Dis 2026)",
+     "url": "https://thesun.my/business/local-business/govt-urged-to-review-tng-digital-fees-to-ease-burden-on-small-businesses/"
+    },
+    {
+     "name": "Focus Malaysia: MCM gesa TNG pertimbang semula caj 0.5% (17 Dis 2026)",
+     "url": "https://focusmalaysia.my/mcm-urges-touch-n-go-to-reconsider-0-5-merchant-qr-payment-fee/"
+    },
+    {
      "name": "NST (16 Dis 2026): Guan Eng mahu had MDR TNG dinaikkan ke RM500,000",
      "url": "https://www.nst.com.my/news/nation/2026/12/1600408/guan-eng-wants-tng-digitals-mdr-threshold-raised-rm500000"
     },
@@ -1191,7 +1211,7 @@
      "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/peniaga-tng-ewallet-akan-dicaj-50-sen-bagi-setiap-rm100-mulai-2027.html"
     }
    ],
-   "prev_score": 90,
+   "prev_score": 93,
    "script": {
     "hook": "Dah nampak notis 'tunai sahaja, tiada TNG' kat kedai kopi? Mulai 1 Januari peniaga kena caj 0.5% bila korang scan QR TNG. Jom faham apa sebenarnya berlaku dan hak korang sebagai pembeli.",
     "points": [
@@ -1208,7 +1228,7 @@
    "id": "dividen-asb-2026",
    "cat": "kewangan",
    "status": "panas",
-   "score": 91,
+   "score": 92,
    "prev_score": 91,
    "icon": "chart",
    "app": {
@@ -1217,7 +1237,7 @@
    },
    "deadline": "Tarikh pengumuman dividen ASB 2026 belum diumumkan PNB (tahun lepas 19 Dis)",
    "title": "Dividen ASB 2026: bila diumum & cara semak dalam myASNB",
-   "why": "Setakat pagi 17 Dis 2026, PNB belum umum agihan pendapatan ASB bagi 2026; carian berita hanya menunjukkan pengumuman tahun lepas, dan halaman tarikh pengumuman dividen ASB masih antara artikel terkini di eCentral.my (anggaran penganalisis di situ tidak rasmi). Sebagai rujukan, ASB 2025 diumumkan pada 19 Dis 2025 dengan 5.75 sen seunit dan jumlah agihan rekod RM10.4 bilion (Business Today, 19 Dis 2025). Transaksi ASB biasanya digantung beberapa hari pada hujung Disember sebelum agihan dikreditkan, jadi semak notis rasmi ASNB untuk tarikh tepat. Ringkasan mingguan eCentral.my (14 Dis) pula menyebut transaksi digital ASB digantung pada hujung Disember dan disambung semula 1 Jan 2027, manakala kaunter dan ejen dibuka semula 4 Jan 2027; tarikh ini belum disahkan notis rasmi ASNB.",
+   "why": "Setakat petang 17 Dis 2026, PNB belum umum agihan pendapatan ASB bagi 2026; carian berita hanya menunjukkan pengumuman tahun lepas, dan halaman tarikh pengumuman dividen ASB masih antara artikel terkini di eCentral.my (anggaran penganalisis di situ tidak rasmi). Sebagai rujukan, ASB 2025 diumumkan pada 19 Dis 2025 dengan 5.75 sen seunit dan jumlah agihan rekod RM10.4 bilion (Business Today, 19 Dis 2025). Transaksi ASB biasanya digantung beberapa hari pada hujung Disember sebelum agihan dikreditkan, jadi semak notis rasmi ASNB untuk tarikh tepat. Ringkasan mingguan eCentral.my (14 Dis) pula menyebut transaksi digital ASB digantung pada hujung Disember dan disambung semula 1 Jan 2027, manakala kaunter dan ejen dibuka semula 4 Jan 2027; tarikh ini belum disahkan notis rasmi ASNB.",
    "angle": "Video persediaan: bila dividen ASB biasanya diumum, cara kira anggaran dividen ikut baki purata bulanan, dan cara semak dalam app myASNB. Tegaskan kadar 2026 belum diumum, prestasi lepas bukan jaminan dan nilai pelaburan boleh berubah.",
    "ideas": [
     "Dividen ASB 2026: Bila Umum & Apa Nak Buat Sekarang",
@@ -1361,11 +1381,168 @@
    }
   },
   {
+   "id": "bap-rm200-2027",
+   "cat": "kewangan",
+   "status": "panas",
+   "score": 89,
+   "prev_score": 78,
+   "icon": "learn",
+   "deadline": "BAP diagih 10 Jan (Kumpulan A) & 11 Jan 2027 (Kumpulan B) hingga 28 Feb; permohonan manual Tahun 1 hingga hujung 2026",
+   "title": "BAP RM200 diagih mulai 10 Jan: ibu bapa kena ambil di sekolah",
+   "why": "KPM umum Bantuan Awal Persekolahan (BAP) 2027 sebanyak RM200 seorang (naik dari RM150) mula diagih pada 10 Jan 2027 bagi sekolah negeri Kumpulan A dan 11 Jan bagi Kumpulan B, sehingga 28 Feb, dengan peruntukan RM1.045 bilion untuk 5.23 juta murid (Bernama melalui Kosmo, 16 Dis 2026; RinggitPlus, 17 Dis). Ia bantuan tunai sekali bayar untuk semua murid warganegara Tahun 1 hingga Tingkatan 5 tanpa mengira pendapatan ibu bapa, termasuk di sekolah kerajaan, bantuan kerajaan, swasta berdaftar, sekolah agama berdaftar negeri, Kolej PERMATA, MRSM dan MTD, dan diserahkan secara tunai dalam sesi pertemuan sekolah bersama ibu bapa atau penjaga, selaras kenyataan PM pada 25 Nov bahawa bantuan tidak dihantar ke rumah. Pada 7 Dis 2026, Dewan Rakyat meluluskan pindaan yang membolehkan anak umur enam tahun (lahir 2021) masuk Tahun 1 secara pilihan pada 2027 dan 2028; RinggitPlus (11 Dis) lapor 73,509 kanak-kanak sudah didaftarkan dan permohonan manual masih dibuka hingga hujung 2026, manakala eCentral.my (14 Dis) senaraikan Program Transisi Tahun 1 selama empat minggu.",
+   "angle": "Video panduan ibu bapa: bila dan macam mana ambil BAP RM200 (10/11 Jan hingga 28 Feb, tunai di sekolah), semak jumlah sebelum balik, dan apa perlu tanya sekolah tentang wakil dan dokumen. Tambah segmen ringkas pilihan masuk Tahun 1 umur 6.",
+   "ideas": [
+    "BAP RM200 Mula 10 Januari: Ibu Bapa Wajib Datang!",
+    "Anak Lahir 2021 Masuk Tahun 1: Patut Ke Tidak?",
+    "BAP 2027: Siapa Layak & Perlu Isi Borang Ke?",
+    "Kumpulan A vs B: Tarikh BAP Negeri Korang",
+    "Bajet Persekolahan 2027: Guna RM200 Dengan Bijak"
+   ],
+   "competition": {
+    "level": "sederhana",
+    "note": "Carian 17 Dis jumpa beberapa Shorts dan klip berita BM 'Belanjawan 2027: BAP RM200' (kebanyakan dari Okt). Sudut kosong: cara ambil BAP di sekolah, dokumen dibawa, dan pilihan masuk Tahun 1 umur 6.",
+    "checked": "17 Dis 2026"
+   },
+   "seo": {
+    "keywords": [
+     "bantuan awal persekolahan 2027",
+     "bap rm200 2027",
+     "tarikh bap 2027 10 januari",
+     "cara ambil bap di sekolah",
+     "tahun 1 umur 6 tahun 2027"
+    ],
+    "tags": [
+     "bap 2027",
+     "bantuan awal persekolahan",
+     "rm200",
+     "kpm",
+     "belanjawan 2027",
+     "bantuan kerajaan",
+     "ibu bapa",
+     "tahun 1 2027"
+    ],
+    "hashtags": [
+     "#BAP2027",
+     "#BantuanAwalPersekolahan",
+     "#Belanjawan2027",
+     "#IbuBapa",
+     "#ImranWafi"
+    ],
+    "thumbs": [
+     "BAP RM200 2027",
+     "MULA 10 JANUARI",
+     "WAJIB AMBIL SENDIRI!"
+    ]
+   },
+   "shorts": [
+    {
+     "title": "BAP RM200 Mula 10 Jan: Datang Sendiri!",
+     "hook": "BAP 2027 tak masuk akaun, korang kena pergi sekolah sendiri mulai 10 Januari.",
+     "beat": "Tunjuk tarikh: 10 Jan untuk negeri Kumpulan A, 11 Jan untuk Kumpulan B, sehingga 28 Feb. Tunai diserah di sekolah dalam sesi jumpa ibu bapa."
+    },
+    {
+     "title": "Kira: 3 Anak Sekolah Dapat Berapa?",
+     "hook": "Ada 3 anak sekolah? Ini jumlah BAP 2027 korang.",
+     "beat": "Kira atas skrin: RM200 × 3 = RM600, berbanding RM150 × 3 = RM450 pada 2026. Untuk murid Tahun 1 hingga Tingkatan 5 yang layak."
+    },
+    {
+     "title": "Anak Lahir 2021 Boleh Masuk Tahun 1",
+     "hook": "Anak korang lahir 2021? Dia boleh masuk Tahun 1 tahun depan.",
+     "beat": "Terangkan RUU Pendidikan (Pindaan) 2026 lulus 7 Dis, masuk umur 6 masih pilihan pada 2027–2028, tiada ujian saringan, dan permohonan manual dibuka hingga hujung 2026."
+    }
+   ],
+   "faq": [
+    {
+     "q": "BAP 2027 dapat berapa?",
+     "a": "RM200 seorang murid, naik daripada RM150 pada 2026."
+    },
+    {
+     "q": "Kena mohon ke?",
+     "a": "Tidak, BAP diberi kepada semua murid warganegara yang layak tanpa mengira pendapatan, dan sekolah menyemak kelayakan ikut rekod murid."
+    },
+    {
+     "q": "Bila BAP 2027 dibayar?",
+     "a": "Mula 10 Jan 2027 untuk sekolah negeri Kumpulan A dan 11 Jan untuk Kumpulan B, sehingga 28 Feb 2027."
+    },
+    {
+     "q": "Duit masuk akaun bank ke?",
+     "a": "Tidak, PM berkata bantuan tidak dihantar ke rumah dan ibu bapa perlu mengambilnya sendiri di sekolah."
+    },
+    {
+     "q": "Anak umur 6 tahun wajib masuk Tahun 1 ke?",
+     "a": "Tidak, untuk 2027 dan 2028 ia pilihan ibu bapa; keputusan sama ada diwajibkan akan dibuat selepas penilaian KPM."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Berapa BAP 2027 seorang murid?",
+     "o": [
+      "RM150",
+      "RM200",
+      "RM250"
+     ],
+     "a": 1
+    },
+    {
+     "q": "BAP 2027 mula diagih untuk sekolah Kumpulan A pada…",
+     "o": [
+      "4 Jan 2027",
+      "1 Feb 2027",
+      "10 Jan 2027"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Bagaimana BAP 2027 diterima?",
+     "o": [
+      "Masuk akaun bank automatik",
+      "Dihantar ke rumah",
+      "Ibu bapa ambil di sekolah"
+     ],
+     "a": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "Kosmo/Bernama: BAP 2027 RM1.045 bilion, 5.23 juta murid (16 Dis 2026)",
+     "url": "https://www.kosmo.com.my/2026/12/16/bap-2027-peruntukan-rm1-045-bilion-manfaat-5-23-juta-murid/"
+    },
+    {
+     "name": "RinggitPlus: Anak lahir 2021 masuk Tahun 1 (11 Dis 2026)",
+     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/anak-lahir-2021-boleh-masuk-tahun-satu-lebih-awal-berbaloi-atau-tidak.html"
+    },
+    {
+     "name": "RinggitPlus: Ibu bapa perlu ke sekolah mulai 10 Januari (17 Dis 2026)",
+     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/ibu-bapa-yang-tidak-datang-ke-sekolah-mungkin-terlepas-bap-rm200.html"
+    },
+    {
+     "name": "Berita RTM: BAP naik kepada RM200",
+     "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/bap-naik-kepada-rm200-manfaat-5-3-juta-murid/"
+    },
+    {
+     "name": "eCentral.my: BAP 2027",
+     "url": "https://ecentral.my/bap-2027/"
+    },
+    {
+     "name": "The Star (7 Dis 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/12/07/six-year-olds-to-be-enrolled-into-year-one-in-stages-from-2027-says-education-ministry"
+    },
+    {
+     "name": "eCentral.my: Program Transisi Tahun 1 KPM",
+     "url": "https://ecentral.my/program-transisi-tahun-1-kpm/"
+    },
+    {
+     "name": "eCentral.my: Senarai bantuan kerajaan/pengumuman minggu ini (14 Dis 2026)",
+     "url": "https://ecentral.my/senarai-bantuan-kerajaan-pengumuman-minggu-ini-14-dis-2026/"
+    }
+   ]
+  },
+  {
    "id": "diskaun-tol-krismas-cny-2027",
    "cat": "kewangan",
    "status": "panas",
-   "score": 88,
-   "prev_score": 87,
+   "score": 87,
+   "prev_score": 88,
    "icon": "map",
    "deadline": "Krismas 23–24 Dis 2026; Tahun Baharu Cina 4–5 Feb 2027",
    "title": "Diskaun tol 50% Krismas (23–24 Dis) & Tahun Baharu Cina (4–5 Feb)",
@@ -1496,8 +1673,8 @@
   {
    "id": "sahabat-madani-tebus-tng",
    "cat": "tutorial",
-   "status": "panas",
-   "score": 87,
+   "status": "naik",
+   "score": 84,
    "icon": "link",
    "app": {
     "name": "Sahabat MADANI"
@@ -1638,13 +1815,170 @@
      "url": "https://newswav.com/article/sahabat-madani-cara-daftar-fungsi-aplikasi-kelebihan-boleh-tebus-tng-ewalle-A2612_JYP2ai"
     }
    ],
-   "prev_score": null
+   "prev_score": 87
+  },
+  {
+   "id": "perubahan-duit-jan-2027",
+   "cat": "kewangan",
+   "status": "naik",
+   "score": 84,
+   "prev_score": null,
+   "icon": "cart",
+   "deadline": "Kebanyakan berkuat kuasa 1 Jan 2027; MYFutureJobs 2 Jan; caj karbon AirAsia 15 Jan",
+   "title": "Perubahan duit Januari 2027: KLIA Ekspres, bil elektrik & MYFutureJobs",
+   "why": "RinggitPlus (15 Dis 2026) senaraikan 10 perubahan wang mulai Januari 2027, antaranya caj 0.5% TNG untuk peniaga, tambang KLIA Ekspres dan KLIA Transit dewasa sehala naik dari RM55 ke RM65 mulai 1 Jan (NST, 30 Sept), fi VEP kereta Malaysia ke Singapura naik dari S$35 ke S$50 (kira-kira RM161) sehari, eSPA wajib dengan deposit tempahan rumah baharu maksimum 5%, caj karbon AirAsia RM2–RM15 untuk penerbangan antarabangsa mulai 15 Jan, MediAsas dilancar Januari dan had pengeluaran simpanan berlebihan KWSP naik ke RM1.2 juta. Pengecualian AFA, caj runcit RM10 dan SST untuk rumah guna sehingga 800kWh sebulan hanya sah hingga 31 Dis 2026 (SoyaCincau, 17 Sept); jika tidak dilanjutkan, RinggitPlus anggar bil 800kWh boleh naik kira-kira RM68 pada Januari. Mulai 2 Jan 2027 pula, majikan yang terlibat mesti maklumkan jawatan kosong kepada PERKESO melalui portal MYFutureJobs sekurang-kurangnya 14 hari bekerja sebelum mengambil pekerja (The Star, 11 Dis); panduan eCentral.my yang sedang trending (17 Dis) sebut ia untuk majikan pembuatan 75 pekerja ke atas dan bukan pembuatan 30 ke atas, manakala MRCA minta pelaksanaan ditangguh (Business Today, 11 Dis).",
+   "angle": "Video senarai 'perubahan Januari 2027' dengan kiraan ringkas untuk setiap satu (bil elektrik, tambang KLIA, VEP), ditambah tutorial skrin MYFutureJobs untuk majikan dan pencari kerja. Tegaskan pengecualian elektrik mungkin dilanjutkan, jadi tunggu kenyataan rasmi.",
+   "ideas": [
+    "Januari 2027: Perubahan Yang Kena Poket Korang",
+    "Bil Elektrik Naik Januari? Semak Had 800kWh",
+    "KLIA Ekspres Jadi RM65: Cara Jimat Ke Airport",
+    "Majikan Wajib Iklan Di MYFutureJobs: Cara Guna",
+    "Beli Rumah 2027: eSPA & Deposit 5% Diterangkan"
+   ],
+   "competition": {
+    "level": "tinggi",
+    "note": "Carian 17 Dis hanya jumpa video Inggeris '10 Changes Starting in Malaysia From Jan 2027' dan klip berita Tamil tentang tambang KLIA; tiada video BM 60 hari terakhir yang himpun perubahan Januari 2027 atau tutorial MYFutureJobs untuk majikan.",
+    "checked": "17 Dis 2026"
+   },
+   "seo": {
+    "keywords": [
+     "perubahan januari 2027",
+     "tambang klia ekspres 2027",
+     "bil elektrik januari 2027 800kwh",
+     "myfuturejobs majikan wajib 2027",
+     "fi vep singapura 2027"
+    ],
+    "tags": [
+     "januari 2027",
+     "klia ekspres",
+     "bil elektrik",
+     "tnb",
+     "myfuturejobs",
+     "perkeso",
+     "vep singapura",
+     "tips kewangan"
+    ],
+    "hashtags": [
+     "#Januari2027",
+     "#TipsKewangan",
+     "#BilElektrik",
+     "#MYFutureJobs",
+     "#ImranWafi"
+    ],
+    "thumbs": [
+     "JANUARI 2027 NAIK!",
+     "SEMAK POKET KORANG",
+     "KLIA JADI RM65"
+    ]
+   },
+   "shorts": [
+    {
+     "title": "KLIA Ekspres Naik RM10 Mulai 1 Jan",
+     "hook": "Nak ke airport naik KLIA Ekspres tahun depan? Sediakan RM10 lagi.",
+     "beat": "Tunjuk tambang dewasa sehala RM55 jadi RM65 mulai 1 Jan 2027, pergi balik RM118, dan kanak-kanak bawah 6 tahun masih percuma."
+    },
+    {
+     "title": "Bil Elektrik Januari: Kira Dulu!",
+     "hook": "Pengecualian bil elektrik 800kWh tamat 31 Disember. Ini maksudnya.",
+     "beat": "Terangkan pengecualian AFA, caj runcit dan SST hingga 800kWh sah hingga 31 Dis; jika tak dilanjutkan, had asal 600kWh kembali dan RinggitPlus anggar bil 800kWh naik kira-kira RM68."
+    },
+    {
+     "title": "MYFutureJobs: Majikan Wajib Buat Ni",
+     "hook": "Bos korang ada 30 pekerja ke atas? Mulai 2 Januari ada peraturan baru.",
+     "beat": "Tutorial skrin pantas: log masuk akaun majikan MYFutureJobs, Senarai Jawatan, Tambah Jawatan Baru, isi butiran dan Hantar Jawatan, sekurang-kurangnya 14 hari bekerja sebelum ambil pekerja."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Tambang KLIA Ekspres naik berapa?",
+     "a": "Tambang dewasa sehala naik dari RM55 ke RM65 mulai 1 Jan 2027, dan pergi balik dari RM100 ke RM118."
+    },
+    {
+     "q": "Bil elektrik confirm naik Januari ke?",
+     "a": "Belum pasti; pengecualian untuk penggunaan sehingga 800kWh sah hingga 31 Dis 2026 dan belum ada pengumuman sama ada ia dilanjutkan."
+    },
+    {
+     "q": "Siapa kena lapor jawatan kosong di MYFutureJobs?",
+     "a": "Menurut eCentral.my, majikan pembuatan dengan 75 pekerja ke atas dan bukan pembuatan dengan 30 pekerja ke atas, mulai 2 Jan 2027, tetapi skop masih dimuktamadkan PERKESO."
+    },
+    {
+     "q": "Kena bayar ke guna MYFutureJobs?",
+     "a": "Tidak, PERKESO kata pemakluman jawatan kosong dan padanan kerja di MYFutureJobs adalah percuma."
+    },
+    {
+     "q": "Pergi Singapura bawa kereta kena bayar berapa?",
+     "a": "Fi VEP untuk kereta Malaysia naik dari S$35 ke S$50 sehari, kira-kira RM161, menurut RinggitPlus."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Tambang dewasa sehala KLIA Ekspres mulai 1 Jan 2027?",
+     "o": [
+      "RM55",
+      "RM65",
+      "RM75"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Pengecualian bil elektrik sehingga 800kWh sah hingga bila?",
+     "o": [
+      "31 Dis 2026",
+      "31 Mac 2027",
+      "30 Jun 2027"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Notis jawatan kosong MYFutureJobs mesti dibuat berapa lama sebelum ambil pekerja?",
+     "o": [
+      "3 hari",
+      "30 hari bekerja",
+      "14 hari bekerja"
+     ],
+     "a": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "RinggitPlus: 10 perubahan yang boleh jejas poket mulai Januari 2027 (15 Dis 2026)",
+     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/10-perubahan-yang-boleh-jejas-poket-anda-mulai-januari-2027.html"
+    },
+    {
+     "name": "RinggitPlus: Harga barang dijangka naik pada 2027 (15 Dis 2026)",
+     "url": "https://ringgitplus.com/ms/blog/ringgitplus/harga-barang-dijangka-naik-pada-2027-semak-bajet-bulanan-anda.html"
+    },
+    {
+     "name": "RinggitPlus: Fi VEP ke Singapura naik ke RM161 sehari (16 Dis 2026)",
+     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/fi-vep-kereta-malaysia-ke-singapura-naik-kepada-rm161-sehari-mulai-2027.html"
+    },
+    {
+     "name": "NST: Tambang KLIA Ekspres & Transit naik ke RM65 (30 Sept 2026)",
+     "url": "https://www.nst.com.my/amp/news/nation/2026/09/1544529/klia-ekspres-transit-fares-rise-rm65-jan-1-2027-watch"
+    },
+    {
+     "name": "SoyaCincau: Pengecualian bil elektrik hingga 800kWh sehingga 31 Dis 2026",
+     "url": "https://soyacincau.com/2026/09/17/tnb-bill-electricity-afa-retail-sst-exemption-december-2026/"
+    },
+    {
+     "name": "The Star: Majikan perlu maklum jawatan kosong kepada PERKESO (11 Dis 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/12/11/employers-to-notify-perkeso-of-job-vacancies-from-next-year"
+    },
+    {
+     "name": "Business Today: MRCA minta PERKESO tangguh notis 14 hari (11 Dis 2026)",
+     "url": "https://www.businesstoday.com.my/2026/12/11/mrca-urges-socso-to-defer-14-day-job-vacancy-notification-cites-retail-sector-challenges/"
+    },
+    {
+     "name": "eCentral.my: Nak ambil pekerja baru 2027? (MYFutureJobs)",
+     "url": "https://ecentral.my/pekerja-baru-myfuturejobs/"
+    }
+   ]
   },
   {
    "id": "ecrl-tiket-online",
    "cat": "tutorial",
    "status": "naik",
-   "score": 84,
+   "score": 83,
    "icon": "map",
    "app": {
     "name": "Laman rasmi ECRL",
@@ -1839,14 +2173,14 @@
      "url": "https://ecentral.my/senarai-bantuan-kerajaan-pengumuman-minggu-ini-7-dis-2026/"
     }
    ],
-   "prev_score": 88
+   "prev_score": 84
   },
   {
    "id": "str-sara-2027-kadar",
    "cat": "kewangan",
    "status": "naik",
    "score": 81,
-   "prev_score": 82,
+   "prev_score": 81,
    "icon": "aid",
    "app": {
     "name": "Portal STR (HASiL)",
@@ -2041,7 +2375,7 @@
     "Dah Terklik Link Scam? Buat 4 Benda Ni Segera",
     "Petani Rugi RM698,000: Taktik 'Audit Bank Negara'"
    ],
-   "prev_score": 79,
+   "prev_score": 81,
    "quiz": [
     {
      "a": 0,
@@ -2071,7 +2405,7 @@
      "a": 2
     }
    ],
-   "score": 81,
+   "score": 80,
    "seo": {
     "hashtags": [
      "#scammalaysia",
@@ -2274,7 +2608,7 @@
     "Beli Phone & Laptop, Boleh Kurangkan PCB?",
     "Dapat E-mel CP500? Ini Penjelasan LHDN"
    ],
-   "prev_score": 82,
+   "prev_score": 80,
    "quiz": [
     {
      "a": 1,
@@ -2387,8 +2721,8 @@
    "id": "prs-jimat-cukai-31-dis",
    "cat": "kewangan",
    "status": "naik",
-   "score": 80,
-   "prev_score": 81,
+   "score": 79,
+   "prev_score": 80,
    "icon": "tax",
    "deadline": "Caruman PRS untuk YA2026 sebelum 31 Dis 2026 (penyedia mungkin tutup lebih awal)",
    "title": "Carum PRS sebelum 31 Dis: jimat cukai sampai RM750?",
@@ -2516,8 +2850,8 @@
    "id": "sara-pasar-tani-2027",
    "cat": "kewangan",
    "status": "naik",
-   "score": 79,
-   "prev_score": 82,
+   "score": 78,
+   "prev_score": 79,
    "icon": "cart",
    "app": {
     "name": "Portal SARA / app MyKasih",
@@ -2650,495 +2984,6 @@
    ]
   },
   {
-   "id": "bap-rm200-2027",
-   "cat": "kewangan",
-   "status": "naik",
-   "score": 78,
-   "prev_score": 79,
-   "icon": "learn",
-   "deadline": "Sesi 2027 bermula 4 Jan 2027; permohonan manual Tahun 1 untuk anak lahir 2021 hingga hujung 2026; tarikh agihan BAP belum diumumkan",
-   "title": "Anak masuk Tahun 1 2027: BAP RM200 & pilihan masuk umur 6",
-   "why": "Bantuan Awal Persekolahan (BAP) 2027 dinaikkan daripada RM150 kepada RM200 seorang murid, dengan peruntukan RM1 bilion untuk kira-kira 5.3 juta murid (Belanjawan 2027, Berita RTM). Pada 25 Nov 2026, Perdana Menteri Anwar Ibrahim berkata bantuan itu tidak akan dihantar ke rumah dan ibu bapa perlu datang sendiri ke sekolah untuk mengambilnya supaya boleh berjumpa guru; yang tidak datang mungkin tidak menerimanya (RinggitPlus, 26 Nov). Sesi persekolahan 2027 bermula 4 Jan 2027, tetapi tarikh agihan, dokumen diperlukan dan sama ada wakil boleh mengambil belum diumumkan KPM; eCentral menyatakan tiada had pendapatan dan tiada borang permohonan kerana sekolah menyemak kelayakan ikut rekod murid. Pada 7 Dis 2026, Dewan Rakyat meluluskan RUU Pendidikan (Pindaan) 2026 yang membolehkan anak berumur enam tahun masuk Tahun 1 secara berperingkat pada 2027 dan 2028, tetapi ia masih pilihan ibu bapa dan keputusan sama ada diwajibkan dibuat selepas penilaian (The Star, 7 Dis). RinggitPlus (11 Dis) lapor 73,509 kanak-kanak lahir 2 Jan–31 Dis 2021 sudah didaftarkan setakat 15 Nov, tiada ujian saringan diperlukan, pendaftaran online sudah ditutup tetapi permohonan manual masih boleh dibuat hingga hujung 2026; murid Tahun 1 2027 juga layak BAP RM200, dan eCentral.my menonjolkan Program Transisi Tahun 1 KPM sebagai topik trending (11 Dis). Ringkasan mingguan eCentral.my (14 Dis) pula senaraikan pendaftaran asrama pada 3 Jan dan Program Transisi Tahun 1 selama empat minggu (minggu 1–2 kenal sekolah, minggu 3–4 asas membaca, menulis dan mengira).",
-   "angle": "Video panduan ibu bapa: patut atau tidak hantar anak lahir 2021 ke Tahun 1 (jimat yuran tadika vs kesediaan anak), cara mohon manual sebelum hujung tahun, dan apa perlu tanya sekolah tentang BAP RM200 (tarikh, wakil, dokumen). Jelas sebut tarikh agihan BAP belum diumumkan.",
-   "ideas": [
-    "BAP RM200 2027: Ibu Bapa Wajib Ambil Sendiri!",
-    "Anak Lahir 2021 Masuk Tahun 1: Patut Ke Tidak?",
-    "BAP 2027: Siapa Layak & Perlu Isi Borang Ke?",
-    "Terlepas Daftar Tahun 1 Online? Mohon Manual",
-    "Bajet Persekolahan 2027: Guna RM200 Dengan Bijak"
-   ],
-   "competition": {
-    "level": "sederhana",
-    "note": "Carian 17 Dis jumpa beberapa Shorts dan klip berita BM 'Belanjawan 2027: BAP RM200' (kebanyakan dari Okt). Sudut kosong: cara ambil BAP di sekolah, dokumen dibawa, dan pilihan masuk Tahun 1 umur 6.",
-    "checked": "17 Dis 2026"
-   },
-   "seo": {
-    "keywords": [
-     "bantuan awal persekolahan 2027",
-     "bap rm200 2027",
-     "tarikh bap 2027",
-     "cara ambil bap di sekolah",
-     "tahun 1 umur 6 tahun 2027"
-    ],
-    "tags": [
-     "bap 2027",
-     "bantuan awal persekolahan",
-     "rm200",
-     "kpm",
-     "belanjawan 2027",
-     "bantuan kerajaan",
-     "ibu bapa",
-     "tahun 1 2027"
-    ],
-    "hashtags": [
-     "#BAP2027",
-     "#BantuanAwalPersekolahan",
-     "#Belanjawan2027",
-     "#IbuBapa",
-     "#ImranWafi"
-    ],
-    "thumbs": [
-     "BAP RM200 2027",
-     "WAJIB AMBIL SENDIRI!",
-     "JANGAN TERLEPAS!"
-    ]
-   },
-   "shorts": [
-    {
-     "title": "BAP RM200: Kena Datang Sendiri!",
-     "hook": "Tahun depan BAP tak dihantar ke rumah, korang kena pergi sekolah sendiri.",
-     "beat": "Terangkan kenyataan PM 25 Nov: bantuan tidak dihantar ke rumah, ibu bapa ambil di sekolah dan jumpa guru; yang tak datang mungkin terlepas."
-    },
-    {
-     "title": "Kira: 3 Anak Sekolah Dapat Berapa?",
-     "hook": "Ada 3 anak sekolah? Ini jumlah BAP 2027 korang.",
-     "beat": "Kira atas skrin: RM200 × 3 = RM600, berbanding RM150 × 3 = RM450 pada 2026. Untuk murid Tahun 1 hingga Tingkatan 5 yang layak."
-    },
-    {
-     "title": "Anak Lahir 2021 Boleh Masuk Tahun 1",
-     "hook": "Anak korang lahir 2021? Dia boleh masuk Tahun 1 tahun depan.",
-     "beat": "Terangkan RUU Pendidikan (Pindaan) 2026 lulus 7 Dis, masuk umur 6 masih pilihan pada 2027–2028, tiada ujian saringan, dan permohonan manual dibuka hingga hujung 2026."
-    }
-   ],
-   "faq": [
-    {
-     "q": "BAP 2027 dapat berapa?",
-     "a": "RM200 seorang murid, naik daripada RM150 pada 2026."
-    },
-    {
-     "q": "Kena mohon ke?",
-     "a": "Tidak, eCentral menyatakan tiada borang permohonan kerana sekolah menyemak kelayakan ikut rekod murid."
-    },
-    {
-     "q": "Bila BAP 2027 dibayar?",
-     "a": "Tarikh agihan belum diumumkan KPM; sesi persekolahan 2027 bermula 4 Jan 2027."
-    },
-    {
-     "q": "Duit masuk akaun bank ke?",
-     "a": "Tidak, PM berkata bantuan tidak dihantar ke rumah dan ibu bapa perlu mengambilnya sendiri di sekolah."
-    },
-    {
-     "q": "Anak umur 6 tahun wajib masuk Tahun 1 ke?",
-     "a": "Tidak, untuk 2027 dan 2028 ia pilihan ibu bapa; keputusan sama ada diwajibkan akan dibuat selepas penilaian KPM."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Berapa BAP 2027 seorang murid?",
-     "o": [
-      "RM150",
-      "RM200",
-      "RM250"
-     ],
-     "a": 1
-    },
-    {
-     "q": "Anak lahir tahun berapa boleh pilih masuk Tahun 1 pada 2027?",
-     "o": [
-      "2021",
-      "2020",
-      "2022"
-     ],
-     "a": 0
-    },
-    {
-     "q": "Bagaimana BAP 2027 diterima?",
-     "o": [
-      "Masuk akaun bank automatik",
-      "Dihantar ke rumah",
-      "Ibu bapa ambil di sekolah"
-     ],
-     "a": 2
-    }
-   ],
-   "sources": [
-    {
-     "name": "RinggitPlus: Anak lahir 2021 masuk Tahun 1 (11 Dis 2026)",
-     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/anak-lahir-2021-boleh-masuk-tahun-satu-lebih-awal-berbaloi-atau-tidak.html"
-    },
-    {
-     "name": "RinggitPlus (26 Nov 2026)",
-     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/ibu-bapa-yang-tidak-datang-ke-sekolah-mungkin-terlepas-bap-rm200.html"
-    },
-    {
-     "name": "Berita RTM: BAP naik kepada RM200",
-     "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/bap-naik-kepada-rm200-manfaat-5-3-juta-murid/"
-    },
-    {
-     "name": "eCentral.my: BAP 2027",
-     "url": "https://ecentral.my/bap-2027/"
-    },
-    {
-     "name": "The Star (7 Dis 2026)",
-     "url": "https://www.thestar.com.my/news/nation/2026/12/07/six-year-olds-to-be-enrolled-into-year-one-in-stages-from-2027-says-education-ministry"
-    },
-    {
-     "name": "eCentral.my: Program Transisi Tahun 1 KPM",
-     "url": "https://ecentral.my/program-transisi-tahun-1-kpm/"
-    },
-    {
-     "name": "eCentral.my: Senarai bantuan kerajaan/pengumuman minggu ini (14 Dis 2026)",
-     "url": "https://ecentral.my/senarai-bantuan-kerajaan-pengumuman-minggu-ini-14-dis-2026/"
-    }
-   ]
-  },
-  {
-   "id": "bank-amaran-ai-agent",
-   "cat": "tutorial",
-   "status": "stabil",
-   "score": 70,
-   "prev_score": 73,
-   "icon": "shield",
-   "title": "Bank amaran: jangan bagi AI log masuk akaun bank korang",
-   "why": "Pada 11 Dis 2026, Persatuan Bank-Bank Malaysia (ABM) dan AIBIM keluarkan nasihat bersama supaya pengguna tidak beri butiran log masuk perbankan online kepada app AI, chatbot atau sambungan pelayar, kerana membenarkan ejen AI log masuk atau bertindak bagi pihak pengguna boleh membawa kepada akses dan transaksi tanpa kebenaran, terutama menjelang musim belanja hujung tahun (Malay Mail, 11 Dis). Bank juga tegaskan mereka tidak akan minta kata laluan, PIN atau OTP melalui telefon, e-mel atau aplikasi mesej, dan transaksi mencurigakan perlu dilapor segera kepada bank atau NSRC 997. Menurut KDN di Dewan Rakyat (25 Nov), 56,802 kes penipuan dalam talian dengan kerugian RM1.56 bilion direkodkan dalam 10 bulan pertama 2026.",
-   "angle": "Tutorial keselamatan santai: apa itu 'ejen AI', kenapa bank larang kongsi login dengan AI, apa yang selamat guna AI untuk kewangan (contoh buat bajet tanpa login), dan langkah segera jika dah terkongsi kata laluan.",
-   "ideas": [
-    "Jangan Bagi AI Login Akaun Bank Korang! Ini Sebabnya",
-    "Guna AI Untuk Kewangan: Yang Selamat vs Bahaya",
-    "Dah Terkongsi Password Bank? Buat 5 Benda Ni Segera",
-    "Sambungan Pelayar AI Boleh Curi Data Bank?",
-    "Scam RM1.56 Bilion 2026: Taktik AI Yang Perlu Tahu"
-   ],
-   "competition": {
-    "level": "tinggi",
-    "checked": "15 Dis 2026",
-    "note": "Carian 15 Dis hanya jumpa video Inggeris tentang bank AS menyekat ejen AI; tiada video BM tentang nasihat ABM/AIBIM 11 Dis. Sudut cara guna AI dengan selamat untuk bajet tanpa log masuk bank masih kosong."
-   },
-   "seo": {
-    "keywords": [
-     "ai akaun bank bahaya",
-     "amaran abm ai",
-     "jangan kongsi password bank",
-     "ejen ai perbankan online",
-     "guna ai untuk kewangan selamat"
-    ],
-    "tags": [
-     "keselamatan bank",
-     "ai malaysia",
-     "abm",
-     "perbankan online",
-     "scam ai",
-     "nsrc 997",
-     "chatbot ai",
-     "tips keselamatan"
-    ],
-    "hashtags": [
-     "#keselamatanbank",
-     "#aimalaysia",
-     "#awasscam",
-     "#perbankanonline",
-     "#tipskewangan"
-    ],
-    "thumbs": [
-     "JANGAN BAGI AI LOGIN",
-     "BANK DAH AMARAN",
-     "AKAUN BANK BAHAYA?"
-    ]
-   },
-   "shorts": [
-    {
-     "title": "Jangan Bagi AI Password Bank!",
-     "hook": "Korang pernah suruh AI check akaun bank? Stop dulu.",
-     "beat": "Terangkan nasihat ABM dan AIBIM 11 Dis: jangan beri login perbankan kepada app AI, chatbot atau sambungan pelayar kerana boleh berlaku transaksi tanpa kebenaran."
-    },
-    {
-     "title": "AI Untuk Duit: Boleh vs Jangan",
-     "hook": "AI boleh tolong bajet, tapi ada satu benda jangan sesekali buat.",
-     "beat": "Format senarai pantas: boleh minta AI susun bajet dengan angka sendiri; jangan beri kata laluan, PIN, OTP atau akses log masuk bank."
-    },
-    {
-     "title": "Terkongsi Password? Buat Ni",
-     "hook": "Terlepas bagi password bank? 3 langkah dalam 30 saat.",
-     "beat": "Tukar kata laluan, hubungi bank segera, dan lapor ke NSRC 997 jika ada transaksi pelik; ingatkan bank tak pernah minta OTP melalui mesej."
-    }
-   ],
-   "faq": [
-    {
-     "q": "Salah ke guna ChatGPT untuk urus duit?",
-     "a": "Boleh guna AI untuk rancang bajet, tetapi bank nasihat jangan beri butiran log masuk perbankan kepada mana-mana app AI."
-    },
-    {
-     "q": "Siapa yang keluarkan amaran ni?",
-     "a": "Persatuan Bank-Bank Malaysia (ABM) dan AIBIM dalam nasihat bersama pada 11 Dis 2026."
-    },
-    {
-     "q": "Kenapa bahaya bagi AI login bank?",
-     "a": "Menurut bank, ejen AI yang log masuk atau bertindak bagi pihak korang boleh membawa kepada akses dan transaksi tanpa kebenaran."
-    },
-    {
-     "q": "Bank ada call minta OTP, betul ke?",
-     "a": "Tidak; bank kata mereka tidak akan minta kata laluan, PIN atau OTP melalui telefon, e-mel atau aplikasi mesej."
-    },
-    {
-     "q": "Nak lapor transaksi pelik kat mana?",
-     "a": "Hubungi bank korang segera atau talian NSRC 997."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Bila ABM dan AIBIM keluarkan amaran tentang AI dan akaun bank?",
-     "o": [
-      "1 Dis 2026",
-      "11 Dis 2026",
-      "25 Nov 2026"
-     ],
-     "a": 1
-    },
-    {
-     "q": "Nombor talian NSRC untuk lapor scam ialah?",
-     "o": [
-      "999",
-      "15999",
-      "997"
-     ],
-     "a": 2
-    },
-    {
-     "q": "Berapa kerugian scam dalam talian 10 bulan pertama 2026 (KDN)?",
-     "o": [
-      "RM1.56 bilion",
-      "RM560 juta",
-      "RM7.33 bilion"
-     ],
-     "a": 0
-    }
-   ],
-   "sources": [
-    {
-     "name": "Malay Mail (11 Dis 2026)",
-     "url": "https://www.malaymail.com/news/malaysia/2026/12/11/let-ai-write-your-emails-not-manage-your-finances-malaysian-banks-warn-against-sharing-passwords-with-chatbots/246781"
-    },
-    {
-     "name": "The Star (11 Dis 2026)",
-     "url": "https://thestar.com.my/business/business-news/2026/12/11/banks-warn-customers-against-sharing-banking-credentials-with-ai-apps"
-    },
-    {
-     "name": "Lowyat.NET (11 Dis 2026)",
-     "url": "https://lowyat.net/2026/411397/banks-credentials-ai-apps-warning"
-    },
-    {
-     "name": "SoyaCincau (14 Dis 2026)",
-     "url": "https://soyacincau.com/2026/12/14/abm-malaysia-banks-warn-against-using-ai-access-online-banking-account-transactions/"
-    }
-   ]
-  },
-  {
-   "angle": "Tutorial perbandingan praktikal: pilihan bayar di luar negara (kad multi-mata wang, e-wallet, DuitNow QR app bank) dan cara semak kadar tukaran serta caj sebelum bayar. Ingatkan jangan simpan semua duit dalam satu e-wallet dan semak syarat kempen sebelum sertai.",
-   "app": {
-    "name": "Wise / Merchantrade Money / app bank (DuitNow QR)"
-   },
-   "cat": "tutorial",
-   "competition": {
-    "level": "tinggi",
-    "note": "Carian 17 Dis jumpa tutorial lama DuitNow QR dan bayar QRIS Indonesia; tiada video BM 60 hari terakhir yang bandingkan Wise, YouTrip, Merchantrade dan app bank untuk cuti hujung tahun.",
-    "checked": "17 Dis 2026"
-   },
-   "deadline": "Kempen cuti Wise: 16 Nov 2026–5 Jan 2027",
-   "faq": [
-    {
-     "a": "Boleh, pengguna Maybank, CIMB dan Hong Leong Bank boleh imbas DuitNow QR di kedai berlogo Alipay+ di China, Hong Kong, Korea Selatan, Filipina dan Laos sejak 28 Okt 2026.",
-     "q": "Boleh ke guna app bank Malaysia untuk scan QR di luar negara?"
-    },
-    {
-     "a": "Bank Islam dijangka menyertai, tetapi tarikhnya belum diumumkan.",
-     "q": "Bank Islam ada sekali tak?"
-    },
-    {
-     "a": "RM50,000 untuk semua pelanggan berdaftar di Malaysia, terpakai secara automatik mulai 24 Nov 2026.",
-     "q": "Had e-wallet Wise sekarang berapa?"
-    },
-    {
-     "a": "Had dinaikkan dari RM20,000 ke RM30,000 pada 18 Nov 2026, dan pengguna layak dinaik taraf automatik tanpa caj.",
-     "q": "Merchantrade Money had berapa?"
-    },
-    {
-     "a": "Laporan yang ada tidak nyatakan caj atau kadar tukaran, jadi semak paparan kadar dalam app sebelum sahkan bayaran.",
-     "q": "Ada caj ke bila scan QR di luar negara?"
-    }
-   ],
-   "icon": "card",
-   "id": "bayar-luar-negara-cuti-hujung-tahun",
-   "ideas": [
-    "5 Cara Bayar di Luar Negara Tanpa Tukar Duit",
-    "Scan QR di China Guna App Maybank? Ni Caranya",
-    "Wise vs Merchantrade: Mana Jimat Untuk Bercuti?",
-    "Kad Travel Baharu: iFAST vs Wise vs YouTrip",
-    "Tempah Grab Luar Negara Guna TNG: Tutorial"
-   ],
-   "prev_score": 72,
-   "quiz": [
-    {
-     "a": 1,
-     "o": [
-      "RM30,000",
-      "RM50,000",
-      "RM20,000"
-     ],
-     "q": "Berapa had baharu e-wallet Wise di Malaysia?"
-    },
-    {
-     "a": 0,
-     "o": [
-      "Alipay+",
-      "UnionPay",
-      "PayNow"
-     ],
-     "q": "Logo apa perlu ada di kedai untuk scan DuitNow QR di luar negara?"
-    },
-    {
-     "a": 2,
-     "o": [
-      "12 negara",
-      "30 negara",
-      "47 negara"
-     ],
-     "q": "TNG eWallet kini boleh tempah e-hailing di berapa negara?"
-    }
-   ],
-   "score": 70,
-   "seo": {
-    "hashtags": [
-     "#tipscuti",
-     "#ewallet",
-     "#duitnowqr",
-     "#bayarluarnegara",
-     "#jimatbercuti"
-    ],
-    "keywords": [
-     "cara bayar di luar negara guna ewallet",
-     "duitnow qr luar negara",
-     "wise malaysia had rm50000",
-     "merchantrade money luar negara",
-     "tng ewallet luar negara"
-    ],
-    "tags": [
-     "bayar luar negara",
-     "ewallet",
-     "duitnow qr",
-     "alipay+",
-     "wise malaysia",
-     "merchantrade",
-     "tng ewallet",
-     "tips cuti"
-    ],
-    "thumbs": [
-     "BAYAR LUAR NEGARA",
-     "TAK PAYAH TUKAR DUIT",
-     "SCAN QR JE!"
-    ]
-   },
-   "shorts": [
-    {
-     "beat": "Sejak 28 Okt, app Maybank, CIMB dan Hong Leong Bank boleh imbas QR di kedai berlogo Alipay+ di 5 destinasi. Tunjuk cara cari logo Alipay+ dan imbas dalam app.",
-     "hook": "Pergi China hujung tahun ni? Tak perlu download Alipay.",
-     "title": "Scan QR di China Guna App Bank"
-    },
-    {
-     "beat": "Wise naik ke RM50,000 (24 Nov) secara automatik; Merchantrade Money naik ke RM30,000 (18 Nov). Bandingkan untuk siapa sesuai dan ingatkan semak caj tukaran.",
-     "hook": "Dua e-wallet ni baru naikkan had. Mana satu untuk korang?",
-     "title": "Wise RM50K vs Merchantrade RM30K"
-    },
-    {
-     "beat": "Tak semak kadar tukaran sebelum bayar, simpan semua duit dalam satu app, dan sertai kempen tanpa baca syarat. Akhiri dengan tip semak logo Alipay+ sebelum imbas.",
-     "hook": "Ramai rugi duit tukaran masa bercuti sebab 3 benda ni.",
-     "title": "3 Silap Bayar Masa Bercuti"
-    }
-   ],
-   "sources": [
-    {
-     "name": "RinggitPlus (4 Dis 2026): YouTrip dibuka, tiada caj tukaran & 3% cashback",
-     "url": "https://ringgitplus.com/en/blog/travel/youtrip-opens-with-no-exchange-fees-and-3-cashback.html"
-    },
-    {
-     "name": "Lowyat.NET (2 Dis 2026): YouTrip dapat kelulusan BNM",
-     "url": "https://www.lowyat.net/2026/410737/youtrip-bnm-approval-early-access/"
-    },
-    {
-     "name": "Malay Mail (14 Dis 2026): Ringgit dibuka sedikit lemah",
-     "url": "https://www.malaymail.com/news/money/2026/12/14/ringgit-advances-against-major-currencies-held-in-check-by-resilient-us-dollar/247110"
-    },
-    {
-     "name": "Malay Mail (11 Dis 2026): Ringgit ditutup rendah",
-     "url": "https://www.malaymail.com/news/money/2026/12/11/ringgit-closes-lower-against-greenback-amid-us-fed-rate-hike-expectations/246877"
-    },
-    {
-     "name": "Lowyat.NET (9 Dis 2026): iFAST Pay dilancar",
-     "url": "https://www.lowyat.net/2026/411260/ifast-pay-malaysia-officially-launches/"
-    },
-    {
-     "name": "Bernama (9 Dis 2026): Kenanga jangka ringgit 4.15 hujung tahun",
-     "url": "https://www.bernama.com/tv/news.php?id=2645749"
-    },
-    {
-     "name": "Bernama (9 Dis 2026): ringgit ditutup 4.1310 sebelum keputusan Fed",
-     "url": "https://bernama.com/en/news.php?id=2646000"
-    },
-    {
-     "name": "The Star (4 Dis 2026, penutup ringgit)",
-     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/ringgit-ends-lower-against-us-dollar-as-cautious-sentiment-persists-ahead-of-fomc-meeting"
-    },
-    {
-     "name": "The Star (4 Dis 2026)",
-     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/ringgit-extends-losses-hits-fresh-one-year-low-against-us-dollar"
-    },
-    {
-     "name": "Free Malaysia Today (2 Dis 2026)",
-     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/02/ringgit-drops-to-one-year-low-on-tariff-concerns-outflows"
-    },
-    {
-     "name": "Lowyat.NET – Wise RM50,000 (24 Nov 2026)",
-     "url": "https://www.lowyat.net/2026/410326/wise-raise-e-wallet-limit-malaysia/"
-    },
-    {
-     "name": "The Star – Merchantrade (18 Nov 2026)",
-     "url": "https://www.thestar.com.my/business/business-news/2026/11/18/merchantrade-raises-e-wallet-limit-to-rm30000-ahead-of-year-end-travel-season"
-    },
-    {
-     "name": "Lowyat.NET – DuitNow QR luar negara (28 Okt 2026)",
-     "url": "https://www.lowyat.net/2026/408603/duitnow-qr-payments-overseas/"
-    },
-    {
-     "name": "Lowyat.NET – TNG e-hailing luar negara (5 Nov 2026)",
-     "url": "https://www.lowyat.net/2026/409262/tng-ewallet-overseas-ride-hailing/"
-    },
-    {
-     "name": "RinggitPlus – tinjauan Versa (25 Nov 2026)",
-     "url": "https://ringgitplus.com/en/blog/travel/savings-fund-year-end-trips-for-64-of-travellers.html"
-    },
-    {
-     "name": "RinggitPlus (9 Dis 2026): Kad iFAST Global",
-     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/kad-ifast-global-baharu-baki-terbiar-boleh-raih-sehingga-2-setahun.html"
-    },
-    {
-     "name": "CoinDesk (9 Dis 2026)",
-     "url": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected"
-    }
-   ],
-   "status": "stabil",
-   "title": "Cuti hujung tahun: bayar di luar negara guna e-wallet & app bank",
-   "why": "Menjelang cuti hujung tahun, pilihan bayar di luar negara makin banyak: Wise naikkan had e-wallet ke RM50,000 (24 Nov) dengan kempen cuti hingga 5 Jan 2027, Merchantrade naikkan had ke RM30,000 (18 Nov), dan app Maybank, CIMB serta Hong Leong boleh imbas QR Alipay+ di beberapa negara sejak 28 Okt (Lowyat.NET, The Star). YouTrip dibuka di Malaysia selepas kelulusan BNM pada 2 Dis: tiada caj tukaran (kadar pertengahan pasaran), 3% cashback untuk belian fizikal di luar negara dalam mata wang asing dengan had RM25 sebulan selama 6 bulan, dan had dompet RM20,000 yang tidak dilindungi PIDM (RinggitPlus, 4 Dis); iFAST Pay pula dilancar pada 9 Dis dengan kad Visa 9 mata wang (Lowyat.NET). Ringgit masih tertekan selepas Fed naikkan kadar pada 9 Dis, dibuka sekitar 4.1705/1750 setiap dolar AS pada 14 Dis (Malay Mail), jadi kos belanja luar negara perlu dikira betul-betul."
-  },
-  {
    "angle": "Video 'Fed naik kadar, emas tertekan: patut beli atau tunggu?': terangkan kaitan kadar faedah AS dengan harga emas, beza harga beli dan jual balik, dan beli berperingkat berbanding sekali gus. Tegaskan harga emas boleh terus turun naik, ini bukan nasihat pelaburan, dan jangan guna duit kecemasan.",
    "cat": "kewangan",
    "competition": {
@@ -3148,8 +2993,8 @@
    },
    "faq": [
     {
-     "a": "Menurut eCentral.my pada 5.59 petang 15 Dis, emas 999 sekitar RM497.23 segram dan 916 sekitar RM455.92 segram, belum termasuk upah dan premium kedai; semak harga kedai sebelum beli.",
-     "q": "Harga emas sekarang berapa segram?"
+     "q": "Harga emas sekarang berapa segram?",
+     "a": "Menurut eCentral.my pada 7.39 malam 16 Dis, emas 999 sekitar RM492.18 segram dan 916 sekitar RM451.29 segram, belum termasuk upah dan premium kedai; semak harga kedai sebelum beli."
     },
     {
      "q": "Kenapa harga emas jatuh?",
@@ -3177,7 +3022,7 @@
     "Harga Beli vs Jual Balik Emas: Jangan Tertipu",
     "Akaun Emas Bank vs Emas Fizikal: Mana Sesuai?"
    ],
-   "prev_score": 71,
+   "prev_score": 70,
    "quiz": [
     {
      "a": 2,
@@ -3344,7 +3189,203 @@
    ],
    "status": "stabil",
    "title": "Emas tertekan lepas Fed naik kadar: beli atau tunggu?",
-   "why": "Rates.my (16 Dis, 6.02 petang) catat emas 999.9 spot sekitar RM492.25 segram dan harga antarabangsa US$3,662 seauns, manakala emas 916 di kedai besar dijual sekitar RM572–RM575 segram tetapi dibeli balik hanya RM444.37, jadi jurang beli-jual masih besar. Harga emas tempatan terus lemah selepas Fed menaikkan kadar ke 4.00%–4.25% pada 9 Dis dan mengunjurkan kenaikan lagi pada 2027 (CoinDesk): emas spot jatuh 1.8% ke US$3,767.13 seauns pada 10 Dis (The Edge) dan sekitar US$3,665.84 pada 11 Dis, menuju kerugian mingguan kira-kira 3.3% (The Star, 11 Dis). Meltvalue (14 Dis, 6 petang) catat harga rujukan 999 sekitar RM495 segram dan 916 sekitar RM454 segram, turun kira-kira 2.1% dalam seminggu dan 3% dalam sebulan, berbanding sekitar RM700 pada Jan–Feb 2026 (The Star, 30 Nov). Harga rujukan ini belum termasuk upah dan premium kedai; Rates.my (3 Dis) catat harga beli 916 di kedai besar sekitar RM565–RM572 segram tetapi harga jual balik hanya RM443.54, jadi jurang beli dan jual balik besar. Halaman harga emas eCentral.my (dilihat sekitar 15 Dis) pula papar emas 999 sekitar RM500.07 segram dan 916 sekitar RM458.52 segram, sedikit lebih tinggi berbanding 14 Dis tetapi masih jauh bawah paras awal 2026. Pada 14 Dis, emas spot turun lagi 1% ke US$3,694.1 seauns kerana pasaran meletakkan peluang 83% Fed naikkan kadar lagi pada Januari (The Edge), tetapi halaman harga emas eCentral.my (dikemas kini 15 Dis, 5.59 petang) catat emas 999 naik 1.09% ke RM497.23 segram dan 916 ke RM455.92 segram."
+   "why": "Halaman harga emas eCentral.my (16 Dis, 7.39 malam) catat emas 999 turun 0.89% ke RM492.18 segram dan 916 ke RM451.29 segram, masih jauh di bawah paras sekitar RM700 pada awal 2026. Rates.my (16 Dis, 6.02 petang) catat emas 999.9 spot sekitar RM492.25 segram dan harga antarabangsa US$3,662 seauns, manakala emas 916 di kedai besar dijual sekitar RM572–RM575 segram tetapi dibeli balik hanya RM444.37, jadi jurang beli-jual masih besar. Harga emas tempatan terus lemah selepas Fed menaikkan kadar ke 4.00%–4.25% pada 9 Dis dan mengunjurkan kenaikan lagi pada 2027 (CoinDesk): emas spot jatuh 1.8% ke US$3,767.13 seauns pada 10 Dis (The Edge) dan sekitar US$3,665.84 pada 11 Dis, menuju kerugian mingguan kira-kira 3.3% (The Star, 11 Dis). Meltvalue (14 Dis, 6 petang) catat harga rujukan 999 sekitar RM495 segram dan 916 sekitar RM454 segram, turun kira-kira 2.1% dalam seminggu dan 3% dalam sebulan, berbanding sekitar RM700 pada Jan–Feb 2026 (The Star, 30 Nov). Harga rujukan ini belum termasuk upah dan premium kedai; Rates.my (3 Dis) catat harga beli 916 di kedai besar sekitar RM565–RM572 segram tetapi harga jual balik hanya RM443.54, jadi jurang beli dan jual balik besar. Halaman harga emas eCentral.my (dilihat sekitar 15 Dis) pula papar emas 999 sekitar RM500.07 segram dan 916 sekitar RM458.52 segram, sedikit lebih tinggi berbanding 14 Dis tetapi masih jauh bawah paras awal 2026. Pada 14 Dis, emas spot turun lagi 1% ke US$3,694.1 seauns kerana pasaran meletakkan peluang 83% Fed naikkan kadar lagi pada Januari (The Edge), tetapi halaman harga emas eCentral.my (dikemas kini 15 Dis, 5.59 petang) catat emas 999 naik 1.09% ke RM497.23 segram dan 916 ke RM455.92 segram."
+  },
+  {
+   "angle": "Tutorial perbandingan praktikal: pilihan bayar di luar negara (kad multi-mata wang, e-wallet, DuitNow QR app bank) dan cara semak kadar tukaran serta caj sebelum bayar. Ingatkan jangan simpan semua duit dalam satu e-wallet dan semak syarat kempen sebelum sertai.",
+   "app": {
+    "name": "Wise / Merchantrade Money / app bank (DuitNow QR)"
+   },
+   "cat": "tutorial",
+   "competition": {
+    "level": "tinggi",
+    "note": "Carian 17 Dis jumpa tutorial lama DuitNow QR dan bayar QRIS Indonesia; tiada video BM 60 hari terakhir yang bandingkan Wise, YouTrip, Merchantrade dan app bank untuk cuti hujung tahun.",
+    "checked": "17 Dis 2026"
+   },
+   "deadline": "Kempen cuti Wise: 16 Nov 2026–5 Jan 2027",
+   "faq": [
+    {
+     "a": "Boleh, pengguna Maybank, CIMB dan Hong Leong Bank boleh imbas DuitNow QR di kedai berlogo Alipay+ di China, Hong Kong, Korea Selatan, Filipina dan Laos sejak 28 Okt 2026.",
+     "q": "Boleh ke guna app bank Malaysia untuk scan QR di luar negara?"
+    },
+    {
+     "a": "Bank Islam dijangka menyertai, tetapi tarikhnya belum diumumkan.",
+     "q": "Bank Islam ada sekali tak?"
+    },
+    {
+     "a": "RM50,000 untuk semua pelanggan berdaftar di Malaysia, terpakai secara automatik mulai 24 Nov 2026.",
+     "q": "Had e-wallet Wise sekarang berapa?"
+    },
+    {
+     "a": "Had dinaikkan dari RM20,000 ke RM30,000 pada 18 Nov 2026, dan pengguna layak dinaik taraf automatik tanpa caj.",
+     "q": "Merchantrade Money had berapa?"
+    },
+    {
+     "a": "Laporan yang ada tidak nyatakan caj atau kadar tukaran, jadi semak paparan kadar dalam app sebelum sahkan bayaran.",
+     "q": "Ada caj ke bila scan QR di luar negara?"
+    }
+   ],
+   "icon": "card",
+   "id": "bayar-luar-negara-cuti-hujung-tahun",
+   "ideas": [
+    "5 Cara Bayar di Luar Negara Tanpa Tukar Duit",
+    "Scan QR di China Guna App Maybank? Ni Caranya",
+    "Wise vs Merchantrade: Mana Jimat Untuk Bercuti?",
+    "Kad Travel Baharu: iFAST vs Wise vs YouTrip",
+    "Tempah Grab Luar Negara Guna TNG: Tutorial"
+   ],
+   "prev_score": 70,
+   "quiz": [
+    {
+     "a": 1,
+     "o": [
+      "RM30,000",
+      "RM50,000",
+      "RM20,000"
+     ],
+     "q": "Berapa had baharu e-wallet Wise di Malaysia?"
+    },
+    {
+     "a": 0,
+     "o": [
+      "Alipay+",
+      "UnionPay",
+      "PayNow"
+     ],
+     "q": "Logo apa perlu ada di kedai untuk scan DuitNow QR di luar negara?"
+    },
+    {
+     "a": 2,
+     "o": [
+      "12 negara",
+      "30 negara",
+      "47 negara"
+     ],
+     "q": "TNG eWallet kini boleh tempah e-hailing di berapa negara?"
+    }
+   ],
+   "score": 69,
+   "seo": {
+    "hashtags": [
+     "#tipscuti",
+     "#ewallet",
+     "#duitnowqr",
+     "#bayarluarnegara",
+     "#jimatbercuti"
+    ],
+    "keywords": [
+     "cara bayar di luar negara guna ewallet",
+     "duitnow qr luar negara",
+     "wise malaysia had rm50000",
+     "merchantrade money luar negara",
+     "tng ewallet luar negara"
+    ],
+    "tags": [
+     "bayar luar negara",
+     "ewallet",
+     "duitnow qr",
+     "alipay+",
+     "wise malaysia",
+     "merchantrade",
+     "tng ewallet",
+     "tips cuti"
+    ],
+    "thumbs": [
+     "BAYAR LUAR NEGARA",
+     "TAK PAYAH TUKAR DUIT",
+     "SCAN QR JE!"
+    ]
+   },
+   "shorts": [
+    {
+     "beat": "Sejak 28 Okt, app Maybank, CIMB dan Hong Leong Bank boleh imbas QR di kedai berlogo Alipay+ di 5 destinasi. Tunjuk cara cari logo Alipay+ dan imbas dalam app.",
+     "hook": "Pergi China hujung tahun ni? Tak perlu download Alipay.",
+     "title": "Scan QR di China Guna App Bank"
+    },
+    {
+     "beat": "Wise naik ke RM50,000 (24 Nov) secara automatik; Merchantrade Money naik ke RM30,000 (18 Nov). Bandingkan untuk siapa sesuai dan ingatkan semak caj tukaran.",
+     "hook": "Dua e-wallet ni baru naikkan had. Mana satu untuk korang?",
+     "title": "Wise RM50K vs Merchantrade RM30K"
+    },
+    {
+     "beat": "Tak semak kadar tukaran sebelum bayar, simpan semua duit dalam satu app, dan sertai kempen tanpa baca syarat. Akhiri dengan tip semak logo Alipay+ sebelum imbas.",
+     "hook": "Ramai rugi duit tukaran masa bercuti sebab 3 benda ni.",
+     "title": "3 Silap Bayar Masa Bercuti"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RinggitPlus (4 Dis 2026): YouTrip dibuka, tiada caj tukaran & 3% cashback",
+     "url": "https://ringgitplus.com/en/blog/travel/youtrip-opens-with-no-exchange-fees-and-3-cashback.html"
+    },
+    {
+     "name": "Lowyat.NET (2 Dis 2026): YouTrip dapat kelulusan BNM",
+     "url": "https://www.lowyat.net/2026/410737/youtrip-bnm-approval-early-access/"
+    },
+    {
+     "name": "Malay Mail (14 Dis 2026): Ringgit dibuka sedikit lemah",
+     "url": "https://www.malaymail.com/news/money/2026/12/14/ringgit-advances-against-major-currencies-held-in-check-by-resilient-us-dollar/247110"
+    },
+    {
+     "name": "Malay Mail (11 Dis 2026): Ringgit ditutup rendah",
+     "url": "https://www.malaymail.com/news/money/2026/12/11/ringgit-closes-lower-against-greenback-amid-us-fed-rate-hike-expectations/246877"
+    },
+    {
+     "name": "Lowyat.NET (9 Dis 2026): iFAST Pay dilancar",
+     "url": "https://www.lowyat.net/2026/411260/ifast-pay-malaysia-officially-launches/"
+    },
+    {
+     "name": "Bernama (9 Dis 2026): Kenanga jangka ringgit 4.15 hujung tahun",
+     "url": "https://www.bernama.com/tv/news.php?id=2645749"
+    },
+    {
+     "name": "Bernama (9 Dis 2026): ringgit ditutup 4.1310 sebelum keputusan Fed",
+     "url": "https://bernama.com/en/news.php?id=2646000"
+    },
+    {
+     "name": "The Star (4 Dis 2026, penutup ringgit)",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/ringgit-ends-lower-against-us-dollar-as-cautious-sentiment-persists-ahead-of-fomc-meeting"
+    },
+    {
+     "name": "The Star (4 Dis 2026)",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/ringgit-extends-losses-hits-fresh-one-year-low-against-us-dollar"
+    },
+    {
+     "name": "Free Malaysia Today (2 Dis 2026)",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/02/ringgit-drops-to-one-year-low-on-tariff-concerns-outflows"
+    },
+    {
+     "name": "Lowyat.NET – Wise RM50,000 (24 Nov 2026)",
+     "url": "https://www.lowyat.net/2026/410326/wise-raise-e-wallet-limit-malaysia/"
+    },
+    {
+     "name": "The Star – Merchantrade (18 Nov 2026)",
+     "url": "https://www.thestar.com.my/business/business-news/2026/11/18/merchantrade-raises-e-wallet-limit-to-rm30000-ahead-of-year-end-travel-season"
+    },
+    {
+     "name": "Lowyat.NET – DuitNow QR luar negara (28 Okt 2026)",
+     "url": "https://www.lowyat.net/2026/408603/duitnow-qr-payments-overseas/"
+    },
+    {
+     "name": "Lowyat.NET – TNG e-hailing luar negara (5 Nov 2026)",
+     "url": "https://www.lowyat.net/2026/409262/tng-ewallet-overseas-ride-hailing/"
+    },
+    {
+     "name": "RinggitPlus – tinjauan Versa (25 Nov 2026)",
+     "url": "https://ringgitplus.com/en/blog/travel/savings-fund-year-end-trips-for-64-of-travellers.html"
+    },
+    {
+     "name": "RinggitPlus (9 Dis 2026): Kad iFAST Global",
+     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/kad-ifast-global-baharu-baki-terbiar-boleh-raih-sehingga-2-setahun.html"
+    },
+    {
+     "name": "CoinDesk (9 Dis 2026)",
+     "url": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected"
+    }
+   ],
+   "status": "stabil",
+   "title": "Cuti hujung tahun: bayar di luar negara guna e-wallet & app bank",
+   "why": "Menjelang cuti hujung tahun, pilihan bayar di luar negara makin banyak: Wise naikkan had e-wallet ke RM50,000 (24 Nov) dengan kempen cuti hingga 5 Jan 2027, Merchantrade naikkan had ke RM30,000 (18 Nov), dan app Maybank, CIMB serta Hong Leong boleh imbas QR Alipay+ di beberapa negara sejak 28 Okt (Lowyat.NET, The Star). YouTrip dibuka di Malaysia selepas kelulusan BNM pada 2 Dis: tiada caj tukaran (kadar pertengahan pasaran), 3% cashback untuk belian fizikal di luar negara dalam mata wang asing dengan had RM25 sebulan selama 6 bulan, dan had dompet RM20,000 yang tidak dilindungi PIDM (RinggitPlus, 4 Dis); iFAST Pay pula dilancar pada 9 Dis dengan kad Visa 9 mata wang (Lowyat.NET). Ringgit masih tertekan selepas Fed naikkan kadar pada 9 Dis, dibuka sekitar 4.1705/1750 setiap dolar AS pada 14 Dis (Malay Mail), jadi kos belanja luar negara perlu dikira betul-betul."
   }
  ],
  "upcoming": [
@@ -3353,7 +3394,7 @@
    "date": "Pertengahan Dis 2026",
    "label": "Pengumuman agihan pendapatan (dividen) ASB 2026 dijangka",
    "lead": 7,
-   "note": "Anggaran berdasarkan tahun lepas: ASB 2025 diumum 19 Dis 2025 (5.75 sen seunit). Setakat pagi 17 Dis 2026 tarikh rasmi belum diumumkan; nilai pelaburan boleh turun naik.",
+   "note": "Anggaran berdasarkan tahun lepas: ASB 2025 diumum 19 Dis 2025 (5.75 sen seunit). Setakat petang 17 Dis 2026 tarikh rasmi belum diumumkan; nilai pelaburan boleh turun naik.",
    "when": "2026-12-19",
    "topic": "dividen-asb-2026"
   },
@@ -3377,7 +3418,7 @@
    "date": "31 Dis 2026",
    "label": "Baki SARA 2026 luput; tarikh akhir belanja pelepasan cukai & caruman PRS YA2026",
    "lead": 10,
-   "note": "Video 'guna baki SARA sebelum hangus' dan 'belanja pelepasan cukai sebelum 31 Dis'. Caruman PRS sehingga RM3,000 juga mesti dibuat sebelum 31 Dis untuk YA2026, penyedia mungkin tutup lebih awal (RinggitPlus, 14 Dis). Promosi ShopeePay Money+ 5% juga tamat (Rates.my). Baucar harian ShopeePay pula tamat 25 Dis (SAYS, kandungan tajaan).",
+   "note": "Video 'guna baki SARA sebelum hangus' dan 'belanja pelepasan cukai sebelum 31 Dis'. Caruman PRS sehingga RM3,000 juga mesti dibuat sebelum 31 Dis untuk YA2026, penyedia mungkin tutup lebih awal (RinggitPlus, 14 Dis). Promosi ShopeePay Money+ 5% juga tamat (Rates.my). Baucar harian ShopeePay pula tamat 25 Dis (SAYS, kandungan tajaan). Pengecualian bil elektrik sehingga 800kWh juga tamat 31 Dis kecuali dilanjutkan.",
    "topic": "sara-guna-sebelum-31-dis",
    "when": "2026-12-31"
   },
@@ -3392,18 +3433,19 @@
   {
    "approx": true,
    "date": "1 Jan 2027",
-   "label": "Duti setem rumah pertama dikecualikan; Simpanan Asas KWSP jadi RM300,000; penyata e-mel Maybank tidak lagi automatik",
+   "label": "Duti setem rumah pertama dikecualikan; Simpanan Asas KWSP RM300,000; tambang KLIA Ekspres RM65; notis jawatan kosong MYFutureJobs (2 Jan)",
    "lead": 10,
-   "note": "LHDN jangka perintah duti setem diwarta sebelum 31 Dis untuk kuat kuasa 1 Jan (Malay Mail, 3 Dis); Simpanan Asas KWSP umur 60 naik ke RM300,000 pada 1 Jan 2027 (RinggitPlus, 4 Dis); MediAsas dijadual dibuka kepada orang ramai Januari 2027 (BNM). Mulai 1 Jan 2027 juga, penyata bulanan akaun semasa/simpanan Maybank tidak lagi dihantar automatik melalui e-mel; aktifkan semula dalam MAE atau Maybank2u jika perlu (notis Maybank).",
-   "when": "2027-01-01"
+   "note": "LHDN jangka perintah duti setem diwarta sebelum 31 Dis untuk kuat kuasa 1 Jan (Malay Mail, 3 Dis); Simpanan Asas KWSP umur 60 naik ke RM300,000 pada 1 Jan 2027 (RinggitPlus, 4 Dis); MediAsas dijadual dibuka kepada orang ramai Januari 2027 (BNM). Mulai 1 Jan 2027 juga, penyata bulanan akaun semasa/simpanan Maybank tidak lagi dihantar automatik melalui e-mel; aktifkan semula dalam MAE atau Maybank2u jika perlu (notis Maybank). Tambang KLIA Ekspres/Transit dewasa sehala naik ke RM65 (NST); majikan terlibat mesti maklum jawatan kosong melalui MYFutureJobs mulai 2 Jan 2027 (The Star, 11 Dis).",
+   "when": "2027-01-01",
+   "topic": "perubahan-duit-jan-2027"
   },
   {
-   "date": "4 Jan 2027",
-   "when": "2027-01-04",
+   "date": "10–11 Jan 2027",
+   "when": "2027-01-10",
    "lead": 10,
    "topic": "bap-rm200-2027",
-   "label": "Sesi persekolahan 2027 bermula; BAP RM200 dijangka diagih selepas sekolah dibuka",
-   "note": "Tarikh agihan BAP belum diumumkan KPM; ibu bapa perlu ambil sendiri di sekolah (RinggitPlus, 26 Nov; eCentral)."
+   "label": "BAP RM200 mula diagih di sekolah (Kumpulan A 10 Jan, Kumpulan B 11 Jan)",
+   "note": "Agihan hingga 28 Feb 2027; tunai diserah dalam sesi pertemuan sekolah dengan ibu bapa atau penjaga (Bernama/Kosmo, 16 Dis). Sesi persekolahan 2027 bermula minggu sebelumnya."
   },
   {
    "date": "12 Jan 2027",
@@ -3414,5 +3456,5 @@
    "note": "Diskaun untuk dewasa warganegara, perjalanan 12 Dis 2026–12 Jan 2027 (Bernama, 9 Dis); jualan tiket TBC dan Raya belum dibuka (The Star, 13 Dis)."
   }
  ],
- "updated_label": "17 Dis 2026, 7 pagi"
+ "updated_label": "17 Dis 2026, 7 petang"
 }
