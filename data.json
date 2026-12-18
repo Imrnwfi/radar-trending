@@ -339,13 +339,17 @@
   {
    "id": "tng",
    "ideas": [
-    "Caj TNG 0.5% Mulai 1 Jan: Pembeli Kena Bayar?",
+    "TNG Kata Caj 0.5% Tetap Jalan: Apa Jadi 1 Jan?",
     "Peniaga Kecil: Cara Semak Layak Rebat RM4,000",
     "Kedai Tolak TNG Mulai Januari? Ini Hak Pembeli"
    ],
    "name": "TNG eWallet",
    "seg": "ewallet",
    "sources": [
+    {
+     "name": "FMT (18 Dis 2026): Kerajaan tak campur urusan Touch 'n Go",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/18/kerajaan-tekan-keselamatan-siber-tak-campur-urusan-touch-n-go"
+    },
     {
      "name": "Mothership (17 Dis 2026): Caj peniaga TNG",
      "url": "https://mothership.sg/2026/12/touch-n-go-merchant-fees/"
@@ -405,7 +409,7 @@
    ],
    "url": "https://www.tngdigital.com.my",
    "what": "E-wallet utama Malaysia untuk tol, parkir, bayar QR, bil dan pelaburan GOfinance.",
-   "why": "Kajian Ipsos 2026 dapati 81% rakyat Malaysia guna e-wallet, dan Touch 'n Go kekal paling dominan dengan lebih 27 juta pengguna disahkan. Pada 2 Nov 2026, TNG lancar kad bisnes digital RM49.90 yang boleh kongsi maklumat melalui NFC/QR dan juga bayar tol serta parkir; pada 5 Nov ia lancar tempahan e-hailing luar negara di 47 negara melalui Alipay+. The Rakyat Post (19 Nov 2026) lapor TNG Digital ada 26 juta pengguna disahkan dan 13.5 juta pengguna aktif bulanan; GO+ menawarkan unjuran pulangan sehingga 3.2% setahun yang dikreditkan harian, tetapi ia produk pelaburan (dana pasaran wang Principal e-Cash) yang tidak dilindungi PIDM. Pada 8 Dis 2026, PayLater TNG Digital menjadi penyedia BNPL kedua yang mendapat lesen Suruhanjaya Kredit Pengguna di bawah Akta Kredit Pengguna 2025, selepas SPayLater (Berita RTM, 9 Dis). Pada 10 Dis 2026, TNG Digital umum caj peniaga (MDR) 0.5% untuk bayaran QR dan pautan bayaran TNG eWallet mulai 1 Jan 2027; peniaga dengan RM4,000 ke bawah sebulan dapat rebat penuh dan surcaj kepada pembeli dilarang (Malay Mail, 10 Dis), manakala FOMCA gesa pengecualian dikekalkan untuk peniaga kecil (The Star, 12 Dis). Pada 12 Dis 2026, Lowyat.NET memetik Bloomberg melaporkan TNG Digital bersiap untuk IPO seawal 2027 yang boleh mengumpul sehingga US$1 bilion (kira-kira RM4.17 bilion), dibantu CIMB, Citigroup, RHB dan UBS; ia belum dimuktamadkan. RinggitPlus (14 Dis) ringkaskan caj MDR itu sebagai 50 sen bagi setiap RM100 transaksi peniaga. Pada 15–16 Dis, notis 'tunai sahaja, tiada TNG' mula tular di beberapa kedai kopi; ACCCIM minta caj ditangguh, dan Lim Guan Eng gesa BNM minta had rebat dinaikkan ke RM500,000 setahun sambil menyebut TNG ada 26 juta pengguna disahkan (The Rakyat Post, 16 Dis; NST, 16 Dis). TNG eWallet juga jadi destinasi tebusan mata app Sahabat MADANI yang tular minggu ini (eCentral.my). Pada 17 Dis 2026, Gerakan Pengguna Malaysia (MCM) pula gesa TNG Digital pertimbang semula caj 0.5% peniaga, dan Timbalan Presiden MCA Mah Hang Soon minta ia ditangguh untuk dikaji (Focus Malaysia; theSun, 16 Dis). Mothership (17 Dis 2026) pula lapor TNG diterima di lebih 2.3 juta titik bayaran peniaga, dan laman TNG beri amaran peniaga yang kenakan surcaj boleh digantung akaunnya; Lim Guan Eng dakwa TNG jangka kutip tambahan RM500 juta pada 2027 daripada caj itu (dakwaan, belum disahkan TNG)."
+   "why": "Pada 18 Dis 2026, CEO TNG Digital Alan Ni berkata caj MDR 0.5% peniaga mulai 1 Jan 2027 tidak akan ditangguh atau dikurangkan; daripada kira-kira 500,000 peniaga aktif bulanan, sekitar 60% di bawah RM4,000 sebulan (tidak dicaj) dan kira-kira 36% terkesan, manakala Timbalan Menteri Kewangan Liew Chin Tong kata kerajaan tidak menentukan harga komersial penyedia pembayaran dan persatuan penjaja ugut berhenti terima QR TNG (FMT, 18 Dis). Kajian Ipsos 2026 dapati 81% rakyat Malaysia guna e-wallet, dan Touch 'n Go kekal paling dominan dengan lebih 27 juta pengguna disahkan. Pada 2 Nov 2026, TNG lancar kad bisnes digital RM49.90 yang boleh kongsi maklumat melalui NFC/QR dan juga bayar tol serta parkir; pada 5 Nov ia lancar tempahan e-hailing luar negara di 47 negara melalui Alipay+. The Rakyat Post (19 Nov 2026) lapor TNG Digital ada 26 juta pengguna disahkan dan 13.5 juta pengguna aktif bulanan; GO+ menawarkan unjuran pulangan sehingga 3.2% setahun yang dikreditkan harian, tetapi ia produk pelaburan (dana pasaran wang Principal e-Cash) yang tidak dilindungi PIDM. Pada 8 Dis 2026, PayLater TNG Digital menjadi penyedia BNPL kedua yang mendapat lesen Suruhanjaya Kredit Pengguna di bawah Akta Kredit Pengguna 2025, selepas SPayLater (Berita RTM, 9 Dis). Pada 10 Dis 2026, TNG Digital umum caj peniaga (MDR) 0.5% untuk bayaran QR dan pautan bayaran TNG eWallet mulai 1 Jan 2027; peniaga dengan RM4,000 ke bawah sebulan dapat rebat penuh dan surcaj kepada pembeli dilarang (Malay Mail, 10 Dis), manakala FOMCA gesa pengecualian dikekalkan untuk peniaga kecil (The Star, 12 Dis). Pada 12 Dis 2026, Lowyat.NET memetik Bloomberg melaporkan TNG Digital bersiap untuk IPO seawal 2027 yang boleh mengumpul sehingga US$1 bilion (kira-kira RM4.17 bilion), dibantu CIMB, Citigroup, RHB dan UBS; ia belum dimuktamadkan. RinggitPlus (14 Dis) ringkaskan caj MDR itu sebagai 50 sen bagi setiap RM100 transaksi peniaga. Pada 15–16 Dis, notis 'tunai sahaja, tiada TNG' mula tular di beberapa kedai kopi; ACCCIM minta caj ditangguh, dan Lim Guan Eng gesa BNM minta had rebat dinaikkan ke RM500,000 setahun sambil menyebut TNG ada 26 juta pengguna disahkan (The Rakyat Post, 16 Dis; NST, 16 Dis). TNG eWallet juga jadi destinasi tebusan mata app Sahabat MADANI yang tular minggu ini (eCentral.my). Pada 17 Dis 2026, Gerakan Pengguna Malaysia (MCM) pula gesa TNG Digital pertimbang semula caj 0.5% peniaga, dan Timbalan Presiden MCA Mah Hang Soon minta ia ditangguh untuk dikaji (Focus Malaysia; theSun, 16 Dis). Mothership (17 Dis 2026) pula lapor TNG diterima di lebih 2.3 juta titik bayaran peniaga, dan laman TNG beri amaran peniaga yang kenakan surcaj boleh digantung akaunnya; Lim Guan Eng dakwa TNG jangka kutip tambahan RM500 juta pada 2027 daripada caj itu (dakwaan, belum disahkan TNG)."
   },
   {
    "id": "shopeepay",
@@ -1033,11 +1037,223 @@
    }
   },
   {
+   "id": "tng-caj-mdr-qr-2027",
+   "cat": "kewangan",
+   "status": "panas",
+   "score": 96,
+   "icon": "card",
+   "app": {
+    "name": "TNG eWallet",
+    "url": "https://www.tngdigital.com.my"
+   },
+   "deadline": "Caj MDR 0.5% untuk peniaga bermula 1 Jan 2027 (tinggal 14 hari); TNG kata tiada penangguhan",
+   "title": "TNG eWallet caj peniaga 0.5% mulai 1 Jan: pembeli kena bayar lebih ke?",
+   "why": "Pada 18 Dis 2026, CEO TNG Digital Alan Ni berkata caj peniaga (MDR) 0.5% tidak akan ditangguh atau dikurangkan ke 0.25% atau 0.2%; daripada kira-kira 500,000 peniaga aktif bulanan, sekitar 60% berurus niaga bawah RM4,000 sebulan (tidak dicaj) dan kira-kira 36% akan terkesan, manakala Timbalan Menteri Kewangan Liew Chin Tong kata kerajaan tidak akan menentukan harga komersial penyedia pembayaran dan fokusnya keselamatan siber (FMT, 18 Dis). Gabungan Persatuan Penjaja dan Peniaga Malaysia pula kata ahlinya mungkin berhenti terima QR TNG jika tiada pengecualian atau kadar lebih rendah (FMT; Harian Metro, 18 Dis), selepas notis 'tunai sahaja, tiada TNG' tular di beberapa kedai kopi dan desakan MCM, MCA, ACCCIM serta Lim Guan Eng supaya caj ditangguh atau had rebat dinaikkan ke RM500,000 setahun (Focus Malaysia, 17 Dis; NST/The Rakyat Post, 16 Dis). Mulai 1 Jan 2027, bayaran QR dan pautan bayaran TNG eWallet dicaj 0.5% kepada peniaga (contoh RM0.25 untuk RM50); peniaga RM4,000 ke bawah sebulan dapat rebat penuh automatik sebelum 20 hari bulan berikutnya, derma kepada badan kebajikan dan rumah ibadat diluluskan dikecualikan, dan surcaj kepada pembeli dilarang di bawah fasal 4.5 perjanjian peniaga (Malay Mail, 10 Dis; Lowyat.NET, 11 Dis; SoyaCincau, 11 Dis). Mothership (17 Dis) lapor TNG diterima di lebih 2.3 juta titik bayaran, dan peniaga yang kenakan surcaj boleh digantung akaunnya; menurut Alan Ni, peniaga yang beralih ke penyedia lain tidak dicaj untuk bertukar.",
+   "angle": "Video penerang untuk pengguna DAN peniaga kecil: pembeli tak patut kena caj tambahan, siapa yang dapat rebat RM4,000, kira berapa sebenarnya kos peniaga, dan bandingkan dengan kadar e-wallet lain. Sudut 'kalau kedai minta tambah 50 sen, buat apa?' paling mudah viral.",
+   "ideas": [
+    "TNG Caj 0.5% Mulai 1 Jan: Pembeli Kena Bayar Ke?",
+    "Peniaga Kecil Bawah RM4,000 Sebulan: Caj TNG Percuma?",
+    "Kedai Tambah Caj Bila Bayar e-Wallet? Ini Hak Korang",
+    "Kira Betul-Betul: Caj MDR TNG vs Boost vs ShopeePay",
+    "TNG Tak Tangguh Caj 0.5%: Apa Peniaga Boleh Buat?"
+   ],
+   "competition": {
+    "level": "tinggi",
+    "note": "Carian 17 Dis jumpa beberapa video dan Shorts berbahasa Cina (termasuk kedai kopi tolak TNG), tetapi tiada video BM 60 hari terakhir yang terangkan caj ini. Sudut BM 'kedai tulis tunai sahaja, pembeli buat apa?' dan kira rebat RM4,000 masih kosong.",
+    "checked": "17 Dis 2026"
+   },
+   "seo": {
+    "keywords": [
+     "caj tng ewallet 0.5",
+     "mdr tng ewallet 2027",
+     "caj qr peniaga tng",
+     "rebat rm4000 tng",
+     "surcaj ewallet kedai"
+    ],
+    "tags": [
+     "tng ewallet",
+     "caj mdr",
+     "duitnow qr",
+     "peniaga kecil",
+     "e-wallet malaysia",
+     "touch n go",
+     "caj 0.5 peratus",
+     "bayar qr"
+    ],
+    "hashtags": [
+     "#tngewallet",
+     "#cajmdr",
+     "#duitnowqr",
+     "#peniagakecil",
+     "#ewallet"
+    ],
+    "thumbs": [
+     "TNG CAJ 0.5%!",
+     "PEMBELI KENA BAYAR?",
+     "BAWAH RM4K PERCUMA"
+    ]
+   },
+   "shorts": [
+    {
+     "title": "Caj TNG 0.5%: Pembeli Kena Bayar?",
+     "hook": "Kedai minta tambah duit bila korang scan TNG? Tunggu dulu.",
+     "beat": "Mulai 1 Jan 2027 caj 0.5% dikenakan pada peniaga, bukan pembeli, dan perjanjian peniaga TNG larang surcaj untuk bayaran e-wallet."
+    },
+    {
+     "title": "Peniaga Bawah RM4,000 Sebulan, Dengar Ni",
+     "hook": "Gerai kecil? Korang mungkin tak bayar satu sen pun.",
+     "beat": "Terima RM4,000 atau kurang sebulan melalui TNG eWallet, caj dipotong dulu tapi dipulangkan penuh secara automatik sebelum 20 hari bulan berikutnya."
+    },
+    {
+     "title": "TNG Kata Caj 0.5% Tetap Jalan",
+     "hook": "Ramai bantah, tapi TNG kata caj tak ditangguh.",
+     "beat": "Ringkas kenyataan 18 Dis: tiada penangguhan, kira-kira 60% peniaga bawah RM4,000 sebulan tak dicaj, 36% terkesan; pembeli tetap tak boleh dikenakan surcaj."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Lepas 1 Jan, kalau aku bayar guna TNG kat kedai, kena caj ke?",
+     "a": "Tidak, caj 0.5% dikenakan pada peniaga dan peniaga tidak dibenarkan tambah surcaj kepada pembeli untuk bayaran e-wallet."
+    },
+    {
+     "q": "Berapa sebenarnya caj MDR TNG ni?",
+     "a": "0.5% setiap transaksi melalui QR atau pautan bayaran TNG eWallet, contohnya 25 sen untuk bayaran RM50."
+    },
+    {
+     "q": "Peniaga kecil kena bayar juga ke?",
+     "a": "Peniaga yang terima RM4,000 atau kurang sebulan melalui TNG eWallet dapat rebat penuh secara automatik pada bulan berikutnya."
+    },
+    {
+     "q": "Kena isi borang untuk dapat rebat tu ke?",
+     "a": "Tidak, kelayakan dinilai setiap bulan dan rebat dikreditkan secara automatik sebelum 20 hari bulan berikutnya."
+    },
+    {
+     "q": "Betul ke TNG akan tangguh caj ni sebab ramai bantah?",
+     "a": "Setakat 18 Dis 2026 CEO TNG Digital kata caj 0.5% tidak akan ditangguh atau dikurangkan, dan kerajaan kata ia tidak akan campur tangan dalam harga komersial itu."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Berapa kadar caj MDR TNG eWallet untuk peniaga mulai 1 Jan 2027?",
+     "o": [
+      "1.0%",
+      "0.5%",
+      "2.5%"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Peniaga dapat rebat penuh jika jualan TNG sebulan tidak melebihi?",
+     "o": [
+      "RM4,000",
+      "RM10,000",
+      "RM25,000"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Siapa yang menanggung caj MDR 0.5% TNG?",
+     "o": [
+      "Pembeli",
+      "Bank Negara",
+      "Peniaga"
+     ],
+     "a": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "FMT (18 Dis 2026): Kerajaan tak campur urusan Touch 'n Go, CEO kata tiada penangguhan",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/18/kerajaan-tekan-keselamatan-siber-tak-campur-urusan-touch-n-go"
+    },
+    {
+     "name": "Harian Metro (Dis 2026): Persatuan penjaja arah ahli boikot TNG jika caj kekal",
+     "url": "https://www.hmetro.com.my/utama/2026/12/1450051/persatuan-penjaja-arah-ahli-boikot-tng-jika-caj-05-peratus-kekal"
+    },
+    {
+     "name": "Mothership (17 Dis 2026): Peniaga TNG pertimbang tunai",
+     "url": "https://mothership.sg/2026/12/touch-n-go-merchant-fees/"
+    },
+    {
+     "name": "NST: Penjaja ugut boikot TNG",
+     "url": "https://www.nst.com.my/news/nation/2026/12/1601233/hawkers-threaten-boycott-tng-over-05pc-merchant-fee"
+    },
+    {
+     "name": "theSun: Kerajaan digesa kaji caj TNG (16 Dis 2026)",
+     "url": "https://thesun.my/business/local-business/govt-urged-to-review-tng-digital-fees-to-ease-burden-on-small-businesses/"
+    },
+    {
+     "name": "Focus Malaysia: MCM gesa TNG pertimbang semula caj 0.5% (17 Dis 2026)",
+     "url": "https://focusmalaysia.my/mcm-urges-touch-n-go-to-reconsider-0-5-merchant-qr-payment-fee/"
+    },
+    {
+     "name": "NST (16 Dis 2026): Guan Eng mahu had MDR TNG dinaikkan ke RM500,000",
+     "url": "https://www.nst.com.my/news/nation/2026/12/1600408/guan-eng-wants-tng-digitals-mdr-threshold-raised-rm500000"
+    },
+    {
+     "name": "The Vibes (15 Dis 2026): Peniaga persoal had rebat RM4,000",
+     "url": "https://www.thevibes.com/articles/news/130801/cash-only-tng-fee-prompts-shift-as-traders-question-rm4000-rebate-threshold"
+    },
+    {
+     "name": "The Rakyat Post (16 Dis 2026): Notis 'tunai sahaja' di kedai kopi sebelum caj TNG",
+     "url": "https://www.therakyatpost.com/news/malaysia/2026/12/16/cash-only-signs-appear-at-coffee-shops-ahead-of-0-5-per-cent-tng-fee/"
+    },
+    {
+     "name": "Lowyat.NET (12 Dis 2026)",
+     "url": "https://www.lowyat.net/2026/411470/report-tng-digital-ipo-next-year/"
+    },
+    {
+     "name": "Malay Mail (10 Dis 2026): TNG eWallet caj 0.5% mulai 1 Jan",
+     "url": "https://www.malaymail.com/news/malaysia/2026/12/10/sme-alert-tng-ewallet-to-start-charging-05pc-fee-from-january-1/246709"
+    },
+    {
+     "name": "Lowyat.NET (11 Dis 2026): TNG eWallet MDR QR Jan 2027",
+     "url": "https://www.lowyat.net/2026/411374/tng-ewallet-mdr-qr-payments-jan-2027/"
+    },
+    {
+     "name": "SoyaCincau (11 Dis 2026): Caj QR 0.5% TNG, perbandingan kadar",
+     "url": "https://soyacincau.com/2026/12/11/tng-ewallet-mdr-0-5-pct-time-to-go-back-to-cash/"
+    },
+    {
+     "name": "The Star (12 Dis 2026): FOMCA gesa TNG kekal pengecualian",
+     "url": "https://www.thestar.com.my/news/nation/2026/12/12/tng-urged-to-retain-05-fee-waiver"
+    },
+    {
+     "name": "SAYS Seismik (11 Dis 2026): Caj QR peniaga TNG Digital",
+     "url": "https://says.com/my/seismik/paling-lewat-mula-paling-rendah-kadarnya-apa-cerita-dengan-caj-qr-peniaga-tng-digital"
+    },
+    {
+     "name": "Malaysiakini: Pemuda MCA minta BNM jelaskan dasar MDR TNG",
+     "url": "https://www.malaysiakini.com/news/916269-mca-youth-wants-bank-negara-to-clarify-tngs-new-merchant-discount-rate-policy"
+    },
+    {
+     "name": "TNG Digital Merchant Support: Apa itu MDR",
+     "url": "https://merchantsupport.tngdigital.com.my/hc/en-us/articles/1500003556422-What-is-MDR-and-how-do-I-know-if-I-am-subjected-to-it"
+    },
+    {
+     "name": "RinggitPlus (14 Dis 2026): Peniaga TNG eWallet dicaj 50 sen bagi setiap RM100",
+     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/peniaga-tng-ewallet-akan-dicaj-50-sen-bagi-setiap-rm100-mulai-2027.html"
+    }
+   ],
+   "prev_score": 94,
+   "script": {
+    "hook": "Ramai peniaga bantah, ada persatuan penjaja ugut boikot, tapi TNG dah jawab: caj 0.5% tetap jalan 1 Januari. Jom tengok apa maksudnya untuk korang sebagai pembeli dan peniaga.",
+    "points": [
+     "Mulai 1 Januari 2027, peniaga dicaj 0.5% untuk bayaran QR dan pautan bayaran TNG eWallet, contohnya 25 sen untuk bayaran RM50.",
+     "Pada 18 Disember, CEO TNG Digital kata caj ini tidak ditangguh dan tidak dikurangkan ke 0.25% atau 0.2%; kerajaan pula kata ia tidak campur tangan dalam harga komersial.",
+     "Menurut TNG, kira-kira 60% daripada 500,000 peniaga aktif bulanan berurus niaga bawah RM4,000 sebulan dan dapat rebat penuh automatik, manakala sekitar 36% akan terkesan.",
+     "Peniaga tidak dibenarkan tambah surcaj kepada pembeli; peniaga yang buat begitu boleh digantung akaun peniaganya.",
+     "Ada persatuan penjaja kata mungkin berhenti terima QR TNG, jadi bawa juga tunai atau kaedah bayaran lain yang kedai terima mulai Januari."
+    ],
+    "cta": "Share dengan kawan yang berniaga supaya semua faham hak masing-masing, dan subscribe untuk update e-wallet terkini!"
+   }
+  },
+  {
    "id": "dividen-asb-2026",
    "cat": "kewangan",
    "status": "panas",
-   "score": 97,
-   "prev_score": 92,
+   "score": 95,
+   "prev_score": 97,
    "icon": "chart",
    "app": {
     "name": "myASNB",
@@ -1193,215 +1409,11 @@
    }
   },
   {
-   "id": "tng-caj-mdr-qr-2027",
-   "cat": "kewangan",
-   "status": "panas",
-   "score": 94,
-   "icon": "card",
-   "app": {
-    "name": "TNG eWallet",
-    "url": "https://www.tngdigital.com.my"
-   },
-   "deadline": "Caj MDR 0.5% untuk peniaga bermula 1 Jan 2027 (tinggal 14 hari)",
-   "title": "TNG eWallet caj peniaga 0.5% mulai 1 Jan: pembeli kena bayar lebih ke?",
-   "why": "Laporan Mothership (17 Dis 2026) tambah, TNG diterima di lebih 2.3 juta titik bayaran peniaga, dan laman TNG beri amaran peniaga yang kenakan surcaj boleh digantung atau ditamatkan akaunnya; Lim Guan Eng pula dakwa TNG jangka kutip tambahan RM500 juta pada 2027 daripada caj ini (dakwaan, belum disahkan TNG). Pada 17 Dis 2026, Gerakan Pengguna Malaysia (MCM) gesa TNG Digital pertimbang semula caj 0.5% kerana bimbang ia menjejaskan kemajuan pembayaran tanpa tunai dan menekan peniaga kecil (Focus Malaysia), manakala Timbalan Presiden MCA Mah Hang Soon minta pelaksanaan ditangguh sementara dikaji dan dicadangkan kadar berperingkat untuk peniaga mikro, dengan contoh peniaga RM100,000 sebulan menanggung kira-kira RM6,000 setahun (theSun, 16 Dis); NST turut lapor penjaja mengugut boikot TNG. Menjelang 1 Jan 2027, notis 'tunai sahaja, tiada TNG' mula muncul di beberapa kedai kopi dan tular di media sosial (The Vibes, 15 Dis; The Rakyat Post, 16 Dis), walaupun identiti kedai belum disahkan; ACCCIM minta caj ditangguh atau dikaji semula kerana had RM4,000 sebulan hanya kira-kira RM133 jualan sehari, manakala Ahli Parlimen Bagan Lim Guan Eng gesa BNM minta had rebat dinaikkan dari RM48,000 ke RM500,000 setahun, sambil menyebut TNG ada 26 juta pengguna disahkan (NST/The Rakyat Post, 16 Dis). Pada 10 Dis 2026, TNG Digital umum pengecualian caj peniaga (MDR) untuk bayaran QR dan pautan bayaran TNG eWallet tamat 31 Dis, dan mulai 1 Jan 2027 peniaga dicaj 0.5% setiap transaksi, contohnya RM0.25 untuk bayaran RM50 (Malay Mail, 10 Dis; Lowyat.NET, 11 Dis). Peniaga yang terima RM4,000 atau kurang sebulan melalui TNG eWallet dapat rebat penuh secara automatik sebelum 20 hari bulan berikutnya, tetapi jika melebihi RM4,000 caj dikenakan atas semua bayaran bulan itu; derma kepada badan kebajikan dan rumah ibadat yang diluluskan dikecualikan, dan menurut SoyaCincau (11 Dis) lebih 60% peniaga berada dalam kumpulan rebat. Peniaga TIDAK dibenarkan kenakan surcaj kepada pembeli di bawah fasal 4.5 perjanjian peniaga, namun FOMCA pada 12 Dis gesa TNG kekalkan pengecualian untuk peniaga kecil kerana bimbang kos dipindah kepada pengguna atau peniaga kembali ke tunai (The Star, 12 Dis), dan Pemuda MCA minta BNM beri penjelasan (Malaysiakini). Pada 12 Dis, Lowyat.NET memetik Bloomberg (11 Dis) melaporkan TNG Digital sedang bersiap untuk IPO seawal 2027 yang boleh mengumpul sehingga US$1 bilion, dengan CIMB, Citigroup, RHB dan UBS membantu; masa dan saiz masih dibincang. RinggitPlus (14 Dis) ringkaskan caj itu sebagai 50 sen bagi setiap RM100 transaksi peniaga mulai 2027, dan senarai pengumuman mingguan eCentral.my (14 Dis) turut menyenaraikannya.",
-   "angle": "Video penerang untuk pengguna DAN peniaga kecil: pembeli tak patut kena caj tambahan, siapa yang dapat rebat RM4,000, kira berapa sebenarnya kos peniaga, dan bandingkan dengan kadar e-wallet lain. Sudut 'kalau kedai minta tambah 50 sen, buat apa?' paling mudah viral.",
-   "ideas": [
-    "TNG Caj 0.5% Mulai 1 Jan: Pembeli Kena Bayar Ke?",
-    "Peniaga Kecil Bawah RM4,000 Sebulan: Caj TNG Percuma?",
-    "Kedai Tambah Caj Bila Bayar e-Wallet? Ini Hak Korang",
-    "Kira Betul-Betul: Caj MDR TNG vs Boost vs ShopeePay",
-    "Kedai Tulis 'Tunai Sahaja, Tiada TNG': Kenapa?"
-   ],
-   "competition": {
-    "level": "tinggi",
-    "note": "Carian 17 Dis jumpa beberapa video dan Shorts berbahasa Cina (termasuk kedai kopi tolak TNG), tetapi tiada video BM 60 hari terakhir yang terangkan caj ini. Sudut BM 'kedai tulis tunai sahaja, pembeli buat apa?' dan kira rebat RM4,000 masih kosong.",
-    "checked": "17 Dis 2026"
-   },
-   "seo": {
-    "keywords": [
-     "caj tng ewallet 0.5",
-     "mdr tng ewallet 2027",
-     "caj qr peniaga tng",
-     "rebat rm4000 tng",
-     "surcaj ewallet kedai"
-    ],
-    "tags": [
-     "tng ewallet",
-     "caj mdr",
-     "duitnow qr",
-     "peniaga kecil",
-     "e-wallet malaysia",
-     "touch n go",
-     "caj 0.5 peratus",
-     "bayar qr"
-    ],
-    "hashtags": [
-     "#tngewallet",
-     "#cajmdr",
-     "#duitnowqr",
-     "#peniagakecil",
-     "#ewallet"
-    ],
-    "thumbs": [
-     "TNG CAJ 0.5%!",
-     "PEMBELI KENA BAYAR?",
-     "BAWAH RM4K PERCUMA"
-    ]
-   },
-   "shorts": [
-    {
-     "title": "Caj TNG 0.5%: Pembeli Kena Bayar?",
-     "hook": "Kedai minta tambah duit bila korang scan TNG? Tunggu dulu.",
-     "beat": "Mulai 1 Jan 2027 caj 0.5% dikenakan pada peniaga, bukan pembeli, dan perjanjian peniaga TNG larang surcaj untuk bayaran e-wallet."
-    },
-    {
-     "title": "Peniaga Bawah RM4,000 Sebulan, Dengar Ni",
-     "hook": "Gerai kecil? Korang mungkin tak bayar satu sen pun.",
-     "beat": "Terima RM4,000 atau kurang sebulan melalui TNG eWallet, caj dipotong dulu tapi dipulangkan penuh secara automatik sebelum 20 hari bulan berikutnya."
-    },
-    {
-     "title": "Kedai Tulis 'Tunai Sahaja, Tiada TNG'",
-     "hook": "Kedai kopi korang pun dah letak notis ni?",
-     "beat": "Tunjuk notis yang tular, terangkan caj 0.5% mulai 1 Jan ditanggung peniaga dan rebat penuh untuk jualan RM4,000 ke bawah sebulan."
-    }
-   ],
-   "faq": [
-    {
-     "q": "Lepas 1 Jan, kalau aku bayar guna TNG kat kedai, kena caj ke?",
-     "a": "Tidak, caj 0.5% dikenakan pada peniaga dan peniaga tidak dibenarkan tambah surcaj kepada pembeli untuk bayaran e-wallet."
-    },
-    {
-     "q": "Berapa sebenarnya caj MDR TNG ni?",
-     "a": "0.5% setiap transaksi melalui QR atau pautan bayaran TNG eWallet, contohnya 25 sen untuk bayaran RM50."
-    },
-    {
-     "q": "Peniaga kecil kena bayar juga ke?",
-     "a": "Peniaga yang terima RM4,000 atau kurang sebulan melalui TNG eWallet dapat rebat penuh secara automatik pada bulan berikutnya."
-    },
-    {
-     "q": "Kena isi borang untuk dapat rebat tu ke?",
-     "a": "Tidak, kelayakan dinilai setiap bulan dan rebat dikreditkan secara automatik sebelum 20 hari bulan berikutnya."
-    },
-    {
-     "q": "Kenapa ada kedai tulis tunai sahaja mulai Januari?",
-     "a": "Sesetengah peniaga tak mahu tanggung caj 0.5%, tetapi peniaga yang terima RM4,000 ke bawah sebulan melalui TNG sebenarnya dapat rebat penuh."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Berapa kadar caj MDR TNG eWallet untuk peniaga mulai 1 Jan 2027?",
-     "o": [
-      "1.0%",
-      "0.5%",
-      "2.5%"
-     ],
-     "a": 1
-    },
-    {
-     "q": "Peniaga dapat rebat penuh jika jualan TNG sebulan tidak melebihi?",
-     "o": [
-      "RM4,000",
-      "RM10,000",
-      "RM25,000"
-     ],
-     "a": 0
-    },
-    {
-     "q": "Siapa yang menanggung caj MDR 0.5% TNG?",
-     "o": [
-      "Pembeli",
-      "Bank Negara",
-      "Peniaga"
-     ],
-     "a": 2
-    }
-   ],
-   "sources": [
-    {
-     "name": "Mothership (17 Dis 2026): Peniaga TNG pertimbang tunai",
-     "url": "https://mothership.sg/2026/12/touch-n-go-merchant-fees/"
-    },
-    {
-     "name": "NST: Penjaja ugut boikot TNG",
-     "url": "https://www.nst.com.my/news/nation/2026/12/1601233/hawkers-threaten-boycott-tng-over-05pc-merchant-fee"
-    },
-    {
-     "name": "theSun: Kerajaan digesa kaji caj TNG (16 Dis 2026)",
-     "url": "https://thesun.my/business/local-business/govt-urged-to-review-tng-digital-fees-to-ease-burden-on-small-businesses/"
-    },
-    {
-     "name": "Focus Malaysia: MCM gesa TNG pertimbang semula caj 0.5% (17 Dis 2026)",
-     "url": "https://focusmalaysia.my/mcm-urges-touch-n-go-to-reconsider-0-5-merchant-qr-payment-fee/"
-    },
-    {
-     "name": "NST (16 Dis 2026): Guan Eng mahu had MDR TNG dinaikkan ke RM500,000",
-     "url": "https://www.nst.com.my/news/nation/2026/12/1600408/guan-eng-wants-tng-digitals-mdr-threshold-raised-rm500000"
-    },
-    {
-     "name": "The Vibes (15 Dis 2026): Peniaga persoal had rebat RM4,000",
-     "url": "https://www.thevibes.com/articles/news/130801/cash-only-tng-fee-prompts-shift-as-traders-question-rm4000-rebate-threshold"
-    },
-    {
-     "name": "The Rakyat Post (16 Dis 2026): Notis 'tunai sahaja' di kedai kopi sebelum caj TNG",
-     "url": "https://www.therakyatpost.com/news/malaysia/2026/12/16/cash-only-signs-appear-at-coffee-shops-ahead-of-0-5-per-cent-tng-fee/"
-    },
-    {
-     "name": "Lowyat.NET (12 Dis 2026)",
-     "url": "https://www.lowyat.net/2026/411470/report-tng-digital-ipo-next-year/"
-    },
-    {
-     "name": "Malay Mail (10 Dis 2026): TNG eWallet caj 0.5% mulai 1 Jan",
-     "url": "https://www.malaymail.com/news/malaysia/2026/12/10/sme-alert-tng-ewallet-to-start-charging-05pc-fee-from-january-1/246709"
-    },
-    {
-     "name": "Lowyat.NET (11 Dis 2026): TNG eWallet MDR QR Jan 2027",
-     "url": "https://www.lowyat.net/2026/411374/tng-ewallet-mdr-qr-payments-jan-2027/"
-    },
-    {
-     "name": "SoyaCincau (11 Dis 2026): Caj QR 0.5% TNG, perbandingan kadar",
-     "url": "https://soyacincau.com/2026/12/11/tng-ewallet-mdr-0-5-pct-time-to-go-back-to-cash/"
-    },
-    {
-     "name": "The Star (12 Dis 2026): FOMCA gesa TNG kekal pengecualian",
-     "url": "https://www.thestar.com.my/news/nation/2026/12/12/tng-urged-to-retain-05-fee-waiver"
-    },
-    {
-     "name": "SAYS Seismik (11 Dis 2026): Caj QR peniaga TNG Digital",
-     "url": "https://says.com/my/seismik/paling-lewat-mula-paling-rendah-kadarnya-apa-cerita-dengan-caj-qr-peniaga-tng-digital"
-    },
-    {
-     "name": "Malaysiakini: Pemuda MCA minta BNM jelaskan dasar MDR TNG",
-     "url": "https://www.malaysiakini.com/news/916269-mca-youth-wants-bank-negara-to-clarify-tngs-new-merchant-discount-rate-policy"
-    },
-    {
-     "name": "TNG Digital Merchant Support: Apa itu MDR",
-     "url": "https://merchantsupport.tngdigital.com.my/hc/en-us/articles/1500003556422-What-is-MDR-and-how-do-I-know-if-I-am-subjected-to-it"
-    },
-    {
-     "name": "RinggitPlus (14 Dis 2026): Peniaga TNG eWallet dicaj 50 sen bagi setiap RM100",
-     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/peniaga-tng-ewallet-akan-dicaj-50-sen-bagi-setiap-rm100-mulai-2027.html"
-    }
-   ],
-   "prev_score": 94,
-   "script": {
-    "hook": "Dah nampak notis 'tunai sahaja, tiada TNG' kat kedai kopi? Mulai 1 Januari peniaga kena caj 0.5% bila korang scan QR TNG. Jom faham apa sebenarnya berlaku dan hak korang sebagai pembeli.",
-    "points": [
-     "TNG Digital tamatkan pengecualian caj peniaga (MDR) pada 31 Disember; mulai 1 Januari 2027 caj 0.5% dikenakan untuk bayaran QR dan pautan bayaran TNG eWallet, contohnya 25 sen untuk bayaran RM50.",
-     "Caj ini ditanggung peniaga, bukan pembeli; perjanjian peniaga TNG fasal 4.5 larang peniaga tambah surcaj untuk bayaran e-wallet.",
-     "Peniaga yang terima RM4,000 atau kurang sebulan dapat rebat penuh secara automatik, tapi kalau lebih walau seringgit, caj kena pada semua bayaran bulan itu.",
-     "Minggu ini notis 'tunai sahaja' mula tular; ACCCIM minta caj ditangguh, dan Lim Guan Eng gesa BNM minta had rebat dinaikkan ke RM500,000 setahun.",
-     "Kalau kedai tolak TNG, korang masih boleh bayar tunai atau guna kaedah lain yang kedai terima; pantau kalau TNG atau BNM umum perubahan sebelum 1 Januari."
-    ],
-    "cta": "Share video ni dengan kawan yang berniaga supaya semua faham, dan subscribe untuk update e-wallet terkini!"
-   }
-  },
-  {
    "id": "diskaun-tol-krismas-cny-2027",
    "cat": "kewangan",
    "status": "panas",
-   "score": 88,
-   "prev_score": 87,
+   "score": 89,
+   "prev_score": 88,
    "icon": "map",
    "deadline": "Krismas 23–24 Dis 2026 (5 hari lagi); Tahun Baharu Cina 4–5 Feb 2027",
    "title": "Diskaun tol 50% Krismas (23–24 Dis) & Tahun Baharu Cina (4–5 Feb)",
@@ -1533,11 +1545,11 @@
    "id": "skim-emas-sri-semantan",
    "cat": "kewangan",
    "status": "naik",
-   "score": 86,
-   "prev_score": null,
+   "score": 87,
+   "prev_score": 86,
    "icon": "shield",
    "title": "Skim emas Sri Semantan: 113 laporan, RM1.94 juta rugi",
-   "why": "Pada 16 Dis 2026, Pengarah JSJK Bukit Aman Datuk Rusdi Mohd Isa berkata polis terima 113 laporan berkaitan skim pelaburan emas Kedai Emas Sri Semantan (KESS) dengan kerugian RM1,936,097.99, membuka 23 kertas siasatan di bawah Seksyen 420 dan 406 Kanun Keseksaan dan menahan tiga ejen (Bernama). Siasatan bermula dengan serbuan serentak di 29 premis termasuk kilang dan ibu pejabat pada 10 Dis; BNM sahkan syarikat itu tiada lesen untuk terima deposit atau pelaburan, 34 akaun bank bernilai RM3.18 juta dibekukan dan polis dapati emas tulen yang dijumpai kurang daripada yang diserahkan pelabur (Berita RTM, 10 Dis). Pakej yang ditawar termasuk ganjaran bulanan selama enam bulan dengan janji emas dipulangkan, e-gold dan 'special buyback'; setakat 15 Dis, 27 individu termasuk seorang influencer dibawa ke Bukit Aman (The Star, 15 Dis).",
+   "why": "Pada 17–18 Dis 2026, Pengarah JSJK Bukit Aman Datuk Rusdi Mohd Isa berkata laporan polis berkaitan skim pelaburan emas Kedai Emas Sri Semantan (KESS) melonjak daripada 31 kepada 113, dengan kerugian naik daripada RM755,369.71 kepada RM1,936,097.99; 23 kertas siasatan dibuka di bawah Seksyen 420 dan 406 Kanun Keseksaan serta siasatan pengubahan wang haram, dan aset hampir RM3.9 juta dibekukan (lebih RM3.23 juta dalam akaun bank, empat lot tanah dan sebuah banglo bernilai RM660,000) (Malay Mail/AsiaOne, 18 Dis). Setakat itu 27 individu ditahan, termasuk 22 pengurus cawangan dan seorang influencer, selain tiga ejen yang ditahan lebih awal; siasatan bermula dengan serbuan di 29 premis pada 10 Dis, dan BNM sahkan syarikat itu tiada lesen untuk terima deposit atau pelaburan (Bernama, 16 Dis; Berita RTM, 10 Dis). Pakej yang ditawar termasuk ganjaran bulanan selama enam bulan dengan janji emas dipulangkan, e-gold dan 'special buyback', dan polis tegaskan mangsa berhak tampil membuat laporan (NST, 17 Dis).",
    "angle": "Video amaran: kenapa skim 'serah emas, dapat pulangan bulanan' berisiko, cara semak lesen syarikat dengan senarai BNM dan SC sebelum melabur, dan apa mangsa patut buat (buat laporan polis). Ingatkan harga emas sendiri turun naik dan tiada pelaburan 'tanpa risiko'.",
    "ideas": [
     "Skim Emas Sri Semantan: Apa Sebenarnya Berlaku?",
@@ -1586,7 +1598,7 @@
     {
      "title": "Skim Emas RM1.94 Juta Lebur",
      "hook": "113 orang buat laporan polis pasal satu kedai emas.",
-     "beat": "Ringkas kes Sri Semantan: pakej ganjaran bulanan, BNM sahkan tiada lesen, 34 akaun RM3.18 juta dibekukan dan kerugian RM1.94 juta setakat 16 Dis."
+     "beat": "Ringkas kes Sri Semantan: pakej ganjaran bulanan, BNM sahkan tiada lesen, laporan naik dari 31 ke 113, kerugian RM1.94 juta dan aset hampir RM3.9 juta dibekukan."
     },
     {
      "title": "3 Tanda Skim Emas Haram",
@@ -1610,15 +1622,15 @@
     },
     {
      "q": "Duit dan emas mangsa boleh dapat balik?",
-     "a": "Belum diumumkan; polis sudah bekukan 34 akaun bernilai RM3.18 juta dan siasatan masih berjalan."
+     "a": "Belum diumumkan; polis sudah bekukan aset hampir RM3.9 juta termasuk akaun bank, tanah dan sebuah banglo, dan siasatan masih berjalan."
     },
     {
      "q": "Saya mangsa, nak buat apa?",
      "a": "Polis gesa mangsa tampil membuat laporan polis dengan bukti seperti resit dan perjanjian."
     },
     {
-     "q": "Kenapa influencer pun dipanggil?",
-     "a": "Polis memanggil influencer dan promoter yang mempromosikan skim itu untuk membantu siasatan."
+     "q": "Berapa orang dah ditahan?",
+     "a": "Setakat 17 Dis 2026, 27 individu ditahan termasuk 22 pengurus cawangan dan seorang influencer, selain tiga ejen yang ditahan lebih awal."
     }
    ],
    "quiz": [
@@ -1652,6 +1664,18 @@
    ],
    "sources": [
     {
+     "name": "AsiaOne/Malay Mail (18 Dis 2026): Kerugian skim emas hampir RM2 juta, laporan naik tiga kali ganda",
+     "url": "https://www.asiaone.com/malaysia/gold-investment-scam-losses-soar-nearly-622000-reports-lodged-tripled-malaysia-police"
+    },
+    {
+     "name": "Malay Mail (17 Dis 2026): Bukit Aman gold investment scam losses soar",
+     "url": "https://www.malaymail.com/news/malaysia/2026/12/17/bukit-aman-gold-investment-scam-losses-soar-to-nearly-rm2m-as-police-reports-more-than-triple/247550"
+    },
+    {
+     "name": "NST (Dis 2026): Gold trading firm victims have every right to lodge reports",
+     "url": "https://www.nst.com.my/news/nation/2026/12/1601749/gold-trading-firm-victims-have-every-right-lodge-reports-say-police"
+    },
+    {
      "name": "Bernama (16 Dis 2026): 113 laporan, rugi hampir RM2 juta",
      "url": "https://www.bernama.com/en/crime_courts/news.php?id=2648874"
     },
@@ -1674,11 +1698,176 @@
    ]
   },
   {
+   "id": "perubahan-duit-jan-2027",
+   "cat": "kewangan",
+   "status": "naik",
+   "score": 86,
+   "prev_score": 85,
+   "icon": "cart",
+   "deadline": "Kebanyakan berkuat kuasa 1 Jan 2027; MYFutureJobs 2 Jan; caj karbon AirAsia 15 Jan",
+   "title": "Perubahan duit Januari 2027: KLIA Ekspres, bil elektrik & MYFutureJobs",
+   "why": "RinggitPlus (15 Dis 2026) senaraikan 10 perubahan wang mulai Januari 2027, antaranya caj 0.5% TNG untuk peniaga, tambang KLIA Ekspres dan KLIA Transit dewasa sehala naik dari RM55 ke RM65 mulai 1 Jan (NST, 30 Sept), fi VEP kereta Malaysia ke Singapura naik dari S$35 ke S$50 (kira-kira RM161) sehari, eSPA wajib dengan deposit tempahan rumah baharu maksimum 5%, caj karbon AirAsia RM2–RM15 untuk penerbangan antarabangsa mulai 15 Jan, MediAsas dilancar Januari dan had pengeluaran simpanan berlebihan KWSP naik ke RM1.2 juta. Pengecualian AFA, caj runcit RM10 dan SST untuk rumah guna sehingga 800kWh sebulan hanya sah hingga 31 Dis 2026 (SoyaCincau, 17 Sept); jika tidak dilanjutkan, RinggitPlus anggar bil 800kWh boleh naik kira-kira RM68 pada Januari. Mulai 2 Jan 2027 pula, majikan yang terlibat mesti maklumkan jawatan kosong kepada PERKESO melalui portal MYFutureJobs sekurang-kurangnya 14 hari bekerja sebelum mengambil pekerja (The Star, 11 Dis); panduan eCentral.my yang sedang trending (17 Dis) sebut ia untuk majikan pembuatan 75 pekerja ke atas dan bukan pembuatan 30 ke atas, manakala MRCA minta pelaksanaan ditangguh (Business Today, 11 Dis). Setakat 8 Dis belum ada pengumuman lanjutan perlindungan bil 800kWh; PETRA kata keputusan menunggu kajian susunan AFA 2027 siap (The Star, 12 Nov, dipetik NextEnergy), dan Ketua Setiausaha Perbendaharaan kata perbincangan dengan TNB dan Suruhanjaya Tenaga masih berjalan (Dagang News, 13 Okt). TNG Digital pula sahkan pada 18 Dis bahawa caj 0.5% peniaga tidak ditangguh (FMT).",
+   "angle": "Video senarai 'perubahan Januari 2027' dengan kiraan ringkas untuk setiap satu (bil elektrik, tambang KLIA, VEP), ditambah tutorial skrin MYFutureJobs untuk majikan dan pencari kerja. Tegaskan pengecualian elektrik mungkin dilanjutkan, jadi tunggu kenyataan rasmi.",
+   "ideas": [
+    "Januari 2027: Perubahan Yang Kena Poket Korang",
+    "Bil Elektrik Naik Januari? Semak Had 800kWh",
+    "KLIA Ekspres Jadi RM65: Cara Jimat Ke Airport",
+    "Majikan Wajib Iklan Di MYFutureJobs: Cara Guna",
+    "Beli Rumah 2027: eSPA & Deposit 5% Diterangkan"
+   ],
+   "competition": {
+    "level": "tinggi",
+    "note": "Carian 17 Dis hanya jumpa video Inggeris '10 Changes Starting in Malaysia From Jan 2027' dan klip berita Tamil tentang tambang KLIA; tiada video BM 60 hari terakhir yang himpun perubahan Januari 2027 atau tutorial MYFutureJobs untuk majikan.",
+    "checked": "17 Dis 2026"
+   },
+   "seo": {
+    "keywords": [
+     "perubahan januari 2027",
+     "tambang klia ekspres 2027",
+     "bil elektrik januari 2027 800kwh",
+     "myfuturejobs majikan wajib 2027",
+     "fi vep singapura 2027"
+    ],
+    "tags": [
+     "januari 2027",
+     "klia ekspres",
+     "bil elektrik",
+     "tnb",
+     "myfuturejobs",
+     "perkeso",
+     "vep singapura",
+     "tips kewangan"
+    ],
+    "hashtags": [
+     "#Januari2027",
+     "#TipsKewangan",
+     "#BilElektrik",
+     "#MYFutureJobs",
+     "#ImranWafi"
+    ],
+    "thumbs": [
+     "JANUARI 2027 NAIK!",
+     "SEMAK POKET KORANG",
+     "KLIA JADI RM65"
+    ]
+   },
+   "shorts": [
+    {
+     "title": "KLIA Ekspres Naik RM10 Mulai 1 Jan",
+     "hook": "Nak ke airport naik KLIA Ekspres tahun depan? Sediakan RM10 lagi.",
+     "beat": "Tunjuk tambang dewasa sehala RM55 jadi RM65 mulai 1 Jan 2027, pergi balik RM118, dan kanak-kanak bawah 6 tahun masih percuma."
+    },
+    {
+     "title": "Bil Elektrik Januari: Kira Dulu!",
+     "hook": "Pengecualian bil elektrik 800kWh tamat 31 Disember. Ini maksudnya.",
+     "beat": "Terangkan pengecualian AFA, caj runcit dan SST hingga 800kWh sah hingga 31 Dis; jika tak dilanjutkan, had asal 600kWh kembali dan RinggitPlus anggar bil 800kWh naik kira-kira RM68."
+    },
+    {
+     "title": "MYFutureJobs: Majikan Wajib Buat Ni",
+     "hook": "Bos korang ada 30 pekerja ke atas? Mulai 2 Januari ada peraturan baru.",
+     "beat": "Tutorial skrin pantas: log masuk akaun majikan MYFutureJobs, Senarai Jawatan, Tambah Jawatan Baru, isi butiran dan Hantar Jawatan, sekurang-kurangnya 14 hari bekerja sebelum ambil pekerja."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Tambang KLIA Ekspres naik berapa?",
+     "a": "Tambang dewasa sehala naik dari RM55 ke RM65 mulai 1 Jan 2027, dan pergi balik dari RM100 ke RM118."
+    },
+    {
+     "q": "Bil elektrik confirm naik Januari ke?",
+     "a": "Belum pasti; pengecualian untuk penggunaan sehingga 800kWh sah hingga 31 Dis 2026 dan belum ada pengumuman sama ada ia dilanjutkan."
+    },
+    {
+     "q": "Siapa kena lapor jawatan kosong di MYFutureJobs?",
+     "a": "Menurut eCentral.my, majikan pembuatan dengan 75 pekerja ke atas dan bukan pembuatan dengan 30 pekerja ke atas, mulai 2 Jan 2027, tetapi skop masih dimuktamadkan PERKESO."
+    },
+    {
+     "q": "Kena bayar ke guna MYFutureJobs?",
+     "a": "Tidak, PERKESO kata pemakluman jawatan kosong dan padanan kerja di MYFutureJobs adalah percuma."
+    },
+    {
+     "q": "Pergi Singapura bawa kereta kena bayar berapa?",
+     "a": "Fi VEP untuk kereta Malaysia naik dari S$35 ke S$50 sehari, kira-kira RM161, menurut RinggitPlus."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Tambang dewasa sehala KLIA Ekspres mulai 1 Jan 2027?",
+     "o": [
+      "RM55",
+      "RM65",
+      "RM75"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Pengecualian bil elektrik sehingga 800kWh sah hingga bila?",
+     "o": [
+      "31 Dis 2026",
+      "31 Mac 2027",
+      "30 Jun 2027"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Notis jawatan kosong MYFutureJobs mesti dibuat berapa lama sebelum ambil pekerja?",
+     "o": [
+      "3 hari",
+      "30 hari bekerja",
+      "14 hari bekerja"
+     ],
+     "a": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "RinggitPlus: 10 perubahan yang boleh jejas poket mulai Januari 2027 (15 Dis 2026)",
+     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/10-perubahan-yang-boleh-jejas-poket-anda-mulai-januari-2027.html"
+    },
+    {
+     "name": "RinggitPlus: Harga barang dijangka naik pada 2027 (15 Dis 2026)",
+     "url": "https://ringgitplus.com/ms/blog/ringgitplus/harga-barang-dijangka-naik-pada-2027-semak-bajet-bulanan-anda.html"
+    },
+    {
+     "name": "RinggitPlus: Fi VEP ke Singapura naik ke RM161 sehari (16 Dis 2026)",
+     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/fi-vep-kereta-malaysia-ke-singapura-naik-kepada-rm161-sehari-mulai-2027.html"
+    },
+    {
+     "name": "NST: Tambang KLIA Ekspres & Transit naik ke RM65 (30 Sept 2026)",
+     "url": "https://www.nst.com.my/amp/news/nation/2026/09/1544529/klia-ekspres-transit-fares-rise-rm65-jan-1-2027-watch"
+    },
+    {
+     "name": "SoyaCincau: Pengecualian bil elektrik hingga 800kWh sehingga 31 Dis 2026",
+     "url": "https://soyacincau.com/2026/09/17/tnb-bill-electricity-afa-retail-sst-exemption-december-2026/"
+    },
+    {
+     "name": "The Star: Majikan perlu maklum jawatan kosong kepada PERKESO (11 Dis 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/12/11/employers-to-notify-perkeso-of-job-vacancies-from-next-year"
+    },
+    {
+     "name": "Business Today: MRCA minta PERKESO tangguh notis 14 hari (11 Dis 2026)",
+     "url": "https://www.businesstoday.com.my/2026/12/11/mrca-urges-socso-to-defer-14-day-job-vacancy-notification-cites-retail-sector-challenges/"
+    },
+    {
+     "name": "eCentral.my: Nak ambil pekerja baru 2027? (MYFutureJobs)",
+     "url": "https://ecentral.my/pekerja-baru-myfuturejobs/"
+    },
+    {
+     "name": "NextEnergy (Dis 2026): Bil TNB Januari 2027, perlindungan 800kWh tamat?",
+     "url": "https://www.nextenergy.my/tnb-bill-january-2027"
+    },
+    {
+     "name": "Dagang News (13 Okt 2026): Kerajaan bincang subsidi elektrik isi rumah 2027 dengan TNB",
+     "url": "https://www.dagangnews.com/article/terkini/kerajaan-bincang-subsidi-elektrik-isi-rumah-bagi-2027-dengan-tnb-75628"
+    }
+   ]
+  },
+  {
    "id": "bap-rm200-2027",
    "cat": "kewangan",
    "status": "naik",
-   "score": 85,
-   "prev_score": 89,
+   "score": 84,
+   "prev_score": 85,
    "icon": "learn",
    "deadline": "BAP diagih 10 Jan (Kumpulan A) & 11 Jan 2027 (Kumpulan B) hingga 28 Feb; permohonan manual Tahun 1 hingga hujung 2026",
    "title": "BAP RM200 diagih mulai 10 Jan: ibu bapa kena ambil di sekolah",
@@ -1831,511 +2020,6 @@
    ]
   },
   {
-   "id": "perubahan-duit-jan-2027",
-   "cat": "kewangan",
-   "status": "naik",
-   "score": 85,
-   "prev_score": 84,
-   "icon": "cart",
-   "deadline": "Kebanyakan berkuat kuasa 1 Jan 2027; MYFutureJobs 2 Jan; caj karbon AirAsia 15 Jan",
-   "title": "Perubahan duit Januari 2027: KLIA Ekspres, bil elektrik & MYFutureJobs",
-   "why": "RinggitPlus (15 Dis 2026) senaraikan 10 perubahan wang mulai Januari 2027, antaranya caj 0.5% TNG untuk peniaga, tambang KLIA Ekspres dan KLIA Transit dewasa sehala naik dari RM55 ke RM65 mulai 1 Jan (NST, 30 Sept), fi VEP kereta Malaysia ke Singapura naik dari S$35 ke S$50 (kira-kira RM161) sehari, eSPA wajib dengan deposit tempahan rumah baharu maksimum 5%, caj karbon AirAsia RM2–RM15 untuk penerbangan antarabangsa mulai 15 Jan, MediAsas dilancar Januari dan had pengeluaran simpanan berlebihan KWSP naik ke RM1.2 juta. Pengecualian AFA, caj runcit RM10 dan SST untuk rumah guna sehingga 800kWh sebulan hanya sah hingga 31 Dis 2026 (SoyaCincau, 17 Sept); jika tidak dilanjutkan, RinggitPlus anggar bil 800kWh boleh naik kira-kira RM68 pada Januari. Mulai 2 Jan 2027 pula, majikan yang terlibat mesti maklumkan jawatan kosong kepada PERKESO melalui portal MYFutureJobs sekurang-kurangnya 14 hari bekerja sebelum mengambil pekerja (The Star, 11 Dis); panduan eCentral.my yang sedang trending (17 Dis) sebut ia untuk majikan pembuatan 75 pekerja ke atas dan bukan pembuatan 30 ke atas, manakala MRCA minta pelaksanaan ditangguh (Business Today, 11 Dis).",
-   "angle": "Video senarai 'perubahan Januari 2027' dengan kiraan ringkas untuk setiap satu (bil elektrik, tambang KLIA, VEP), ditambah tutorial skrin MYFutureJobs untuk majikan dan pencari kerja. Tegaskan pengecualian elektrik mungkin dilanjutkan, jadi tunggu kenyataan rasmi.",
-   "ideas": [
-    "Januari 2027: Perubahan Yang Kena Poket Korang",
-    "Bil Elektrik Naik Januari? Semak Had 800kWh",
-    "KLIA Ekspres Jadi RM65: Cara Jimat Ke Airport",
-    "Majikan Wajib Iklan Di MYFutureJobs: Cara Guna",
-    "Beli Rumah 2027: eSPA & Deposit 5% Diterangkan"
-   ],
-   "competition": {
-    "level": "tinggi",
-    "note": "Carian 17 Dis hanya jumpa video Inggeris '10 Changes Starting in Malaysia From Jan 2027' dan klip berita Tamil tentang tambang KLIA; tiada video BM 60 hari terakhir yang himpun perubahan Januari 2027 atau tutorial MYFutureJobs untuk majikan.",
-    "checked": "17 Dis 2026"
-   },
-   "seo": {
-    "keywords": [
-     "perubahan januari 2027",
-     "tambang klia ekspres 2027",
-     "bil elektrik januari 2027 800kwh",
-     "myfuturejobs majikan wajib 2027",
-     "fi vep singapura 2027"
-    ],
-    "tags": [
-     "januari 2027",
-     "klia ekspres",
-     "bil elektrik",
-     "tnb",
-     "myfuturejobs",
-     "perkeso",
-     "vep singapura",
-     "tips kewangan"
-    ],
-    "hashtags": [
-     "#Januari2027",
-     "#TipsKewangan",
-     "#BilElektrik",
-     "#MYFutureJobs",
-     "#ImranWafi"
-    ],
-    "thumbs": [
-     "JANUARI 2027 NAIK!",
-     "SEMAK POKET KORANG",
-     "KLIA JADI RM65"
-    ]
-   },
-   "shorts": [
-    {
-     "title": "KLIA Ekspres Naik RM10 Mulai 1 Jan",
-     "hook": "Nak ke airport naik KLIA Ekspres tahun depan? Sediakan RM10 lagi.",
-     "beat": "Tunjuk tambang dewasa sehala RM55 jadi RM65 mulai 1 Jan 2027, pergi balik RM118, dan kanak-kanak bawah 6 tahun masih percuma."
-    },
-    {
-     "title": "Bil Elektrik Januari: Kira Dulu!",
-     "hook": "Pengecualian bil elektrik 800kWh tamat 31 Disember. Ini maksudnya.",
-     "beat": "Terangkan pengecualian AFA, caj runcit dan SST hingga 800kWh sah hingga 31 Dis; jika tak dilanjutkan, had asal 600kWh kembali dan RinggitPlus anggar bil 800kWh naik kira-kira RM68."
-    },
-    {
-     "title": "MYFutureJobs: Majikan Wajib Buat Ni",
-     "hook": "Bos korang ada 30 pekerja ke atas? Mulai 2 Januari ada peraturan baru.",
-     "beat": "Tutorial skrin pantas: log masuk akaun majikan MYFutureJobs, Senarai Jawatan, Tambah Jawatan Baru, isi butiran dan Hantar Jawatan, sekurang-kurangnya 14 hari bekerja sebelum ambil pekerja."
-    }
-   ],
-   "faq": [
-    {
-     "q": "Tambang KLIA Ekspres naik berapa?",
-     "a": "Tambang dewasa sehala naik dari RM55 ke RM65 mulai 1 Jan 2027, dan pergi balik dari RM100 ke RM118."
-    },
-    {
-     "q": "Bil elektrik confirm naik Januari ke?",
-     "a": "Belum pasti; pengecualian untuk penggunaan sehingga 800kWh sah hingga 31 Dis 2026 dan belum ada pengumuman sama ada ia dilanjutkan."
-    },
-    {
-     "q": "Siapa kena lapor jawatan kosong di MYFutureJobs?",
-     "a": "Menurut eCentral.my, majikan pembuatan dengan 75 pekerja ke atas dan bukan pembuatan dengan 30 pekerja ke atas, mulai 2 Jan 2027, tetapi skop masih dimuktamadkan PERKESO."
-    },
-    {
-     "q": "Kena bayar ke guna MYFutureJobs?",
-     "a": "Tidak, PERKESO kata pemakluman jawatan kosong dan padanan kerja di MYFutureJobs adalah percuma."
-    },
-    {
-     "q": "Pergi Singapura bawa kereta kena bayar berapa?",
-     "a": "Fi VEP untuk kereta Malaysia naik dari S$35 ke S$50 sehari, kira-kira RM161, menurut RinggitPlus."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Tambang dewasa sehala KLIA Ekspres mulai 1 Jan 2027?",
-     "o": [
-      "RM55",
-      "RM65",
-      "RM75"
-     ],
-     "a": 1
-    },
-    {
-     "q": "Pengecualian bil elektrik sehingga 800kWh sah hingga bila?",
-     "o": [
-      "31 Dis 2026",
-      "31 Mac 2027",
-      "30 Jun 2027"
-     ],
-     "a": 0
-    },
-    {
-     "q": "Notis jawatan kosong MYFutureJobs mesti dibuat berapa lama sebelum ambil pekerja?",
-     "o": [
-      "3 hari",
-      "30 hari bekerja",
-      "14 hari bekerja"
-     ],
-     "a": 2
-    }
-   ],
-   "sources": [
-    {
-     "name": "RinggitPlus: 10 perubahan yang boleh jejas poket mulai Januari 2027 (15 Dis 2026)",
-     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/10-perubahan-yang-boleh-jejas-poket-anda-mulai-januari-2027.html"
-    },
-    {
-     "name": "RinggitPlus: Harga barang dijangka naik pada 2027 (15 Dis 2026)",
-     "url": "https://ringgitplus.com/ms/blog/ringgitplus/harga-barang-dijangka-naik-pada-2027-semak-bajet-bulanan-anda.html"
-    },
-    {
-     "name": "RinggitPlus: Fi VEP ke Singapura naik ke RM161 sehari (16 Dis 2026)",
-     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/fi-vep-kereta-malaysia-ke-singapura-naik-kepada-rm161-sehari-mulai-2027.html"
-    },
-    {
-     "name": "NST: Tambang KLIA Ekspres & Transit naik ke RM65 (30 Sept 2026)",
-     "url": "https://www.nst.com.my/amp/news/nation/2026/09/1544529/klia-ekspres-transit-fares-rise-rm65-jan-1-2027-watch"
-    },
-    {
-     "name": "SoyaCincau: Pengecualian bil elektrik hingga 800kWh sehingga 31 Dis 2026",
-     "url": "https://soyacincau.com/2026/09/17/tnb-bill-electricity-afa-retail-sst-exemption-december-2026/"
-    },
-    {
-     "name": "The Star: Majikan perlu maklum jawatan kosong kepada PERKESO (11 Dis 2026)",
-     "url": "https://www.thestar.com.my/news/nation/2026/12/11/employers-to-notify-perkeso-of-job-vacancies-from-next-year"
-    },
-    {
-     "name": "Business Today: MRCA minta PERKESO tangguh notis 14 hari (11 Dis 2026)",
-     "url": "https://www.businesstoday.com.my/2026/12/11/mrca-urges-socso-to-defer-14-day-job-vacancy-notification-cites-retail-sector-challenges/"
-    },
-    {
-     "name": "eCentral.my: Nak ambil pekerja baru 2027? (MYFutureJobs)",
-     "url": "https://ecentral.my/pekerja-baru-myfuturejobs/"
-    }
-   ]
-  },
-  {
-   "id": "sahabat-madani-tebus-tng",
-   "cat": "tutorial",
-   "status": "naik",
-   "score": 82,
-   "icon": "link",
-   "app": {
-    "name": "Sahabat MADANI"
-   },
-   "title": "App Sahabat MADANI tular: daftar & tebus mata ke TNG eWallet",
-   "why": "Gerakan Sahabat MADANI dilancarkan Perdana Menteri Anwar Ibrahim di UiTM Permatang Pauh pada 29 Ogos 2026 dengan 11,060 sukarelawan berdaftar, kemudian diperluas ke Selangor (Bernama, 29 Ogos & 17 Okt 2026). Minggu ini app Sahabat MADANI tular di Threads dengan ramai pengguna berkongsi kod rujukan dan tangkap layar tebusan RM5 ke TNG eWallet, manakala panduan eCentral.my (14–15 Dis) terangkan app ini untuk belia 18–40 tahun di bawah ICU JPM: daftar guna butiran MyKad dan OTP, lengkapkan profil untuk 50 mata (cukup untuk tebus RM5 pertama), dan pautkan TNG eWallet dengan nombor telefon yang sama. Kadar tebusan dan dakwaan 'sampai RM150' di media sosial belum disahkan kenyataan rasmi, jadi semak terus dalam app.",
-   "angle": "Tutorial skrin telefon langkah demi langkah: muat turun app rasmi, daftar, pautkan TNG dan tebus mata, sambil jelaskan ini mata ganjaran aktiviti sukarelawan (bukan duit percuma tanpa syarat) dan ingatkan jaga data peribadi serta jangan tertipu app palsu.",
-   "ideas": [
-    "Cara Daftar Sahabat MADANI & Tebus RM5 ke TNG",
-    "Sahabat MADANI Scam Ke? Ini Faktanya",
-    "Kod Rujukan Sahabat MADANI: Berbaloi Ke Kongsi?",
-    "Kumpul Mata Sahabat MADANI: Program Sukarelawan",
-    "TNG Tak Masuk? Cara Pautkan Akaun Betul-Betul"
-   ],
-   "competition": {
-    "level": "tinggi",
-    "note": "Carian 17 Dis tidak jumpa video BM khusus tentang tebus mata Sahabat MADANI ke TNG; yang keluar hanyalah tutorial lama eMADANI RM100. Sudut tutorial daftar + tebus + semak keselamatan data masih kosong.",
-    "checked": "17 Dis 2026"
-   },
-   "seo": {
-    "keywords": [
-     "sahabat madani",
-     "cara daftar sahabat madani",
-     "sahabat madani tng ewallet",
-     "tebus mata sahabat madani",
-     "kod rujukan sahabat madani"
-    ],
-    "tags": [
-     "sahabat madani",
-     "tng ewallet",
-     "duit percuma",
-     "app kerajaan",
-     "sukarelawan belia",
-     "icu jpm",
-     "tebus ganjaran",
-     "tutorial app"
-    ],
-    "hashtags": [
-     "#sahabatmadani",
-     "#tngewallet",
-     "#duitpercuma",
-     "#appkerajaan",
-     "#belia"
-    ],
-    "thumbs": [
-     "RM5 MASUK TNG?",
-     "APP KERAJAAN BAGI DUIT",
-     "BUKAN SCAM?"
-    ]
-   },
-   "shorts": [
-    {
-     "title": "Daftar Sahabat MADANI dalam 60 Saat",
-     "hook": "App kerajaan ni boleh tebus mata ke TNG eWallet.",
-     "beat": "Rakam skrin: muat turun app, daftar guna butiran MyKad dan OTP, lengkapkan profil, kemudian pautkan TNG eWallet di bahagian ganjaran."
-    },
-    {
-     "title": "Sahabat MADANI: Scam atau Betul?",
-     "hook": "Semua orang kongsi kod SM-XXXX, ini scam ke?",
-     "beat": "Terangkan app ini di bawah ICU JPM dan program dilancar PM pada Ogos 2026; ganjaran ialah mata aktiviti, dan muat turun hanya dari App Store atau Play Store."
-    },
-    {
-     "title": "3 Silap Bila Tebus Mata ke TNG",
-     "hook": "Mata dah ada tapi TNG tak masuk? Ni sebabnya.",
-     "beat": "Nombor telefon TNG tak sama dengan akaun app, profil tak lengkap, dan tertipu link app palsu; ingatkan kadar ganjaran ikut dalam app."
-    }
-   ],
-   "faq": [
-    {
-     "q": "Sahabat MADANI ni app kerajaan ke?",
-     "a": "Ya, ia program belia di bawah ICU Jabatan Perdana Menteri yang dilancarkan Perdana Menteri pada Ogos 2026."
-    },
-    {
-     "q": "Siapa boleh daftar?",
-     "a": "Menurut panduan eCentral.my, app ini untuk belia warganegara berumur 18 hingga 40 tahun."
-    },
-    {
-     "q": "Betul ke dapat RM5 masuk TNG?",
-     "a": "Panduan eCentral.my kata 50 mata untuk lengkapkan profil cukup untuk tebus RM5 pertama, tetapi kadar ini belum diumumkan secara rasmi dan boleh berubah."
-    },
-    {
-     "q": "Kenapa TNG aku tak dapat ganjaran?",
-     "a": "Pastikan akaun TNG eWallet dipautkan di bahagian ganjaran guna nombor telefon yang sama dengan akaun Sahabat MADANI."
-    },
-    {
-     "q": "Betul ke boleh dapat sampai RM150?",
-     "a": "Dakwaan itu hanya dari hantaran media sosial dan belum disahkan sumber rasmi, jadi semak jumlah mata dan ganjaran dalam app sendiri."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Sahabat MADANI dilancarkan oleh siapa pada Ogos 2026?",
-     "o": [
-      "Menteri Belia",
-      "Perdana Menteri",
-      "Gabenor BNM"
-     ],
-     "a": 1
-    },
-    {
-     "q": "Mata Sahabat MADANI boleh ditebus ke e-wallet apa (menurut eCentral)?",
-     "o": [
-      "Boost",
-      "ShopeePay",
-      "TNG eWallet"
-     ],
-     "a": 2
-    },
-    {
-     "q": "Berapa sukarelawan berdaftar semasa pelancaran 29 Ogos 2026?",
-     "o": [
-      "11,060",
-      "1,106",
-      "110,600"
-     ],
-     "a": 0
-    }
-   ],
-   "sources": [
-    {
-     "name": "eCentral.my: Sahabat MADANI – cara daftar, fungsi aplikasi & kelebihan (boleh tebus TNG eWallet)",
-     "url": "https://ecentral.my/sahabat-madani/"
-    },
-    {
-     "name": "Bernama (29 Ogos 2026): Anwar lancar Sahabat MADANI, 11,060 sukarelawan berdaftar",
-     "url": "https://www.bernama.com/bm/am/news.php?id=2600657"
-    },
-    {
-     "name": "Bernama (17 Okt 2026): Sahabat MADANI Selangor perluas penglibatan belia",
-     "url": "https://www.bernama.com/bm/am/news.php?id=2621888"
-    },
-    {
-     "name": "Threads: hantaran pengguna kongsi tebusan RM5 TNG (bukan sumber rasmi)",
-     "url": "https://www.threads.com/@mirae_amira89/post/DgkZAa0kdkK/terima-kasih-sahabat-madani-bagi-credit-t-g-ewallet-rm-nak-jugak-rm-download/"
-    },
-    {
-     "name": "Newswav (salinan panduan eCentral.my)",
-     "url": "https://newswav.com/article/sahabat-madani-cara-daftar-fungsi-aplikasi-kelebihan-boleh-tebus-tng-ewalle-A2612_JYP2ai"
-    }
-   ],
-   "prev_score": 84
-  },
-  {
-   "id": "ecrl-tiket-online",
-   "cat": "tutorial",
-   "status": "naik",
-   "score": 81,
-   "icon": "map",
-   "app": {
-    "name": "Laman rasmi ECRL",
-    "url": "https://www.ecrl.com.my"
-   },
-   "deadline": "Diskaun 30% Kelas Ekonomi untuk perjalanan hingga 12 Jan 2027 (tinggal 25 hari); tiket TBC/Raya belum dibuka",
-   "title": "ECRL dah beroperasi: cara beli tiket & dapat diskaun 30%",
-   "why": "Perdana Menteri Anwar Ibrahim merasmikan operasi komersial ECRL fasa pertama Gombak–Kota Bharu (523km, 16 stesen) di Terminal Bersepadu Gombak pada 12 Dis 2026; kereta api bergerak sehingga 160km/j, dengan 12 perkhidmatan sehari Isnin–Khamis dan 16 perkhidmatan Jumaat–Ahad, beroperasi 6 pagi hingga tengah malam (Bernama, 12 Dis). Kereta api penumpang pertama bertolak dari Gombak jam 7.45 malam dan dijadual tiba di Kota Bharu 11.45 malam; Ekspres ambil kira-kira 4 jam dan Transit kira-kira 5 jam (Malay Mail, 12 Dis). Tambang Ekonomi sehala bermula RM125 (Transit) atau RM147 (Ekspres) dan bersifat dinamik, dewasa warganegara dapat diskaun 30% Kelas Ekonomi untuk perjalanan hingga 12 Jan 2027 (serendah kira-kira RM88), dan 111,000 tiket sudah terjual dalam empat hari pertama jualan online (Bernama, 9 Dis). Ketika merasmikan operasi, Menteri Pengangkutan Anthony Loke berkata lebih 120,000 tiket sudah terjual sejak 5 Dis; ada penumpang ambil kira-kira dua jam untuk beli tiket online dan sesetengah gagal dapat tiket kerana habis dijual (Bernama, 12 Dis). ECRL juga beri amaran tentang penipu yang menyamar wakilnya untuk minta butiran bank atau OTP (NST, 6 Dis). Pada 13 Dis, Loke kata sambutan 'menggalakkan' dan jualan tiket untuk musim Tahun Baru Cina serta Hari Raya belum dibuka tetapi akan bermula tidak lama lagi; buat masa ini tiket boleh dibeli untuk perjalanan sehingga 12 Jan (The Star, 13 Dis). The Rakyat Post (14 Dis) turut lapor tempat duduk musim Tahun Baru Cina dan Raya masih 'dikunci' walaupun 120,000 tiket sudah terjual dalam tujuh hari.",
-   "angle": "Tutorial skrin penuh cara beli tiket ECRL di ecrl.com.my: pilih Transit vs Ekspres, semak jadual 12–16 perkhidmatan sehari, guna IC sendiri untuk diskaun 30%, dan elak ejen atau pautan tidak rasmi. Tambah perbandingan kos dengan memandu atau bas ke Pantai Timur untuk cuti sekolah.",
-   "ideas": [
-    "Cara Beli Tiket ECRL Online Step by Step",
-    "Tiket ECRL RM88: Syarat Diskaun 30% Korang Kena Tahu",
-    "ECRL Transit vs Ekspres: Mana Lebih Berbaloi?",
-    "ECRL Dah Jalan: Jadual 12–16 Trip Sehari",
-    "KL ke Kota Bharu Naik ECRL vs Kereta: Kira Kos"
-   ],
-   "competition": {
-    "level": "sederhana",
-    "checked": "15 Dis 2026",
-    "note": "Carian 15 Dis jumpa 2 Shorts BM ('Tutorial LENGKAP Cara Beli Tiket ECRL Online', 'Harga tiket ECRL berbaloi?') dan beberapa video Inggeris. Sudut pengalaman naik hari pertama, bila tiket TBC/Raya dibuka dan cara elak penipu masih kosong."
-   },
-   "seo": {
-    "keywords": [
-     "cara beli tiket ecrl",
-     "harga tiket ecrl",
-     "ecrl gombak kota bharu",
-     "diskaun 30 ecrl",
-     "jadual ecrl gombak kota bharu"
-    ],
-    "tags": [
-     "ecrl",
-     "tiket ecrl",
-     "east coast rail link",
-     "kereta api pantai timur",
-     "gombak kota bharu",
-     "tutorial beli tiket",
-     "diskaun tiket",
-     "cuti sekolah"
-    ],
-    "hashtags": [
-     "#ECRL",
-     "#TiketECRL",
-     "#PantaiTimur",
-     "#TipsJimat",
-     "#ImranWafi"
-    ],
-    "thumbs": [
-     "TIKET ECRL RM88!",
-     "ECRL DAH JALAN!",
-     "JANGAN BELI EJEN"
-    ]
-   },
-   "shorts": [
-    {
-     "title": "Tiket ECRL RM88? Ini Syaratnya",
-     "hook": "Tiket KL ke Kota Bharu RM88 je? Tapi ada syarat.",
-     "beat": "Terangkan diskaun 30% Kelas Ekonomi hanya untuk dewasa warganegara, perjalanan 12 Dis hingga 12 Jan 2027, guna IC sendiri dan tak boleh gabung dengan tambang konsesi."
-    },
-    {
-     "title": "Cara Beli Tiket ECRL Dalam 30 Saat",
-     "hook": "Nak beli tiket ECRL? Jangan Google, terus pergi sini.",
-     "beat": "Rakaman skrin ecrl.com.my: masuk barisan, pilih stesen dan tarikh, pilih Transit atau Ekspres, bayar guna kad, FPX atau e-wallet."
-    },
-    {
-     "title": "Jangan Beli Tiket ECRL Dari Ejen",
-     "hook": "Nampak orang jual tiket ECRL kat media sosial? Tunggu dulu.",
-     "beat": "Ingatkan tiket dijual di laman rasmi dan kaunter stesen mulai 12 Dis sahaja, app menyusul kemudian, jadi elak ejen dan pautan tidak rasmi."
-    }
-   ],
-   "faq": [
-    {
-     "q": "ECRL dah mula jalan ke?",
-     "a": "Ya, operasi komersial Gombak–Kota Bharu dirasmikan pada 12 Disember 2026, dengan 12 perkhidmatan sehari Isnin–Khamis dan 16 perkhidmatan Jumaat–Ahad."
-    },
-    {
-     "q": "Tiket ECRL berapa ringgit?",
-     "a": "Tambang Ekonomi sehala Gombak–Kota Bharu bermula RM125 (Transit) atau RM147 (Ekspres), dan harganya dinamik."
-    },
-    {
-     "q": "Macam mana nak dapat harga RM88?",
-     "a": "Dewasa warganegara dapat diskaun 30% Kelas Ekonomi untuk perjalanan 12 Dis 2026 hingga 12 Jan 2027, menjadikan tambang Transit serendah kira-kira RM88."
-    },
-    {
-     "q": "Nak beli tiket kat mana?",
-     "a": "Di laman rasmi ecrl.com.my atau kaunter stesen yang dibuka mulai 12 Disember; jualan melalui app akan dibuka kemudian."
-    },
-    {
-     "q": "Budak dan warga emas ada diskaun tak?",
-     "a": "Ada, 50% untuk kanak-kanak 2–12 tahun, warga emas 60 tahun ke atas, pemegang kad OKU dan pesara kerajaan, dan 40% untuk pelajar 13–24 tahun."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Bila ECRL mula operasi komersial?",
-     "o": [
-      "1 Disember 2026",
-      "12 Disember 2026",
-      "1 Januari 2027"
-     ],
-     "a": 1
-    },
-    {
-     "q": "Berapa jumlah stesen laluan Gombak–Kota Bharu?",
-     "o": [
-      "16 stesen",
-      "10 stesen",
-      "22 stesen"
-     ],
-     "a": 0
-    },
-    {
-     "q": "Diskaun Kelas Ekonomi untuk dewasa warganegara sebulan pertama?",
-     "o": [
-      "10%",
-      "50%",
-      "30%"
-     ],
-     "a": 2
-    }
-   ],
-   "sources": [
-    {
-     "name": "The Rakyat Post (14 Dis 2026): 120,000 tiket ECRL terjual, tiket TBC & Raya belum dibuka",
-     "url": "https://www.therakyatpost.com/news/malaysia/2026/12/14/120000-ecrl-tickets-sold-in-seven-days-cny-and-raya-seats-still-locked/"
-    },
-    {
-     "name": "The Star (13 Dis 2026)",
-     "url": "https://www.thestar.com.my/news/nation/2026/12/13/loke-ticket-sales-show-encouraging-response"
-    },
-    {
-     "name": "Bernama (12 Dis 2026): penumpang pertama ECRL, 120,000 tiket",
-     "url": "https://bernama.com/en/news.php?id=2647373"
-    },
-    {
-     "name": "Malay Mail (12 Dis 2026)",
-     "url": "https://www.malaymail.com/news/malaysia/2026/12/12/as-ecrl-opens-anwar-eyes-new-economic-opportunities-for-rural-east-coast-communities/246961"
-    },
-    {
-     "name": "Bernama: PM lancar operasi ECRL (12 Dis 2026)",
-     "url": "https://www.bernama.com/en/general/news.php?id=2647189"
-    },
-    {
-     "name": "The Star (10 Dis 2026): PM naik ECRL ke Bentong hari pelancaran",
-     "url": "https://www.thestar.com.my/news/nation/2026/12/10/pm-to-take-ecrl-to-bentong-on-launch-day"
-    },
-    {
-     "name": "NST (6 Dis 2026): ECRL amaran penipu",
-     "url": "https://www.nst.com.my/amp/news/nation/2026/12/1593724/ecrl-warns-public-scammers-ticket-sales-go-online"
-    },
-    {
-     "name": "Bernama (9 Dis 2026): 111,000 tiket ECRL terjual",
-     "url": "https://bernama.com/en/news.php?id=2646117"
-    },
-    {
-     "name": "SoyaCincau (5 Dis 2026)",
-     "url": "https://soyacincau.com/2026/12/05/ecrl-tickets-now-on-sale-from-rm88-opening-day-schedule-online-queue/"
-    },
-    {
-     "name": "RinggitPlus BM (3 Dis 2026)",
-     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/tiket-ecrl-dibuka-5-disember-kelas-ekonomi-diskaun-30-pada-bulan-pertama.html"
-    },
-    {
-     "name": "Malay Mail (3 Dis 2026)",
-     "url": "https://malaymail.com/news/malaysia/2026/12/03/ready-to-ride-ecrl-opens-ticket-sales-on-dec-5-fares-from-rm125-one-way/245711"
-    },
-    {
-     "name": "The Star (3 Dis 2026)",
-     "url": "https://www.thestar.com.my/news/nation/2026/12/03/ecrl-tickets-between-gombak-and-kota-baru-go-on-sale-dec-5"
-    },
-    {
-     "name": "Lowyat.NET",
-     "url": "https://www.lowyat.net/2026/410825/ecrl-tickets-sale-starting-5-december/"
-    },
-    {
-     "name": "ecentral.my – Harga tambang ECRL & cara beli tiket",
-     "url": "https://ecentral.my/harga-tambang-ecrl/"
-    },
-    {
-     "name": "Business Today (4 Dis 2026)",
-     "url": "https://www.businesstoday.com.my/2026/12/04/prime-minister-to-officiate-launch-of-ecrl-on-dec-12/"
-    },
-    {
-     "name": "Bernama (5 Dis 2026)",
-     "url": "https://bernama.com/en/news.php?id=2644151"
-    },
-    {
-     "name": "Malaysiakini (6 Dis 2026)",
-     "url": "https://www.malaysiakini.com/news/890619-ksn-menjelang-operasi-ecrl-jualan-tiket-lepasi-70000"
-    },
-    {
-     "name": "ecentral.my – Senarai bantuan & pengumuman minggu ini (7 Dis 2026)",
-     "url": "https://ecentral.my/senarai-bantuan-kerajaan-pengumuman-minggu-ini-7-dis-2026/"
-    }
-   ],
-   "prev_score": 83
-  },
-  {
    "id": "str-sara-2027-kadar",
    "cat": "kewangan",
    "status": "naik",
@@ -2348,7 +2032,7 @@
    },
    "deadline": "Tarikh bayaran Fasa 1 STR 2027 belum diumumkan; kemas kini maklumat di portal STR",
    "title": "Kadar STR & SARA 2027: semak berapa korang layak dapat",
-   "why": "Belanjawan 2027 (9 Okt 2026) naikkan peruntukan STR dan SARA kepada RM16 bilion: penerima STR layak SARA sehingga RM150 sebulan atau RM1,800 setahun untuk sehingga 9 juta orang, manakala dewasa 18 tahun ke atas yang bukan penerima STR dapat SARA MADANI RM100 dua kali, sebelum Aidilfitri dan sebelum Hari Merdeka (RinggitPlus). Pada 8 Dis 2026, eCentral.my terbitkan jadual kadar STR & SARA 2027 ikut kategori, yang ditonjolkan di halaman utamanya minggu ini; contohnya isi rumah berpendapatan RM2,500 ke bawah dengan 1–2 anak disenaraikan RM600 STR tunai + RM1,800 SARA, dan bujang 21–59 tahun berpendapatan RM2,500 ke bawah RM600 melalui SARA. Pada 13, 15 dan 16 Dis 2026, halaman 'STR 2027 – Kemaskini & Permohonan Fasa 1' kekal di tangga kedua senarai trending eCentral.my. Permohonan dan kemas kini STR 2027 dibuka sepanjang tahun di bantuantunai.hasil.gov.my, tetapi tarikh bayaran Fasa 1 2027 belum diumumkan; sebagai rujukan, Fasa 1 2026 disalurkan mulai 20 Jan 2026 (MOF). RinggitPlus (14 Dis) tambah, SARA Bulanan 2027 dikreditkan automatik setiap bulan Jan–Dis 2027 kepada penerima STR 2027, dan jika STR diluluskan lewat, kelayakan SARA bermula bulan kelulusan.",
+   "why": "Belanjawan 2027 (9 Okt 2026) naikkan peruntukan STR dan SARA kepada RM16 bilion: penerima STR layak SARA sehingga RM150 sebulan atau RM1,800 setahun untuk sehingga 9 juta orang, manakala dewasa 18 tahun ke atas yang bukan penerima STR dapat SARA MADANI RM100 dua kali, sebelum Aidilfitri dan sebelum Hari Merdeka (RinggitPlus). Pada 8 Dis 2026, eCentral.my terbitkan jadual kadar STR & SARA 2027 ikut kategori, yang ditonjolkan di halaman utamanya minggu ini; contohnya isi rumah berpendapatan RM2,500 ke bawah dengan 1–2 anak disenaraikan RM600 STR tunai + RM1,800 SARA, dan bujang 21–59 tahun berpendapatan RM2,500 ke bawah RM600 melalui SARA. Pada 13, 15 dan 16 Dis 2026, halaman 'STR 2027 – Kemaskini & Permohonan Fasa 1' kekal di tangga kedua senarai trending eCentral.my. Permohonan dan kemas kini STR 2027 dibuka sepanjang tahun di bantuantunai.hasil.gov.my, tetapi tarikh bayaran Fasa 1 2027 belum diumumkan; sebagai rujukan, Fasa 1 2026 disalurkan mulai 20 Jan 2026 (MOF). RinggitPlus (14 Dis) tambah, SARA Bulanan 2027 dikreditkan automatik setiap bulan Jan–Dis 2027 kepada penerima STR 2027, dan jika STR diluluskan lewat, kelayakan SARA bermula bulan kelulusan. Pada 18 Dis, halaman STR 2027 masih di tangga kedua senarai trending eCentral.my.",
    "angle": "Video 'kira bantuan korang 2027': terangkan beza STR tunai dan SARA kredit MyKad, tunjuk jadual ikut pendapatan dan bilangan anak, dan cara semak serta kemas kini status di portal rasmi. Tekankan angka mesti disahkan dengan HASiL dan tarikh bayaran belum diumumkan.",
    "ideas": [
     "Kadar STR & SARA 2027: Korang Dapat Berapa?",
@@ -2491,6 +2175,153 @@
      "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/sara-boleh-digunakan-di-216-pasar-tani-fama-mulai-2027.html"
     }
    ]
+  },
+  {
+   "id": "sahabat-madani-tebus-tng",
+   "cat": "tutorial",
+   "status": "naik",
+   "score": 80,
+   "icon": "link",
+   "app": {
+    "name": "Sahabat MADANI"
+   },
+   "title": "App Sahabat MADANI tular: daftar & tebus mata ke TNG eWallet",
+   "why": "Gerakan Sahabat MADANI dilancarkan Perdana Menteri Anwar Ibrahim di UiTM Permatang Pauh pada 29 Ogos 2026 dengan 11,060 sukarelawan berdaftar, kemudian diperluas ke Selangor (Bernama, 29 Ogos & 17 Okt 2026). Minggu ini app Sahabat MADANI tular di Threads dengan ramai pengguna berkongsi kod rujukan dan tangkap layar tebusan RM5 ke TNG eWallet, manakala panduan eCentral.my (14–15 Dis) terangkan app ini untuk belia 18–40 tahun di bawah ICU JPM: daftar guna butiran MyKad dan OTP, lengkapkan profil untuk 50 mata (cukup untuk tebus RM5 pertama), dan pautkan TNG eWallet dengan nombor telefon yang sama. Kadar tebusan dan dakwaan 'sampai RM150' di media sosial belum disahkan kenyataan rasmi, jadi semak terus dalam app.",
+   "angle": "Tutorial skrin telefon langkah demi langkah: muat turun app rasmi, daftar, pautkan TNG dan tebus mata, sambil jelaskan ini mata ganjaran aktiviti sukarelawan (bukan duit percuma tanpa syarat) dan ingatkan jaga data peribadi serta jangan tertipu app palsu.",
+   "ideas": [
+    "Cara Daftar Sahabat MADANI & Tebus RM5 ke TNG",
+    "Sahabat MADANI Scam Ke? Ini Faktanya",
+    "Kod Rujukan Sahabat MADANI: Berbaloi Ke Kongsi?",
+    "Kumpul Mata Sahabat MADANI: Program Sukarelawan",
+    "TNG Tak Masuk? Cara Pautkan Akaun Betul-Betul"
+   ],
+   "competition": {
+    "level": "tinggi",
+    "note": "Carian 17 Dis tidak jumpa video BM khusus tentang tebus mata Sahabat MADANI ke TNG; yang keluar hanyalah tutorial lama eMADANI RM100. Sudut tutorial daftar + tebus + semak keselamatan data masih kosong.",
+    "checked": "17 Dis 2026"
+   },
+   "seo": {
+    "keywords": [
+     "sahabat madani",
+     "cara daftar sahabat madani",
+     "sahabat madani tng ewallet",
+     "tebus mata sahabat madani",
+     "kod rujukan sahabat madani"
+    ],
+    "tags": [
+     "sahabat madani",
+     "tng ewallet",
+     "duit percuma",
+     "app kerajaan",
+     "sukarelawan belia",
+     "icu jpm",
+     "tebus ganjaran",
+     "tutorial app"
+    ],
+    "hashtags": [
+     "#sahabatmadani",
+     "#tngewallet",
+     "#duitpercuma",
+     "#appkerajaan",
+     "#belia"
+    ],
+    "thumbs": [
+     "RM5 MASUK TNG?",
+     "APP KERAJAAN BAGI DUIT",
+     "BUKAN SCAM?"
+    ]
+   },
+   "shorts": [
+    {
+     "title": "Daftar Sahabat MADANI dalam 60 Saat",
+     "hook": "App kerajaan ni boleh tebus mata ke TNG eWallet.",
+     "beat": "Rakam skrin: muat turun app, daftar guna butiran MyKad dan OTP, lengkapkan profil, kemudian pautkan TNG eWallet di bahagian ganjaran."
+    },
+    {
+     "title": "Sahabat MADANI: Scam atau Betul?",
+     "hook": "Semua orang kongsi kod SM-XXXX, ini scam ke?",
+     "beat": "Terangkan app ini di bawah ICU JPM dan program dilancar PM pada Ogos 2026; ganjaran ialah mata aktiviti, dan muat turun hanya dari App Store atau Play Store."
+    },
+    {
+     "title": "3 Silap Bila Tebus Mata ke TNG",
+     "hook": "Mata dah ada tapi TNG tak masuk? Ni sebabnya.",
+     "beat": "Nombor telefon TNG tak sama dengan akaun app, profil tak lengkap, dan tertipu link app palsu; ingatkan kadar ganjaran ikut dalam app."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Sahabat MADANI ni app kerajaan ke?",
+     "a": "Ya, ia program belia di bawah ICU Jabatan Perdana Menteri yang dilancarkan Perdana Menteri pada Ogos 2026."
+    },
+    {
+     "q": "Siapa boleh daftar?",
+     "a": "Menurut panduan eCentral.my, app ini untuk belia warganegara berumur 18 hingga 40 tahun."
+    },
+    {
+     "q": "Betul ke dapat RM5 masuk TNG?",
+     "a": "Panduan eCentral.my kata 50 mata untuk lengkapkan profil cukup untuk tebus RM5 pertama, tetapi kadar ini belum diumumkan secara rasmi dan boleh berubah."
+    },
+    {
+     "q": "Kenapa TNG aku tak dapat ganjaran?",
+     "a": "Pastikan akaun TNG eWallet dipautkan di bahagian ganjaran guna nombor telefon yang sama dengan akaun Sahabat MADANI."
+    },
+    {
+     "q": "Betul ke boleh dapat sampai RM150?",
+     "a": "Dakwaan itu hanya dari hantaran media sosial dan belum disahkan sumber rasmi, jadi semak jumlah mata dan ganjaran dalam app sendiri."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Sahabat MADANI dilancarkan oleh siapa pada Ogos 2026?",
+     "o": [
+      "Menteri Belia",
+      "Perdana Menteri",
+      "Gabenor BNM"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Mata Sahabat MADANI boleh ditebus ke e-wallet apa (menurut eCentral)?",
+     "o": [
+      "Boost",
+      "ShopeePay",
+      "TNG eWallet"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Berapa sukarelawan berdaftar semasa pelancaran 29 Ogos 2026?",
+     "o": [
+      "11,060",
+      "1,106",
+      "110,600"
+     ],
+     "a": 0
+    }
+   ],
+   "sources": [
+    {
+     "name": "eCentral.my: Sahabat MADANI – cara daftar, fungsi aplikasi & kelebihan (boleh tebus TNG eWallet)",
+     "url": "https://ecentral.my/sahabat-madani/"
+    },
+    {
+     "name": "Bernama (29 Ogos 2026): Anwar lancar Sahabat MADANI, 11,060 sukarelawan berdaftar",
+     "url": "https://www.bernama.com/bm/am/news.php?id=2600657"
+    },
+    {
+     "name": "Bernama (17 Okt 2026): Sahabat MADANI Selangor perluas penglibatan belia",
+     "url": "https://www.bernama.com/bm/am/news.php?id=2621888"
+    },
+    {
+     "name": "Threads: hantaran pengguna kongsi tebusan RM5 TNG (bukan sumber rasmi)",
+     "url": "https://www.threads.com/@mirae_amira89/post/DgkZAa0kdkK/terima-kasih-sahabat-madani-bagi-credit-t-g-ewallet-rm-nak-jugak-rm-download/"
+    },
+    {
+     "name": "Newswav (salinan panduan eCentral.my)",
+     "url": "https://newswav.com/article/sahabat-madani-cara-daftar-fungsi-aplikasi-kelebihan-boleh-tebus-tng-ewalle-A2612_JYP2ai"
+    }
+   ],
+   "prev_score": 82
   },
   {
    "angle": "Video amaran pendek: buka dengan fakta TikTok kini platform nombor satu scammer, kemudian 3 taktik terkini (iklan pelaburan palsu di media sosial, SMS saman palsu, 'tap kad pada telefon') dan kenapa 24 jam pertama penting untuk lapor ke NSRC 997. Mudah dikongsi di WhatsApp keluarga.",
@@ -2768,7 +2599,7 @@
     "Beli Phone & Laptop, Boleh Kurangkan PCB?",
     "Dapat E-mel CP500? Ini Penjelasan LHDN"
    ],
-   "prev_score": 80,
+   "prev_score": 79,
    "quiz": [
     {
      "a": 1,
@@ -2798,7 +2629,7 @@
      "q": "Borang untuk pekerja yang tukar kerja pertengahan tahun ialah…"
     }
    ],
-   "score": 79,
+   "score": 80,
    "seo": {
     "hashtags": [
      "#PCB",
@@ -2849,6 +2680,10 @@
    ],
    "sources": [
     {
+     "name": "RinggitPlus via Newswav (18 Dis 2026): 2026 ubah cara rakyat belanja, simpan dan pinjam",
+     "url": "https://newswav.com/article/2026-changed-how-malaysians-spend-save-and-borrow-A2612_XB8SRz"
+    },
+    {
      "name": "The Star (30 Nov 2026)",
      "url": "https://www.thestar.com.my/news/nation/2026/11/30/lhdn-cp500-penalty-exemption-remains-in-force-for-year-of-assessment-2026"
     },
@@ -2875,7 +2710,208 @@
    ],
    "status": "naik",
    "title": "Pelepasan cukai 2026: hantar TP1 sebelum 31 Dis, e-mel CP500 jangan panik",
-   "why": "RinggitPlus (24 Nov 2026) ingatkan pekerja boleh hantar borang TP1 kepada HR atau bahagian gaji (bukan LHDN) untuk tuntut pelepasan yang belum dikira dalam gaji, seperti gaya hidup sehingga RM2,500, sukan RM1,000 dan perubatan diri/keluarga sehingga RM10,000, supaya potongan PCB baki bulan tahun ini lebih rendah. Dalam contoh artikel, pekerja bergaji RM5,000 yang tuntut RM3,500 pelepasan melalui TP1 jimat RM210 dari Okt hingga Dis (PCB turun dari RM110 ke RM40 sebulan). Tiada tarikh akhir tetap, tetapi borang yang sampai selepas cut-off payroll hanya berkuat kuasa bulan berikutnya, dan pelepasan yang sama masih perlu diisi dalam e-Filing. Sin Chew (30 Nov) pula ingatkan perbelanjaan pelepasan cukai Tahun Taksiran 2026 seperti perubatan, pendidikan, insurans, gaya hidup dan sukan secara umumnya mesti berlaku antara 1 Jan hingga 31 Dis 2026, dan bayaran pada 2027 biasanya tidak boleh dituntut untuk 2026. Dalam masa sama, LHDN (The Star, 30 Nov) mohon maaf selepas e-mel peringatan CP500 dihantar dan mengelirukan pembayar cukai: pengecualian penalti ansuran CP500 untuk individu berpendapatan penggajian kekal bagi Tahun Taksiran 2026, mereka yang hanya ada gaji boleh abaikan notis dan e-mel itu, manakala yang ada pendapatan lain (sewa, faedah, royalti) tidak akan didenda tetapi digalakkan bayar secara sukarela. Bernama (8 Dis) pula lapor kira-kira RM20.27 bilion lebihan cukai pendapatan sudah dipulangkan kepada 3.65 juta pembayar cukai setakat 31 Okt 2026. RinggitPlus (14 Dis) turut ingatkan caruman PRS sehingga RM3,000 mesti dibuat sebelum 31 Dis untuk dituntut bagi YA2026. Dalam perkembangan lain, LHDN umum mulai 1 Jul 2027 pelantikan ejen cukai mesti dibuat online melalui MyTax (borang CP55 dimansuhkan), dengan peraturan baharu berkuat kuasa 1 Jan 2027 dan had dua ejen serentak (The Star, 15 Dis)."
+   "why": "Ringkasan RinggitPlus (18 Dis 2026) ingatkan perbelanjaan dan caruman untuk pelepasan YA2026 mesti dibuat sebelum 31 Dis 2026, pelepasan penjagaan anak naik dari RM2,000 ke RM3,000, dan cadangan Belanjawan 2027 menaikkan pelepasan individu dari RM9,000 ke RM12,000 untuk YA2027 masih menunggu kelulusan Dewan Negara setakat 17 Dis. RinggitPlus (24 Nov 2026) ingatkan pekerja boleh hantar borang TP1 kepada HR atau bahagian gaji (bukan LHDN) untuk tuntut pelepasan yang belum dikira dalam gaji, seperti gaya hidup sehingga RM2,500, sukan RM1,000 dan perubatan diri/keluarga sehingga RM10,000, supaya potongan PCB baki bulan tahun ini lebih rendah. Dalam contoh artikel, pekerja bergaji RM5,000 yang tuntut RM3,500 pelepasan melalui TP1 jimat RM210 dari Okt hingga Dis (PCB turun dari RM110 ke RM40 sebulan). Tiada tarikh akhir tetap, tetapi borang yang sampai selepas cut-off payroll hanya berkuat kuasa bulan berikutnya, dan pelepasan yang sama masih perlu diisi dalam e-Filing. Sin Chew (30 Nov) pula ingatkan perbelanjaan pelepasan cukai Tahun Taksiran 2026 seperti perubatan, pendidikan, insurans, gaya hidup dan sukan secara umumnya mesti berlaku antara 1 Jan hingga 31 Dis 2026, dan bayaran pada 2027 biasanya tidak boleh dituntut untuk 2026. Dalam masa sama, LHDN (The Star, 30 Nov) mohon maaf selepas e-mel peringatan CP500 dihantar dan mengelirukan pembayar cukai: pengecualian penalti ansuran CP500 untuk individu berpendapatan penggajian kekal bagi Tahun Taksiran 2026, mereka yang hanya ada gaji boleh abaikan notis dan e-mel itu, manakala yang ada pendapatan lain (sewa, faedah, royalti) tidak akan didenda tetapi digalakkan bayar secara sukarela. Bernama (8 Dis) pula lapor kira-kira RM20.27 bilion lebihan cukai pendapatan sudah dipulangkan kepada 3.65 juta pembayar cukai setakat 31 Okt 2026. RinggitPlus (14 Dis) turut ingatkan caruman PRS sehingga RM3,000 mesti dibuat sebelum 31 Dis untuk dituntut bagi YA2026. Dalam perkembangan lain, LHDN umum mulai 1 Jul 2027 pelantikan ejen cukai mesti dibuat online melalui MyTax (borang CP55 dimansuhkan), dengan peraturan baharu berkuat kuasa 1 Jan 2027 dan had dua ejen serentak (The Star, 15 Dis)."
+  },
+  {
+   "id": "ecrl-tiket-online",
+   "cat": "tutorial",
+   "status": "naik",
+   "score": 79,
+   "icon": "map",
+   "app": {
+    "name": "Laman rasmi ECRL",
+    "url": "https://www.ecrl.com.my"
+   },
+   "deadline": "Diskaun 30% Kelas Ekonomi untuk perjalanan hingga 12 Jan 2027 (tinggal 25 hari); tiket TBC/Raya belum dibuka",
+   "title": "ECRL dah beroperasi: cara beli tiket & dapat diskaun 30%",
+   "why": "Perdana Menteri Anwar Ibrahim merasmikan operasi komersial ECRL fasa pertama Gombak–Kota Bharu (523km, 16 stesen) di Terminal Bersepadu Gombak pada 12 Dis 2026; kereta api bergerak sehingga 160km/j, dengan 12 perkhidmatan sehari Isnin–Khamis dan 16 perkhidmatan Jumaat–Ahad, beroperasi 6 pagi hingga tengah malam (Bernama, 12 Dis). Kereta api penumpang pertama bertolak dari Gombak jam 7.45 malam dan dijadual tiba di Kota Bharu 11.45 malam; Ekspres ambil kira-kira 4 jam dan Transit kira-kira 5 jam (Malay Mail, 12 Dis). Tambang Ekonomi sehala bermula RM125 (Transit) atau RM147 (Ekspres) dan bersifat dinamik, dewasa warganegara dapat diskaun 30% Kelas Ekonomi untuk perjalanan hingga 12 Jan 2027 (serendah kira-kira RM88), dan 111,000 tiket sudah terjual dalam empat hari pertama jualan online (Bernama, 9 Dis). Ketika merasmikan operasi, Menteri Pengangkutan Anthony Loke berkata lebih 120,000 tiket sudah terjual sejak 5 Dis; ada penumpang ambil kira-kira dua jam untuk beli tiket online dan sesetengah gagal dapat tiket kerana habis dijual (Bernama, 12 Dis). ECRL juga beri amaran tentang penipu yang menyamar wakilnya untuk minta butiran bank atau OTP (NST, 6 Dis). Pada 13 Dis, Loke kata sambutan 'menggalakkan' dan jualan tiket untuk musim Tahun Baru Cina serta Hari Raya belum dibuka tetapi akan bermula tidak lama lagi; buat masa ini tiket boleh dibeli untuk perjalanan sehingga 12 Jan (The Star, 13 Dis). The Rakyat Post (14 Dis) turut lapor tempat duduk musim Tahun Baru Cina dan Raya masih 'dikunci' walaupun 120,000 tiket sudah terjual dalam tujuh hari.",
+   "angle": "Tutorial skrin penuh cara beli tiket ECRL di ecrl.com.my: pilih Transit vs Ekspres, semak jadual 12–16 perkhidmatan sehari, guna IC sendiri untuk diskaun 30%, dan elak ejen atau pautan tidak rasmi. Tambah perbandingan kos dengan memandu atau bas ke Pantai Timur untuk cuti sekolah.",
+   "ideas": [
+    "Cara Beli Tiket ECRL Online Step by Step",
+    "Tiket ECRL RM88: Syarat Diskaun 30% Korang Kena Tahu",
+    "ECRL Transit vs Ekspres: Mana Lebih Berbaloi?",
+    "ECRL Dah Jalan: Jadual 12–16 Trip Sehari",
+    "KL ke Kota Bharu Naik ECRL vs Kereta: Kira Kos"
+   ],
+   "competition": {
+    "level": "sederhana",
+    "checked": "15 Dis 2026",
+    "note": "Carian 15 Dis jumpa 2 Shorts BM ('Tutorial LENGKAP Cara Beli Tiket ECRL Online', 'Harga tiket ECRL berbaloi?') dan beberapa video Inggeris. Sudut pengalaman naik hari pertama, bila tiket TBC/Raya dibuka dan cara elak penipu masih kosong."
+   },
+   "seo": {
+    "keywords": [
+     "cara beli tiket ecrl",
+     "harga tiket ecrl",
+     "ecrl gombak kota bharu",
+     "diskaun 30 ecrl",
+     "jadual ecrl gombak kota bharu"
+    ],
+    "tags": [
+     "ecrl",
+     "tiket ecrl",
+     "east coast rail link",
+     "kereta api pantai timur",
+     "gombak kota bharu",
+     "tutorial beli tiket",
+     "diskaun tiket",
+     "cuti sekolah"
+    ],
+    "hashtags": [
+     "#ECRL",
+     "#TiketECRL",
+     "#PantaiTimur",
+     "#TipsJimat",
+     "#ImranWafi"
+    ],
+    "thumbs": [
+     "TIKET ECRL RM88!",
+     "ECRL DAH JALAN!",
+     "JANGAN BELI EJEN"
+    ]
+   },
+   "shorts": [
+    {
+     "title": "Tiket ECRL RM88? Ini Syaratnya",
+     "hook": "Tiket KL ke Kota Bharu RM88 je? Tapi ada syarat.",
+     "beat": "Terangkan diskaun 30% Kelas Ekonomi hanya untuk dewasa warganegara, perjalanan 12 Dis hingga 12 Jan 2027, guna IC sendiri dan tak boleh gabung dengan tambang konsesi."
+    },
+    {
+     "title": "Cara Beli Tiket ECRL Dalam 30 Saat",
+     "hook": "Nak beli tiket ECRL? Jangan Google, terus pergi sini.",
+     "beat": "Rakaman skrin ecrl.com.my: masuk barisan, pilih stesen dan tarikh, pilih Transit atau Ekspres, bayar guna kad, FPX atau e-wallet."
+    },
+    {
+     "title": "Jangan Beli Tiket ECRL Dari Ejen",
+     "hook": "Nampak orang jual tiket ECRL kat media sosial? Tunggu dulu.",
+     "beat": "Ingatkan tiket dijual di laman rasmi dan kaunter stesen mulai 12 Dis sahaja, app menyusul kemudian, jadi elak ejen dan pautan tidak rasmi."
+    }
+   ],
+   "faq": [
+    {
+     "q": "ECRL dah mula jalan ke?",
+     "a": "Ya, operasi komersial Gombak–Kota Bharu dirasmikan pada 12 Disember 2026, dengan 12 perkhidmatan sehari Isnin–Khamis dan 16 perkhidmatan Jumaat–Ahad."
+    },
+    {
+     "q": "Tiket ECRL berapa ringgit?",
+     "a": "Tambang Ekonomi sehala Gombak–Kota Bharu bermula RM125 (Transit) atau RM147 (Ekspres), dan harganya dinamik."
+    },
+    {
+     "q": "Macam mana nak dapat harga RM88?",
+     "a": "Dewasa warganegara dapat diskaun 30% Kelas Ekonomi untuk perjalanan 12 Dis 2026 hingga 12 Jan 2027, menjadikan tambang Transit serendah kira-kira RM88."
+    },
+    {
+     "q": "Nak beli tiket kat mana?",
+     "a": "Di laman rasmi ecrl.com.my atau kaunter stesen yang dibuka mulai 12 Disember; jualan melalui app akan dibuka kemudian."
+    },
+    {
+     "q": "Budak dan warga emas ada diskaun tak?",
+     "a": "Ada, 50% untuk kanak-kanak 2–12 tahun, warga emas 60 tahun ke atas, pemegang kad OKU dan pesara kerajaan, dan 40% untuk pelajar 13–24 tahun."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Bila ECRL mula operasi komersial?",
+     "o": [
+      "1 Disember 2026",
+      "12 Disember 2026",
+      "1 Januari 2027"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Berapa jumlah stesen laluan Gombak–Kota Bharu?",
+     "o": [
+      "16 stesen",
+      "10 stesen",
+      "22 stesen"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Diskaun Kelas Ekonomi untuk dewasa warganegara sebulan pertama?",
+     "o": [
+      "10%",
+      "50%",
+      "30%"
+     ],
+     "a": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Rakyat Post (14 Dis 2026): 120,000 tiket ECRL terjual, tiket TBC & Raya belum dibuka",
+     "url": "https://www.therakyatpost.com/news/malaysia/2026/12/14/120000-ecrl-tickets-sold-in-seven-days-cny-and-raya-seats-still-locked/"
+    },
+    {
+     "name": "The Star (13 Dis 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/12/13/loke-ticket-sales-show-encouraging-response"
+    },
+    {
+     "name": "Bernama (12 Dis 2026): penumpang pertama ECRL, 120,000 tiket",
+     "url": "https://bernama.com/en/news.php?id=2647373"
+    },
+    {
+     "name": "Malay Mail (12 Dis 2026)",
+     "url": "https://www.malaymail.com/news/malaysia/2026/12/12/as-ecrl-opens-anwar-eyes-new-economic-opportunities-for-rural-east-coast-communities/246961"
+    },
+    {
+     "name": "Bernama: PM lancar operasi ECRL (12 Dis 2026)",
+     "url": "https://www.bernama.com/en/general/news.php?id=2647189"
+    },
+    {
+     "name": "The Star (10 Dis 2026): PM naik ECRL ke Bentong hari pelancaran",
+     "url": "https://www.thestar.com.my/news/nation/2026/12/10/pm-to-take-ecrl-to-bentong-on-launch-day"
+    },
+    {
+     "name": "NST (6 Dis 2026): ECRL amaran penipu",
+     "url": "https://www.nst.com.my/amp/news/nation/2026/12/1593724/ecrl-warns-public-scammers-ticket-sales-go-online"
+    },
+    {
+     "name": "Bernama (9 Dis 2026): 111,000 tiket ECRL terjual",
+     "url": "https://bernama.com/en/news.php?id=2646117"
+    },
+    {
+     "name": "SoyaCincau (5 Dis 2026)",
+     "url": "https://soyacincau.com/2026/12/05/ecrl-tickets-now-on-sale-from-rm88-opening-day-schedule-online-queue/"
+    },
+    {
+     "name": "RinggitPlus BM (3 Dis 2026)",
+     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/tiket-ecrl-dibuka-5-disember-kelas-ekonomi-diskaun-30-pada-bulan-pertama.html"
+    },
+    {
+     "name": "Malay Mail (3 Dis 2026)",
+     "url": "https://malaymail.com/news/malaysia/2026/12/03/ready-to-ride-ecrl-opens-ticket-sales-on-dec-5-fares-from-rm125-one-way/245711"
+    },
+    {
+     "name": "The Star (3 Dis 2026)",
+     "url": "https://www.thestar.com.my/news/nation/2026/12/03/ecrl-tickets-between-gombak-and-kota-baru-go-on-sale-dec-5"
+    },
+    {
+     "name": "Lowyat.NET",
+     "url": "https://www.lowyat.net/2026/410825/ecrl-tickets-sale-starting-5-december/"
+    },
+    {
+     "name": "ecentral.my – Harga tambang ECRL & cara beli tiket",
+     "url": "https://ecentral.my/harga-tambang-ecrl/"
+    },
+    {
+     "name": "Business Today (4 Dis 2026)",
+     "url": "https://www.businesstoday.com.my/2026/12/04/prime-minister-to-officiate-launch-of-ecrl-on-dec-12/"
+    },
+    {
+     "name": "Bernama (5 Dis 2026)",
+     "url": "https://bernama.com/en/news.php?id=2644151"
+    },
+    {
+     "name": "Malaysiakini (6 Dis 2026)",
+     "url": "https://www.malaysiakini.com/news/890619-ksn-menjelang-operasi-ecrl-jualan-tiket-lepasi-70000"
+    },
+    {
+     "name": "ecentral.my – Senarai bantuan & pengumuman minggu ini (7 Dis 2026)",
+     "url": "https://ecentral.my/senarai-bantuan-kerajaan-pengumuman-minggu-ini-7-dis-2026/"
+    }
+   ],
+   "prev_score": 81
   },
   {
    "id": "prs-jimat-cukai-31-dis",
@@ -3007,139 +3043,142 @@
    ]
   },
   {
-   "id": "sara-pasar-tani-2027",
+   "id": "rumah-pertama-sjkp-100",
    "cat": "kewangan",
    "status": "naik",
-   "score": 76,
-   "prev_score": 78,
-   "icon": "cart",
+   "score": 74,
+   "prev_score": null,
+   "icon": "aid",
    "app": {
-    "name": "Portal SARA / app MyKasih",
-    "url": "https://sara.gov.my"
+    "name": "CIMB (SJKP)",
+    "url": "https://www.cimb.com.my/en/personal/day-to-day-banking/financing/other-information/cimb-my-first-home.html"
    },
-   "deadline": "Mula 2027; baki SARA 2026 tetap luput 31 Dis 2026",
-   "title": "SARA boleh guna di 216 Pasar Tani FAMA mulai 2027",
-   "why": "Mulai 2027, kredit SARA boleh digunakan untuk ikan, ayam, sayur dan barang basah lain di 216 Pasar Tani dan Tamu FAMA seluruh negara, menjadikan barang segar dan basah kategori ke-16 yang dibenarkan (RinggitPlus, 14–15 Dis 2026, memetik MOF melalui Business Today, 13 Dis). Bayaran mesti guna MyKad penerima dan hanya gerai berdaftar sebagai Rakan Niaga SARA boleh terima; jika belian melebihi baki, beza dibayar sendiri. SARA Bulanan 2027 dikreditkan automatik kepada penerima STR 2027 setiap bulan Jan–Dis 2027, contohnya RM150 sebulan bagi isi rumah berpendapatan RM2,500 ke bawah (RM250 jika tersenarai miskin atau miskin tegar dalam eKasih).",
-   "angle": "Terangkan apa yang berubah untuk SARA 2027 (barang basah di pasar tani) dan tunjuk cara cari gerai Rakan Niaga SARA, sambil ingatkan baki 2026 tetap hangus 31 Dis.",
+   "title": "Pinjaman rumah pertama 100% CIMB bawah SJKP: siapa layak?",
+   "why": "Pada 15 Dis 2026, CIMB umum pembiayaan sehingga 100% untuk pembeli rumah pertama di bawah Skim Jaminan Kredit Perumahan (SJKP) bagi rumah berharga sehingga RM500,000, ditambah margin sehingga 5% untuk kos guaman, penilaian dan perlindungan pinjaman, termasuk untuk mereka yang tiada slip gaji tetap (The Star; Business Today, 15 Dis). RinggitPlus (16 Dis) terangkan syaratnya: warganegara 18 tahun ke atas, pembeli rumah pertama, pendapatan bulanan tidak melebihi RM11,819, rumah untuk diduduki sendiri, jumlah ansuran semua hutang tidak melebihi 65% pendapatan kasar, tiada tunggakan CCRIS lebih dua bulan dalam 12 bulan lepas, dan tempoh sehingga 35 tahun; jumlah pinjaman dihadkan RM500,000. Dalam contoh RinggitPlus (kadar ilustrasi 4.8%, 35 tahun), pinjaman 105% bermakna ansuran kira-kira RM1,550 sebulan berbanding RM1,328 pada margin 90%, iaitu kira-kira RM222 lebih setiap bulan.",
+   "angle": "Video penerang 'rumah pertama tanpa deposit': siapa layak SJKP, kira beza ansuran 100% vs 90%, dan senarai dokumen. Ingatkan pinjaman penuh bermakna hutang lebih besar dan bunga lebih tinggi sepanjang tempoh, jadi kira kemampuan dulu.",
    "ideas": [
-    "SARA 2027 Boleh Beli Ikan & Ayam di Pasar Tani!",
-    "Cara Guna SARA di Pasar Tani FAMA (Step by Step)",
-    "Kadar SARA Bulanan 2027: Berapa Korang Dapat?",
-    "Gerai Pasar Tani Mana Terima SARA? Cara Semak",
-    "16 Kategori Barang SARA 2027: Apa Yang Baru?"
+    "Beli Rumah Tanpa Deposit? SJKP CIMB 100% Diterangkan",
+    "Gaji Bawah RM11,819: Cara Layak Pinjaman SJKP",
+    "Tiada Slip Gaji Boleh Beli Rumah? Ini Syaratnya",
+    "Pinjaman 100% vs 90%: Beza Ansuran RM222 Sebulan",
+    "5 Sebab Pinjaman SJKP Korang Boleh Ditolak"
    ],
    "competition": {
     "level": "tinggi",
-    "note": "Carian YouTube hanya jumpa video umum SARA/STR dan berita kredit SARA; tiada video BM khusus tentang SARA di Pasar Tani FAMA untuk 2027. Sudut tutorial bayar guna MyKad di gerai pasar tani masih kosong.",
-    "checked": "15 Dis 2026"
+    "note": "Carian 18 Dis jumpa video BM lama tentang SJKP secara umum (tiada slip gaji, rumah pertama) dan klip Belanjawan 2027 dalam Bahasa Inggeris, tetapi belum nampak video BM tentang tawaran CIMB 100% yang diumum 15 Dis. Sudut kira beza ansuran dan senarai syarat masih kosong.",
+    "checked": "18 Dis 2026"
    },
    "seo": {
     "keywords": [
-     "sara pasar tani",
-     "sara 2027 barang basah",
-     "cara guna sara pasar tani fama",
-     "kadar sara bulanan 2027",
-     "semak rakan niaga sara"
+     "pinjaman rumah pertama 100",
+     "sjkp cimb 2026",
+     "skim jaminan kredit perumahan",
+     "beli rumah tanpa deposit",
+     "pinjaman rumah tiada slip gaji"
     ],
     "tags": [
-     "sara 2027",
-     "sumbangan asas rahmah",
-     "pasar tani fama",
-     "sara mykad",
-     "str 2027",
-     "bantuan kerajaan 2027",
-     "mykasih",
-     "sara bulanan"
+     "sjkp",
+     "rumah pertama",
+     "pinjaman rumah",
+     "cimb",
+     "beli rumah",
+     "tiada slip gaji",
+     "deposit rumah",
+     "kewangan peribadi"
     ],
     "hashtags": [
-     "#SARA2027",
-     "#PasarTani",
-     "#BantuanKerajaan",
-     "#STR2027",
-     "#JimatBelanja"
+     "#RumahPertama",
+     "#SJKP",
+     "#PinjamanRumah",
+     "#BeliRumah",
+     "#KewanganPeribadi"
     ],
     "thumbs": [
-     "SARA DI PASAR TANI!",
-     "IKAN AYAM BOLEH",
-     "SARA 2027 BERUBAH"
+     "RUMAH TANPA DEPOSIT?",
+     "PINJAMAN 100% SJKP",
+     "LAYAK KE TAK?"
     ]
    },
    "shorts": [
     {
-     "title": "SARA 2027: Kini Boleh Beli Ikan & Ayam",
-     "hook": "Tahun depan, SARA korang boleh beli ikan dan ayam kat pasar tani!",
-     "beat": "Terangkan 216 Pasar Tani dan Tamu FAMA akan terima SARA mulai 2027 untuk barang segar dan basah, kategori ke-16. Ingatkan bayar guna MyKad penerima."
+     "title": "Beli Rumah Tanpa Deposit 10%?",
+     "hook": "Tak cukup duit deposit rumah? Ada skim baru ni.",
+     "beat": "CIMB tawar sehingga 100% pembiayaan bawah SJKP untuk rumah sehingga RM500,000, plus 5% untuk kos guaman dan penilaian."
     },
     {
-     "title": "3 Silap Guna SARA di Pasar Tani",
-     "hook": "Jangan terus angkat ikan dulu, check benda ni!",
-     "beat": "Tunjuk 3 silap: beli di gerai yang bukan Rakan Niaga SARA, tak bawa MyKad penerima, dan tak sedar baki tak cukup sampai kena tambah duit sendiri."
+     "title": "Syarat SJKP Dalam 30 Saat",
+     "hook": "Gaji korang bawah RM11,819? Tengok ni.",
+     "beat": "Senarai pantas: rumah pertama, warganegara 18+, pendapatan maksimum RM11,819, ansuran semua hutang bawah 65% gaji, tiada tunggakan CCRIS lebih dua bulan."
     },
     {
-     "title": "Kira SARA Bulanan 2027 Korang",
-     "hook": "RM150 atau RM250 sebulan? Jom tengok kategori korang.",
-     "beat": "Tunjuk jadual: isi rumah RM2,500 ke bawah RM150 (RM250 jika miskin/miskin tegar eKasih), RM2,501–5,000 RM100 (RM200), bujang 21–59 tahun RM50 (RM100)."
+     "title": "100% Pinjaman: Mahal Ke?",
+     "hook": "Pinjam penuh bermakna bayar lebih setiap bulan.",
+     "beat": "Kira contoh RinggitPlus: ansuran RM1,550 (105%) vs RM1,328 (90%), beza kira-kira RM222 sebulan selama 35 tahun; kadar sebenar ikut bank."
     }
    ],
    "faq": [
     {
-     "q": "Bila boleh guna SARA kat pasar tani?",
-     "a": "Mulai 2027 di 216 Pasar Tani dan Tamu FAMA; tarikh mula tepat bagi setiap pasar belum dinyatakan, jadi semak dengan FAMA atau portal SARA."
+     "q": "Betul ke boleh beli rumah tanpa bayar deposit?",
+     "a": "Di bawah SJKP, CIMB tawar pembiayaan sehingga 100% harga rumah sehingga RM500,000, tertakluk kelulusan dan penilaian bank."
     },
     {
-     "q": "Semua gerai pasar tani terima SARA ke?",
-     "a": "Tidak, hanya gerai yang berdaftar sebagai Rakan Niaga SARA boleh terima, jadi tanya dulu sebelum beli."
+     "q": "Gaji berapa yang layak SJKP?",
+     "a": "Pendapatan bulanan tidak melebihi RM11,819 menurut syarat yang dirumus RinggitPlus."
     },
     {
-     "q": "Kena bawa apa nak bayar guna SARA?",
-     "a": "Bayaran dibuat guna MyKad penerima yang layak."
+     "q": "Kerja sendiri tanpa slip gaji boleh mohon?",
+     "a": "Boleh, tetapi perlu dokumen seperti pendaftaran perniagaan, penyata bank enam bulan dan Borang B terkini dengan resit cukai."
     },
     {
-     "q": "Baki SARA 2026 boleh guna tahun depan tak?",
-     "a": "Tidak, baki SARA 2026 luput pada 31 Dis 2026 dan tidak dibawa ke 2027."
+     "q": "Kos guaman dan penilaian pun boleh masuk pinjaman?",
+     "a": "Ya, ada margin tambahan sehingga 5%, tetapi jumlah pinjaman tetap dihadkan RM500,000."
     },
     {
-     "q": "Kalau beli lebih dari baki SARA macam mana?",
-     "a": "Korang bayar sendiri bezanya, begitu juga untuk barang yang tiada dalam senarai dibenarkan."
+     "q": "Rumah kedua boleh guna skim ni?",
+     "a": "Tidak, ia untuk pembeli rumah pertama dan rumah mesti diduduki sendiri, bukan untuk pelaburan atau sewa."
     }
    ],
    "quiz": [
     {
-     "q": "Berapa Pasar Tani/Tamu FAMA akan terima SARA mulai 2027?",
+     "q": "Harga rumah maksimum untuk pembiayaan 100% CIMB bawah SJKP?",
      "o": [
-      "116",
-      "216",
-      "316"
+      "RM300,000",
+      "RM500,000",
+      "RM1 juta"
      ],
      "a": 1
     },
     {
-     "q": "Barang segar & basah jadi kategori SARA yang ke berapa?",
+     "q": "Had pendapatan bulanan untuk layak SJKP (RinggitPlus)?",
      "o": [
-      "Ke-16",
-      "Ke-10",
-      "Ke-20"
-     ],
-     "a": 0
-    },
-    {
-     "q": "Apa perlu dibawa untuk bayar guna SARA di pasar tani?",
-     "o": [
-      "Kad debit",
-      "Kod QR TNG",
-      "MyKad penerima"
+      "RM5,000",
+      "RM8,500",
+      "RM11,819"
      ],
      "a": 2
+    },
+    {
+     "q": "Margin tambahan untuk kos guaman dan penilaian sehingga?",
+     "o": [
+      "5%",
+      "15%",
+      "20%"
+     ],
+     "a": 0
     }
    ],
    "sources": [
     {
-     "name": "RinggitPlus (14 Dis 2026): SARA boleh digunakan di 216 Pasar Tani FAMA mulai 2027",
-     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/sara-boleh-digunakan-di-216-pasar-tani-fama-mulai-2027.html"
+     "name": "The Star (15 Dis 2026): CIMB offers up to 100% home financing for first-time buyers under SJKP",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/15/cimb-offers-up-to-100-home-financing-for-first-time-buyers-under-sjkp"
     },
     {
-     "name": "RinggitPlus (15 Dis 2026): SARA will cover fresh food at 216 farmers' markets",
-     "url": "https://ringgitplus.com/en/blog/personal-finance-news/sara-will-cover-fresh-food-at-216-farmers-markets-from-2027.html"
+     "name": "Business Today (15 Dis 2026): CIMB offers up to 100% financing under SJKP",
+     "url": "https://www.businesstoday.com.my/2026/12/15/cimb-offers-up-to-100-financing-for-first-time-buyers-under-sjkp-scheme/"
+    },
+    {
+     "name": "RinggitPlus (16 Dis 2026): CIMB kini tawar pembiayaan rumah pertama sehingga 100% melalui SJKP",
+     "url": "https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/cimb-kini-tawar-pembiayaan-rumah-pertama-sehingga-100-melalui-sjkp.html"
     }
    ]
   },
@@ -3182,7 +3221,7 @@
     "Harga Beli vs Jual Balik Emas: Jangan Tertipu",
     "Akaun Emas Bank vs Emas Fizikal: Mana Sesuai?"
    ],
-   "prev_score": 70,
+   "prev_score": 72,
    "quiz": [
     {
      "a": 2,
@@ -3349,11 +3388,15 @@
     {
      "name": "CoinDesk (9 Dis 2026)",
      "url": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected"
+    },
+    {
+     "name": "eCentral.my (18 Dis 2026): penanda harga emas & minyak halaman utama",
+     "url": "https://ecentral.my/"
     }
    ],
    "status": "stabil",
    "title": "Emas tertekan lepas Fed naik kadar: beli atau tunggu?",
-   "why": "Halaman harga emas eCentral.my (18 Dis 2026, 4.59 pagi) catat emas 999 naik 0.83% ke RM497.65 segram dan 916 ke RM456.31 segram; ini harga rujukan spot, harga kedai lebih tinggi. Pada masa sama, kes skim pelaburan emas Kedai Emas Sri Semantan (113 laporan polis, kerugian RM1.94 juta, Bernama 16 Dis) jadi peringatan untuk beli emas fizikal dari kedai berdaftar dan elak skim 'pulangan bulanan'. Halaman harga emas eCentral.my (16 Dis, 7.39 malam) catat emas 999 turun 0.89% ke RM492.18 segram dan 916 ke RM451.29 segram, masih jauh di bawah paras sekitar RM700 pada awal 2026. Rates.my (16 Dis, 6.02 petang) catat emas 999.9 spot sekitar RM492.25 segram dan harga antarabangsa US$3,662 seauns, manakala emas 916 di kedai besar dijual sekitar RM572–RM575 segram tetapi dibeli balik hanya RM444.37, jadi jurang beli-jual masih besar. Harga emas tempatan terus lemah selepas Fed menaikkan kadar ke 4.00%–4.25% pada 9 Dis dan mengunjurkan kenaikan lagi pada 2027 (CoinDesk): emas spot jatuh 1.8% ke US$3,767.13 seauns pada 10 Dis (The Edge) dan sekitar US$3,665.84 pada 11 Dis, menuju kerugian mingguan kira-kira 3.3% (The Star, 11 Dis). Meltvalue (14 Dis, 6 petang) catat harga rujukan 999 sekitar RM495 segram dan 916 sekitar RM454 segram, turun kira-kira 2.1% dalam seminggu dan 3% dalam sebulan, berbanding sekitar RM700 pada Jan–Feb 2026 (The Star, 30 Nov). Harga rujukan ini belum termasuk upah dan premium kedai; Rates.my (3 Dis) catat harga beli 916 di kedai besar sekitar RM565–RM572 segram tetapi harga jual balik hanya RM443.54, jadi jurang beli dan jual balik besar. Halaman harga emas eCentral.my (dilihat sekitar 15 Dis) pula papar emas 999 sekitar RM500.07 segram dan 916 sekitar RM458.52 segram, sedikit lebih tinggi berbanding 14 Dis tetapi masih jauh bawah paras awal 2026. Pada 14 Dis, emas spot turun lagi 1% ke US$3,694.1 seauns kerana pasaran meletakkan peluang 83% Fed naikkan kadar lagi pada Januari (The Edge), tetapi halaman harga emas eCentral.my (dikemas kini 15 Dis, 5.59 petang) catat emas 999 naik 1.09% ke RM497.23 segram dan 916 ke RM455.92 segram."
+   "why": "Penanda harga di halaman utama eCentral.my (18 Dis 2026, pagi) catat emas 999 sekitar RM497.06 segram dan 916 sekitar RM455.76 segram, naik kira-kira 0.71% sehari; ini harga rujukan spot, harga kedai lebih tinggi. Halaman harga emas eCentral.my (18 Dis 2026, 4.59 pagi) catat emas 999 naik 0.83% ke RM497.65 segram dan 916 ke RM456.31 segram; ini harga rujukan spot, harga kedai lebih tinggi. Pada masa sama, kes skim pelaburan emas Kedai Emas Sri Semantan (113 laporan polis, kerugian RM1.94 juta, aset hampir RM3.9 juta dibekukan, Malay Mail 18 Dis) jadi peringatan untuk beli emas fizikal dari kedai berdaftar dan elak skim 'pulangan bulanan'. Halaman harga emas eCentral.my (16 Dis, 7.39 malam) catat emas 999 turun 0.89% ke RM492.18 segram dan 916 ke RM451.29 segram, masih jauh di bawah paras sekitar RM700 pada awal 2026. Rates.my (16 Dis, 6.02 petang) catat emas 999.9 spot sekitar RM492.25 segram dan harga antarabangsa US$3,662 seauns, manakala emas 916 di kedai besar dijual sekitar RM572–RM575 segram tetapi dibeli balik hanya RM444.37, jadi jurang beli-jual masih besar. Harga emas tempatan terus lemah selepas Fed menaikkan kadar ke 4.00%–4.25% pada 9 Dis dan mengunjurkan kenaikan lagi pada 2027 (CoinDesk): emas spot jatuh 1.8% ke US$3,767.13 seauns pada 10 Dis (The Edge) dan sekitar US$3,665.84 pada 11 Dis, menuju kerugian mingguan kira-kira 3.3% (The Star, 11 Dis). Meltvalue (14 Dis, 6 petang) catat harga rujukan 999 sekitar RM495 segram dan 916 sekitar RM454 segram, turun kira-kira 2.1% dalam seminggu dan 3% dalam sebulan, berbanding sekitar RM700 pada Jan–Feb 2026 (The Star, 30 Nov). Harga rujukan ini belum termasuk upah dan premium kedai; Rates.my (3 Dis) catat harga beli 916 di kedai besar sekitar RM565–RM572 segram tetapi harga jual balik hanya RM443.54, jadi jurang beli dan jual balik besar. Halaman harga emas eCentral.my (dilihat sekitar 15 Dis) pula papar emas 999 sekitar RM500.07 segram dan 916 sekitar RM458.52 segram, sedikit lebih tinggi berbanding 14 Dis tetapi masih jauh bawah paras awal 2026. Pada 14 Dis, emas spot turun lagi 1% ke US$3,694.1 seauns kerana pasaran meletakkan peluang 83% Fed naikkan kadar lagi pada Januari (The Edge), tetapi halaman harga emas eCentral.my (dikemas kini 15 Dis, 5.59 petang) catat emas 999 naik 1.09% ke RM497.23 segram dan 916 ke RM455.92 segram."
   }
  ],
  "upcoming": [
@@ -3387,7 +3430,7 @@
    "lead": 10,
    "topic": "tng-caj-mdr-qr-2027",
    "label": "Caj MDR 0.5% TNG eWallet untuk peniaga bermula",
-   "note": "Peniaga dengan bayaran TNG eWallet RM4,000 ke bawah sebulan dapat rebat penuh secara automatik; surcaj kepada pembeli tidak dibenarkan (Malay Mail, 10 Dis). Notis 'tunai sahaja' mula tular dan ACCCIM minta caj ditangguh (The Rakyat Post, 16 Dis)."
+   "note": "Peniaga dengan bayaran TNG eWallet RM4,000 ke bawah sebulan dapat rebat penuh secara automatik; surcaj kepada pembeli tidak dibenarkan (Malay Mail, 10 Dis). Pada 18 Dis, CEO TNG Digital kata caj tidak ditangguh dan kerajaan tidak campur tangan, manakala persatuan penjaja ugut berhenti terima QR TNG (FMT, 18 Dis)."
   },
   {
    "approx": true,
@@ -3415,5 +3458,5 @@
    "note": "Diskaun untuk dewasa warganegara, perjalanan 12 Dis 2026–12 Jan 2027 (Bernama, 9 Dis); jualan tiket TBC dan Raya belum dibuka (The Star, 13 Dis)."
   }
  ],
- "updated_label": "18 Dis 2026, 7 pagi"
+ "updated_label": "18 Dis 2026, 7 petang"
 }
