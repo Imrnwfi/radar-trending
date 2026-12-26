@@ -3,13 +3,17 @@
   {
    "id": "mae",
    "ideas": [
-    "Web M2U tutup tiap malam hingga 4 Jan: guna MAE",
+    "Web Maybank2u tutup lagi: buat semua dalam MAE",
     "Cara pecah bayaran besar dalam MAE (had RM10,000)",
     "MAE vs Maybank2u: apa boleh buat sekarang"
    ],
    "name": "MAE by Maybank",
    "seg": "bank",
    "sources": [
+    {
+     "name": "Malay Mail (26 Dis)",
+     "url": "https://www.malaymail.com/news/money/2026/12/26/still-waiting-for-maybank2u-to-come-back-online-bank-extends-downtime-indefinitely-slashes-daily-transfer-limits-by-up-to-70pc/248533"
+    },
     {
      "name": "SoyaCincau (19 Dis 2026): DuitNow QR and Transfer now limited to RM10,000 per transaction",
      "url": "https://soyacincau.com/2026/12/19/duitnow-qr-transfer-now-limited-to-rm10000-per-transaction/"
@@ -77,7 +81,7 @@
    ],
    "url": "https://www.maybank2u.com.my",
    "what": "App perbankan dan e-wallet Maybank untuk pindahan, bayar QR dan simpanan.",
-   "why": "Laman web Maybank2u individu dibuka semula 8 pagi 26 Dis 2026 selepas ditutup sejak 24 Dis, tetapi ditutup setiap malam 10 malam–8 pagi hingga 4 Jan 2027 atas sebab ancaman siber, jadi MAE (tidak terjejas) kini saluran utama untuk pindahan dan bayar bil; Maybank2u Biz diselenggara 12 tengah malam–6 pagi setiap hari dan tebusan myTREATS tidak tersedia (The Rakyat Post, 24 Dis). Sejak 20 Dis 2026, Maybank menggantung sementara pindahan pihak ketiga, DuitNow Transfer, DuitNow Request dan IBG di laman web Maybank2u, jadi pengguna perlu buat pindahan dalam app MAE (tertakluk had); tiada tarikh pemulihan diberi (notis Maybank, 20 Dis; SoyaCincau BM, 22 Dis). Mulai 19 Dis, had harian individu juga diturunkan (RM50,000 ke RM30,000; RM100,000 ke RM50,000). Mulai 19 Dis 2026, pindahan DuitNow dan bayaran DuitNow QR dalam MAE, seperti semua bank, dihadkan RM10,000 setiap transaksi sehingga dimaklumkan kelak; jumlah besar perlu dipecah atau dibuat melalui IBG/RENTAS (SoyaCincau; Berita RTM, 19 Dis). Maybank kata MAE ada 10.7 juta pengguna dan memegang 48% volum transaksi perbankan mudah alih di Malaysia. Mulai 4 Nov 2026, pelabur baharu boleh buka akaun ASNB terus dalam MAE dari RM10, dengan cashback RM3/RM5 untuk 15,000 terawal hingga 31 Jan 2027. Pada awal Dis 2026, Maybank benarkan pengguna kemas kini nombor telefon, alamat, e-mel dan butiran pekerjaan terus dalam MAE melalui Settings dengan kelulusan Secure2u, tetapi tukar nombor penerima TAC masih perlu di cawangan atau ATM (Lowyat.NET, 4 Dis). Pada 8 Dis 2026, Fintech News Malaysia lapor pengguna MAE kini boleh beli laporan kredit Experian (Personal Credit Report Plus) terus melalui ikon di Quick Actions tab Banking; harga promosi RM9.90 berbanding RM23.90 dengan kod MAECHM26 hingga 15 Dis 2026, dibayar melalui Maybank2u dan dihantar melalui e-mel (pelanggan baharu Experian perlu lalui eKYC). Pada 8 Dis 2026, Maybank umum M2U Savers/Savers-i dengan kadar sehingga 6.00% setahun (kadar tertinggi hanya untuk Wealth Premier yang lengkap semua misi); akaun boleh dibuka dalam MAE dengan deposit permulaan RM30, dan misi wajibnya deposit sekurang-kurangnya RM1,500 sebulan melalui gaji atau DuitNow dari bank lain (RinggitPlus, 9 Dis). Mulai 9 Dis 2026, Maybank melancarkan secara berperingkat papan pemuka Pay Bills dan Transfer yang direka semula dalam MAE versi 0.9.53: pengguna boleh urus bayaran bil berjadual atau berulang, simpan biller dan penerima kegemaran, lihat pindahan terkini dan tetapkan pindahan berulang (Fintech News Malaysia, 9 Dis). Pada 9 Dis 2026, Maybank umum app MAE tidak lagi menyokong telefon Android 9 mulai 12 Apr 2027; had transaksi gabungan 24 jam pengguna Android 9 akan dikurangkan berperingkat dari RM20,000 kepada RM15,000 (11 Jan–14 Feb 2027), RM10,000 (15 Feb–4 Apr) dan RM5,000 (5–11 Apr), jadi kemas kini ke Android 14 ke atas atau tukar telefon (The Star, 9 Dis). Notis Maybank (Nov 2026) pula menyatakan mulai 1 Jan 2027 penyata bulanan akaun semasa dan simpanan peribadi tidak lagi dihantar automatik melalui e-mel; ia masih boleh dilihat dan dimuat turun dalam MAE atau Maybank2u, dan penghantaran e-mel boleh diaktifkan semula di Settings > Profile > Email dalam MAE versi 0.9.52 ke atas. Ringkasan mingguan eCentral.my (14 Dis) turut senaraikan perubahan ini bersama sokongan pelayar lama yang tamat 7 Jan 2027. Bagi peniaga, Maybank QRPayBiz disenaraikan SAYS (17 Dis 2026) sebagai pilihan QR tanpa caj MDR ketika caj 0.5% TNG eWallet bermula 1 Jan 2027 (kadar boleh berubah ikut pakej). eCentral.my (24 Dis) ringkaskan notis Maybank 23 Dis: penyelenggaraan malam hanya untuk Maybank2u Web, MAE tidak terjejas, jadi buat urusan sebelum 10 malam atau selepas 8 pagi."
+   "why": "Pada 26 Dis 2026, Maybank lanjutkan penutupan laman web Maybank2u individu 'sehingga dimaklumkan kelak' tanpa anggaran tarikh pulih, jadi MAE (masih beroperasi) kini saluran utama untuk pindahan, bayar bil dan FPX; mulai hari sama had FPX turun dari RM50,000 ke RM30,000 dan had pindahan luar negara dipotong sehingga 70% (Malay Mail memetik SoyaCincau, 26 Dis). Sejak 20 Dis 2026, Maybank menggantung sementara pindahan pihak ketiga, DuitNow Transfer, DuitNow Request dan IBG di laman web Maybank2u, jadi pengguna perlu buat pindahan dalam app MAE (tertakluk had); tiada tarikh pemulihan diberi (notis Maybank, 20 Dis; SoyaCincau BM, 22 Dis). Mulai 19 Dis, had harian individu juga diturunkan (RM50,000 ke RM30,000; RM100,000 ke RM50,000). Mulai 19 Dis 2026, pindahan DuitNow dan bayaran DuitNow QR dalam MAE, seperti semua bank, dihadkan RM10,000 setiap transaksi sehingga dimaklumkan kelak; jumlah besar perlu dipecah atau dibuat melalui IBG/RENTAS (SoyaCincau; Berita RTM, 19 Dis). Maybank kata MAE ada 10.7 juta pengguna dan memegang 48% volum transaksi perbankan mudah alih di Malaysia. Mulai 4 Nov 2026, pelabur baharu boleh buka akaun ASNB terus dalam MAE dari RM10, dengan cashback RM3/RM5 untuk 15,000 terawal hingga 31 Jan 2027. Pada awal Dis 2026, Maybank benarkan pengguna kemas kini nombor telefon, alamat, e-mel dan butiran pekerjaan terus dalam MAE melalui Settings dengan kelulusan Secure2u, tetapi tukar nombor penerima TAC masih perlu di cawangan atau ATM (Lowyat.NET, 4 Dis). Pada 8 Dis 2026, Fintech News Malaysia lapor pengguna MAE kini boleh beli laporan kredit Experian (Personal Credit Report Plus) terus melalui ikon di Quick Actions tab Banking; harga promosi RM9.90 berbanding RM23.90 dengan kod MAECHM26 hingga 15 Dis 2026, dibayar melalui Maybank2u dan dihantar melalui e-mel (pelanggan baharu Experian perlu lalui eKYC). Pada 8 Dis 2026, Maybank umum M2U Savers/Savers-i dengan kadar sehingga 6.00% setahun (kadar tertinggi hanya untuk Wealth Premier yang lengkap semua misi); akaun boleh dibuka dalam MAE dengan deposit permulaan RM30, dan misi wajibnya deposit sekurang-kurangnya RM1,500 sebulan melalui gaji atau DuitNow dari bank lain (RinggitPlus, 9 Dis). Mulai 9 Dis 2026, Maybank melancarkan secara berperingkat papan pemuka Pay Bills dan Transfer yang direka semula dalam MAE versi 0.9.53: pengguna boleh urus bayaran bil berjadual atau berulang, simpan biller dan penerima kegemaran, lihat pindahan terkini dan tetapkan pindahan berulang (Fintech News Malaysia, 9 Dis). Pada 9 Dis 2026, Maybank umum app MAE tidak lagi menyokong telefon Android 9 mulai 12 Apr 2027; had transaksi gabungan 24 jam pengguna Android 9 akan dikurangkan berperingkat dari RM20,000 kepada RM15,000 (11 Jan–14 Feb 2027), RM10,000 (15 Feb–4 Apr) dan RM5,000 (5–11 Apr), jadi kemas kini ke Android 14 ke atas atau tukar telefon (The Star, 9 Dis). Notis Maybank (Nov 2026) pula menyatakan mulai 1 Jan 2027 penyata bulanan akaun semasa dan simpanan peribadi tidak lagi dihantar automatik melalui e-mel; ia masih boleh dilihat dan dimuat turun dalam MAE atau Maybank2u, dan penghantaran e-mel boleh diaktifkan semula di Settings > Profile > Email dalam MAE versi 0.9.52 ke atas. Ringkasan mingguan eCentral.my (14 Dis) turut senaraikan perubahan ini bersama sokongan pelayar lama yang tamat 7 Jan 2027. Bagi peniaga, Maybank QRPayBiz disenaraikan SAYS (17 Dis 2026) sebagai pilihan QR tanpa caj MDR ketika caj 0.5% TNG eWallet bermula 1 Jan 2027 (kadar boleh berubah ikut pakej). eCentral.my (24 Dis) ringkaskan notis Maybank 23 Dis tentang penyelenggaraan malam Maybank2u Web; jadual itu kini digantikan penutupan sehingga dimaklumkan kelak (26 Dis), dan MAE tidak terjejas."
   },
   {
    "id": "ryt-bank",
@@ -974,7 +978,7 @@
    "why": "Pada 17 Nov 2026, CIMB Islamic lancar Islamic Wealth Management dengan pemilih MyWealth Shariah untuk 57 dana patuh Syariah dan Zakat365 Lite (tiba Dis 2026) dalam app CIMB OCTO, serta simulator Faraid360 di laman CIMB (Lowyat.NET). Nilai pelaburan dalam dana boleh turun dan naik."
   }
  ],
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "items": [
   {
    "id": "sara-guna-sebelum-31-dis",
@@ -983,7 +987,7 @@
    "score": 98,
    "prev_score": 98,
    "icon": "aid",
-   "deadline": "Baki kredit SARA 2026 luput 31 Dis 2026 (tinggal 5 hari)",
+   "deadline": "Baki kredit SARA 2026 luput 31 Dis 2026 (tinggal 4 hari); tiada lanjutan diumumkan setakat pagi 27 Dis",
    "title": "Baki SARA luput 31 Disember: guna sebelum hangus",
    "why": "Setakat 15 Dis 2026, kira-kira 1.3 juta penerima (6%) masih belum guna kredit SARA Untuk Semua RM100 walaupun 94% sudah membelanjakannya; Timbalan Menteri Kewangan Liew Chin Tong tegaskan baki SARA Bulanan dan SARA Untuk Semua tidak boleh dibawa ke 2027 dan mesti dihabiskan sebelum 31 Dis (Bernama/theSun, 16 Dis). Menteri Kewangan II Amir Hamzah kata kira-kira RM200 juta kredit belum dibelanjakan dan baki selepas 31 Dis akan disalurkan ke projek lain (The Star, 5 Dis); kini ada kira-kira 15,000 premis rakan SARA termasuk 6,800 kedai runcit kecil (RinggitPlus, 24 Nov). Baki boleh disemak di sara.gov.my, app MyKasih atau pada resit selepas bayar guna MyKad (eCentral.my), dan mulai 2027 SARA boleh dibelanjakan untuk ikan, ayam dan sayur di 216 Pasar Tani FAMA (RinggitPlus, 14–15 Dis). Pada 19 Dis, Menteri Komunikasi Fahmi Fadzil ulang bahawa setiap rakyat akan terima SARA RM100 lagi pada pertengahan Ramadan 2027 dan ia boleh dibelanjakan di lebih banyak peruncit termasuk Pasar Tani FAMA (Bernama, 19 Dis).",
    "angle": "Video peringatan praktikal: semak baki SARA dalam MyKad sekarang, cari kedai SARA terdekat (termasuk kedai runcit kampung) dalam app MyKasih, dan rancang belanja barang keperluan sebelum kredit hangus 31 Disember.",
@@ -1031,7 +1035,7 @@
     ]
    },
    "script": {
-    "hook": "1.3 juta orang masih belum guna RM100 SARA dalam MyKad, dan ia hangus 31 Disember ni, tinggal 5 hari je. Korang salah seorang ke? Jom semak sekarang.",
+    "hook": "1.3 juta orang masih belum guna RM100 SARA dalam MyKad, dan ia hangus 31 Disember ni, tinggal 4 hari je. Korang salah seorang ke? Jom semak sekarang.",
     "points": [
      "Timbalan Menteri Kewangan Liew Chin Tong beritahu Dewan Negara: setakat 15 Disember, kira-kira 1.3 juta penerima atau 6% belum guna kredit SARA Untuk Semua RM100, walaupun 94% dah guna.",
      "Baki SARA Bulanan dan SARA Untuk Semua 2026 tidak boleh dibawa ke 2027 dan tidak boleh ditukar jadi tunai, jadi mesti belanja sebelum 31 Disember.",
@@ -1176,14 +1180,14 @@
    "id": "tng-caj-mdr-qr-2027",
    "cat": "kewangan",
    "status": "panas",
-   "score": 95,
-   "prev_score": 94,
+   "score": 96,
+   "prev_score": 95,
    "icon": "card",
    "app": {
     "name": "TNG eWallet",
     "url": "https://www.tngdigital.com.my"
    },
-   "deadline": "Caj MDR 0.5% untuk peniaga bermula 1 Jan 2027 (tinggal 6 hari); TNG kata tiada penangguhan",
+   "deadline": "Caj MDR 0.5% untuk peniaga bermula 1 Jan 2027 (tinggal 5 hari); TNG kata tiada penangguhan",
    "title": "TNG eWallet caj peniaga 0.5% mulai 1 Jan: pembeli kena bayar lebih ke?",
    "why": "Mulai 1 Jan 2027, bayaran QR dan pautan bayaran TNG eWallet dicaj 0.5% kepada peniaga (contoh RM0.25 untuk RM50); peniaga dengan bayaran TNG RM4,000 ke bawah sebulan dapat rebat penuh yang dikreditkan automatik sebelum 20 hari bulan berikutnya, tetapi jika melebihi RM4,000, caj 0.5% dikenakan ke atas keseluruhan bayaran layak bulan itu termasuk RM4,000 pertama (Malay Mail/SoyaCincau, 20 Dis 2026). Pada 18 Dis, CEO TNG Digital Alan Ni kata caj tidak akan ditangguh (kira-kira 60% peniaga dijangka dapat rebat penuh), manakala Timbalan Menteri Kewangan Liew Chin Tong kata kerajaan tidak tentukan kadar itu tetapi akan bantu peniaga beralih ke penyedia tanpa MDR; pindahan P2P dan DuitNow QR peribadi kekal tanpa caj (FMT; The Star, 18 Dis). Malay Mail (20 Dis) turut nyatakan Boost, ShopeePay dan GrabPay sudah lama mengenakan MDR 1.0%, CIMB lanjutkan MDR 0% untuk QR DuitNow statik 'sehingga notis lanjut', dan surcaj kepada pembeli melanggar perjanjian peniaga TNG yang boleh membawa kepada penggantungan akaun. The Star (22 Dis) lapor TNG Digital menanggung hampir RM200 juta kos berkaitan bayaran QR dalam tiga tahun lepas dan mahu pulang modal; penjaja di George Town berbelah bahagi, ada yang fikir kembali tunai sahaja dan ada yang terima caj kerana pelanggan tidak bawa tunai. Penjelasan TNG Digital (Lowyat.NET, 18 Dis): caj ikut kod QR peniaga, bukan app pembeli, jadi QR Peniaga TNG dikenakan 0.5% walaupun pelanggan bayar guna app bank lain; hanya bayaran melalui QR TNG dikira untuk had RM4,000, NGO dan rumah ibadat yang diluluskan dikecualikan, dan TNG kata ia belanja lebih RM60 juta setahun untuk keselamatan siber dan pencegahan penipuan. Bantahan masih berterusan: FOMCA (gabungan persatuan pengguna) gesa TNG fikir semula, manakala bekas Menteri Kewangan Lim Guan Eng cadang had rebat dinaikkan ke RM500,000 setahun dan mendakwa TNG akan kutip tambahan RM500 juta pada 2027 (dakwaan beliau, bukan angka TNG); sistem ini diterima di lebih 2.3 juta titik bayaran peniaga menurut Laporan Tahunan CIMB 2025 (Mothership, 17 Dis).",
    "angle": "Video penerang untuk pengguna DAN peniaga kecil: pembeli tak patut kena caj tambahan, siapa yang dapat rebat RM4,000, kira berapa sebenarnya kos peniaga, dan bandingkan dengan kadar e-wallet lain. Sudut 'kalau kedai minta tambah 50 sen, buat apa?' paling mudah viral.",
@@ -1231,7 +1235,7 @@
     ]
    },
    "script": {
-    "hook": "Tinggal 6 hari, 1 Januari, TNG eWallet mula caj peniaga 0.5%. Kedai mamak dah tampal \"tunai sahaja\"? Korang sebagai pembeli kena bayar lebih ke? Jom tengok.",
+    "hook": "Tinggal 5 hari, 1 Januari, TNG eWallet mula caj peniaga 0.5%. Kedai mamak dah tampal \"tunai sahaja\"? Korang sebagai pembeli kena bayar lebih ke? Jom tengok.",
     "points": [
      "Mulai 1 Jan 2027, bayaran melalui QR dan pautan bayaran TNG eWallet dicaj 0.5% kepada peniaga, contohnya 25 sen untuk bayaran RM50.",
      "Peniaga yang terima RM4,000 ke bawah sebulan melalui QR TNG dapat rebat penuh automatik sebelum 20 hari bulan berikutnya; lebih RM4,000, caj kena atas semua bayaran layak bulan itu.",
@@ -1412,11 +1416,11 @@
    "id": "serangan-siber-bank-2026",
    "cat": "tutorial",
    "status": "panas",
-   "score": 92,
+   "score": 93,
    "prev_score": 92,
    "icon": "shield",
    "title": "Tahap siber Waspada dah berkuat kuasa: akaun bank korang selamat?",
-   "why": "Tahap Ancaman Siber Negara kini Waspada (tahap ketiga daripada lima) berkuat kuasa 24 Dis 2026, selepas mesyuarat khas MKN pada 18 Dis; pihak berkuasa kata ia langkah berjaga-jaga, bukan darurat, dan menafikan dakwaan app perbankan akan digantung atau akaun dibekukan pada 24 Dis (Malay Mail, 23 Dis). BNM minta bank pastikan ATM cukup tunai dan lanjutkan waktu cawangan jika perkhidmatan digital terganggu, pusat NC4 beroperasi 24 jam, dan pengendali infrastruktur kritikal mesti ikut 12 langkah termasuk menutup sementara portal berisiko tidak penting (Malay Mail, 23 Dis). Bank juga ketatkan akses sepanjang cuti: laman web Maybank2u ditutup hingga 8 pagi 26 Dis dan kemudian setiap malam 10 malam–8 pagi hingga 4 Jan 2027, Public Bank dan Bank Rakyat sekat log masuk dari luar negara, manakala app BIMB Mobile Bank Islam hanya beroperasi 6 pagi hingga 12 tengah malam (The Rakyat Post, 24 Dis; Lowyat.NET, 23 Dis). Sebelum ini PayNet hadkan DuitNow kepada RM10,000 setiap transaksi (19 Dis), KWSP dan Tabung Haji hadkan i-Akaun dan THiJARI kepada pengguna dalam negara, dan pada 20 Dis BNM tegaskan sistem kewangan kukuh manakala Fahmi Fadzil kata tiada simpanan bank dicuri setakat ini (Bernama; SCMP, 20 Dis). Penipu kini guna isu ini: mesej palsu 'akaun dikunci' dengan pautan, penyamar BNM/NACSA/polis yang suruh pasang fail APK 'perlindungan', dan pemanggil yang tawar pintas had RM10,000; NSRC tidak pernah membuat panggilan keluar, jadi lapor ke bank atau 997 (Malay Mail, 23 Dis). Pada hari pertama tahap Waspada (24 Dis), Startup Fortune lapor bank tidak membekukan akaun dan ATM, kad, DuitNow serta perbankan internet terus beroperasi walaupun mungkin ada tetingkap penyelenggaraan singkat; carian petang 26 Dis (hari ketiga tahap Waspada) tidak menjumpai pengumuman tahap ancaman diturunkan, dan kenyataan BNM 20 Dis kekal: gangguan sementara tidak bermaksud deposit tidak selamat, dan pelanggan boleh guna ATM serta cawangan sebagai alternatif (BNM, 20 Dis). Pada 25 Dis, CIMB pula hadkan CIMB Clicks Web kepada 6 pagi–11.59 malam hingga 4 Jan 2027 dan turunkan had pindahan harian lalai dari RM5,000 ke RM1,000 sehingga dimaklumkan kelak (Malay Mail, 25 Dis), manakala KWSP sejak 21 Dis menyekat i-Akaun (web dan app) serta laman webnya daripada diakses dari luar negara tanpa tarikh dibuka semula (RinggitPlus, 23 Dis). Nasihat bersama MCMC dan NACSA (Lowyat.NET, 22 Dis) pula minta orang ramai guna kata laluan unik dengan pengesahan pelbagai faktor, sahkan panggilan 'ahli keluarga' dengan kata rahsia yang dipersetujui awal, simpan salinan dokumen penting secara luar talian, dan sediakan kad atau tunai sebagai pilihan jika perkhidmatan digital terganggu.",
+   "why": "Tahap Ancaman Siber Negara kini Waspada (tahap ketiga daripada lima) berkuat kuasa 24 Dis 2026, selepas mesyuarat khas MKN pada 18 Dis; pihak berkuasa kata ia langkah berjaga-jaga, bukan darurat, dan menafikan dakwaan app perbankan akan digantung atau akaun dibekukan pada 24 Dis (Malay Mail, 23 Dis). BNM minta bank pastikan ATM cukup tunai dan lanjutkan waktu cawangan jika perkhidmatan digital terganggu, pusat NC4 beroperasi 24 jam, dan pengendali infrastruktur kritikal mesti ikut 12 langkah termasuk menutup sementara portal berisiko tidak penting (Malay Mail, 23 Dis). Bank juga ketatkan akses sepanjang cuti: laman web Maybank2u ditutup hingga 8 pagi 26 Dis dan kemudian setiap malam 10 malam–8 pagi hingga 4 Jan 2027, Public Bank dan Bank Rakyat sekat log masuk dari luar negara, manakala app BIMB Mobile Bank Islam hanya beroperasi 6 pagi hingga 12 tengah malam (The Rakyat Post, 24 Dis; Lowyat.NET, 23 Dis). Sebelum ini PayNet hadkan DuitNow kepada RM10,000 setiap transaksi (19 Dis), KWSP dan Tabung Haji hadkan i-Akaun dan THiJARI kepada pengguna dalam negara, dan pada 20 Dis BNM tegaskan sistem kewangan kukuh manakala Fahmi Fadzil kata tiada simpanan bank dicuri setakat ini (Bernama; SCMP, 20 Dis). Penipu kini guna isu ini: mesej palsu 'akaun dikunci' dengan pautan, penyamar BNM/NACSA/polis yang suruh pasang fail APK 'perlindungan', dan pemanggil yang tawar pintas had RM10,000; NSRC tidak pernah membuat panggilan keluar, jadi lapor ke bank atau 997 (Malay Mail, 23 Dis). Pada hari pertama tahap Waspada (24 Dis), Startup Fortune lapor bank tidak membekukan akaun dan ATM, kad, DuitNow serta perbankan internet terus beroperasi walaupun mungkin ada tetingkap penyelenggaraan singkat; carian petang 26 Dis (hari ketiga tahap Waspada) tidak menjumpai pengumuman tahap ancaman diturunkan, dan kenyataan BNM 20 Dis kekal: gangguan sementara tidak bermaksud deposit tidak selamat, dan pelanggan boleh guna ATM serta cawangan sebagai alternatif (BNM, 20 Dis). Pada 25 Dis, CIMB pula hadkan CIMB Clicks Web kepada 6 pagi–11.59 malam hingga 4 Jan 2027 dan turunkan had pindahan harian lalai dari RM5,000 ke RM1,000 sehingga dimaklumkan kelak (Malay Mail, 25 Dis), manakala KWSP sejak 21 Dis menyekat i-Akaun (web dan app) serta laman webnya daripada diakses dari luar negara tanpa tarikh dibuka semula (RinggitPlus, 23 Dis). Nasihat bersama MCMC dan NACSA (Lowyat.NET, 22 Dis) pula minta orang ramai guna kata laluan unik dengan pengesahan pelbagai faktor, sahkan panggilan 'ahli keluarga' dengan kata rahsia yang dipersetujui awal, simpan salinan dokumen penting secara luar talian, dan sediakan kad atau tunai sebagai pilihan jika perkhidmatan digital terganggu. Pada 26 Dis, BNM sekali lagi tegaskan sistem perbankan kukuh dan simpanan pendeposit selamat, serta senaraikan alternatif: jika app bank tergendala guna portal online, jika had DuitNow diturunkan guna IBG, dan jika ATM bank sendiri rosak, korang boleh keluarkan tunai di ATM bank lain tanpa caj (Malay Mail, 26 Dis). Hari sama, Maybank lanjutkan penutupan laman web Maybank2u individu 'sehingga dimaklumkan kelak' dan turunkan had FPX dari RM50,000 ke RM30,000 serta had pindahan ke luar negara (contoh RM100,000 ke RM30,000), manakala MAE masih boleh digunakan (Malay Mail memetik SoyaCincau, 26 Dis); carian pagi 27 Dis tidak jumpa pengumuman tahap ancaman diturunkan.",
    "angle": "Video penerang santai 'apa maksud tahap Waspada untuk duit korang': kenapa app bank, KWSP dan Tabung Haji tiba-tiba hadkan akses (terutama yang berada di luar negara), apa yang masih boleh dibuat, dan 5 langkah jaga akaun. Elak sebar khabar angin; guna kenyataan rasmi BNM, NACSA dan bank sahaja.",
    "ideas": [
     "Tahap Siber 'Waspada' 24 Dis: Apa Kesan Pada Bank?",
@@ -1426,9 +1430,9 @@
     "Jangan Guna VPN Untuk Buka i-Akaun: Ini Bahayanya"
    ],
    "competition": {
-    "level": "tinggi",
-    "note": "Carian 23 Dis jumpa satu video BM 'Bank-Bank Malaysia Kena Cyberattack! Bank Kenakan Had Limit 10 Ribu Ringgit' dan klip berita Inggeris; penerang santai 'apa beza Waspada, kenapa app bank tergendala dan cara lindungi akaun' masih kosong.",
-    "checked": "23 Dis 2026"
+    "level": "sederhana",
+    "note": "Carian 27 Dis jumpa dua video BM yang relevan ('Bank-Bank Malaysia Kena Cyberattack! Bank Kenakan Had Limit 10 Ribu Ringgit' dan 'ANCAMAN SIBER') selain klip berita Inggeris seperti 'Malaysia Raises Cybersecurity Alert Level from December 24!'. Sudut 'app bank down, ini 4 alternatif kata BNM (IBG, ATM bank lain tanpa caj)' masih kosong.",
+    "checked": "27 Dis 2026"
    },
    "seo": {
     "keywords": [
@@ -1465,8 +1469,8 @@
     "hook": "Sejak 24 Dis tahap ancaman siber Malaysia rasmi Waspada. Ada orang kata akaun bank akan dibekukan, betul ke? Jom korang tengok fakta sebenar dalam 3 minit.",
     "points": [
      "Waspada ialah tahap ketiga daripada lima, berkuat kuasa 24 Dis selepas mesyuarat khas MKN 18 Dis; kerajaan kata ia langkah berjaga-jaga, bukan darurat, dan nafikan akaun dibekukan.",
-     "BNM minta bank pastikan ATM cukup tunai dan lanjutkan waktu cawangan jika app terganggu, jadi tak perlu panik keluarkan duit.",
-     "Bank ketatkan akses cuti: web Maybank2u tutup setiap malam 10pm–8am dan CIMB Clicks Web tutup 12 malam–6 pagi hingga 4 Jan, CIMB turunkan had pindahan lalai ke RM1,000, dan KWSP sekat i-Akaun dari luar negara.",
+     "BNM minta bank pastikan ATM cukup tunai, dan pada 26 Dis BNM tegaskan simpanan selamat: kalau app down guna portal online, kalau had DuitNow turun guna IBG, dan kalau ATM bank sendiri rosak boleh keluar duit di ATM bank lain tanpa caj.",
+     "Bank ketatkan akses: web Maybank2u kini tutup sehingga dimaklumkan kelak (guna MAE), CIMB Clicks Web tutup 12 malam–6 pagi hingga 4 Jan dan had pindahan lalai CIMB turun ke RM1,000, manakala KWSP, Public Bank dan Bank Rakyat sekat akses dari luar negara.",
      "DuitNow masih dihadkan RM10,000 setiap transaksi sejak 19 Dis; bayaran besar guna IBG atau RENTAS.",
      "Hati-hati scam: mesej 'akaun dikunci', APK 'perlindungan' dari penyamar BNM/NACSA/polis, dan tawaran pintas had RM10,000; NSRC tak pernah call korang, lapor ke 997, dan MCMC cadang guna kata rahsia keluarga untuk sahkan panggilan."
     ],
@@ -1541,6 +1545,14 @@
     }
    ],
    "sources": [
+    {
+     "name": "Malay Mail (Maybank2u, 26 Dis)",
+     "url": "https://www.malaymail.com/news/money/2026/12/26/still-waiting-for-maybank2u-to-come-back-online-bank-extends-downtime-indefinitely-slashes-daily-transfer-limits-by-up-to-70pc/248533"
+    },
+    {
+     "name": "Malay Mail (BNM, 26 Dis)",
+     "url": "https://www.malaymail.com/news/malaysia/2026/12/26/your-savings-are-safe-says-bank-negara-as-it-reaffirms-banking-system-on-sound-footing/248508"
+    },
     {
      "name": "Malay Mail (25 Dis 2026): CIMB cuts daily transfer limit from RM5,000 to RM1,000",
      "url": "https://www.malaymail.com/news/money/2026/12/25/cimb-cuts-daily-transfer-limit-from-rm5000-to-rm1000-clicks-offline-midnight-to-6am-octo-app-still-available/248464"
@@ -1640,11 +1652,176 @@
    ]
   },
   {
+   "id": "maybank2u-pindahan-digantung",
+   "cat": "tutorial",
+   "status": "panas",
+   "score": 92,
+   "prev_score": 87,
+   "icon": "card",
+   "app": {
+    "name": "MAE by Maybank",
+    "url": "https://www.maybank2u.com.my"
+   },
+   "deadline": "Web Maybank2u individu tutup sehingga dimaklumkan kelak (dilanjutkan 26 Dis); had FPX & luar negara baharu mulai 26 Dis",
+   "title": "Maybank2u web tutup sehingga dimaklumkan kelak: buat semua dalam MAE",
+   "why": "Laman web Maybank2u untuk individu yang sepatutnya dibuka 8 pagi 26 Dis 2026 kini ditutup 'sehingga dimaklumkan kelak' tanpa anggaran tarikh pulih, atas langkah berjaga-jaga terhadap insiden siber; app MAE, ATM, mesin layan diri dan cawangan masih beroperasi (Malay Mail memetik SoyaCincau, 26 Dis). Mulai 26 Dis juga, had harian FPX diturunkan dari RM50,000 ke RM30,000 dan had pindahan ke luar negara dipotong sehingga 70% (contoh RM100,000 ke RM30,000; RM150,000 ke RM50,000), tanpa tempoh dinyatakan (Malay Mail, 26 Dis). Sebelum itu, mulai 20 Dis Maybank sudah menggantung pindahan DuitNow, DuitNow Request dan IBG di laman web Maybank2u, dan sejak 19 Dis had harian individu pindahan pihak ketiga dan antara bank diturunkan (RM50,000 ke RM30,000; RM100,000 ke RM50,000), di samping had DuitNow RM10,000 setiap transaksi untuk semua bank (notis Maybank, 20 Dis; SoyaCincau BM, 22 Dis). Maybank2u Biz (web dan app) diselenggara setiap hari 12 tengah malam–6 pagi dan tebusan myTREATS tidak tersedia (The Rakyat Post, 24 Dis). MAE juga berhenti menyokong Android 9 mulai 12 Apr 2027, dengan had 24 jam telefon Android 9 dikurangkan berperingkat bermula 11 Jan 2027, dan sokongan pelayar web lama tamat 7 Jan 2027 (notis Maybank, 8 Dis; Lowyat.NET, 24 Dis); talian Maybank Group Customer Care ialah 1-300-88-6688.",
+   "angle": "Tutorial pantas 'web M2U tutup, buat semua dalam MAE': transfer, bayar bil, bayar FPX dan semak had baharu. Tekankan had FPX kini RM30,000, pecah bayaran besar ikut had DuitNow RM10,000, dan jangan klik pautan 'aktifkan semula akaun' atau 'buka semula Maybank2u'.",
+   "ideas": [
+    "Maybank2u web tutup lagi! Ini cara guna MAE",
+    "Cara transfer & bayar bil guna MAE (2026)",
+    "Had FPX Maybank turun ke RM30K: apa kesannya?",
+    "Had transfer luar negara Maybank dipotong 70%",
+    "Android 9? Had MAE dipotong mulai 11 Jan 2027"
+   ],
+   "competition": {
+    "level": "tinggi",
+    "note": "Carian 27 Dis hanya jumpa tutorial lama MAE (Secure2u, akaun dikunci, nyahpaut M2U) dan satu video Inggeris 'Malaysia's Banking System is Under Attack'; tiada video BM tentang web Maybank2u ditutup sehingga dimaklumkan kelak atau had FPX RM30,000.",
+    "checked": "27 Dis 2026"
+   },
+   "seo": {
+    "keywords": [
+     "maybank2u tak boleh login",
+     "cara transfer guna mae",
+     "had fpx maybank 2026",
+     "maybank2u tutup sehingga dimaklumkan",
+     "mae android 9"
+    ],
+    "tags": [
+     "maybank2u",
+     "mae maybank",
+     "transfer duit",
+     "duitnow",
+     "ibg",
+     "had transaksi",
+     "tutorial mae",
+     "bank malaysia"
+    ],
+    "hashtags": [
+     "#Maybank2u",
+     "#MAE",
+     "#DuitNow",
+     "#TipsBank",
+     "#TutorialMAE"
+    ],
+    "thumbs": [
+     "WEB M2U TUTUP LAGI",
+     "GUNA MAE!",
+     "FPX TURUN RM30K"
+    ]
+   },
+   "shorts": [
+    {
+     "title": "M2U web tutup lagi! Guna ni",
+     "hook": "Tunggu Maybank2u buka 8 pagi 26 Dis? Rupanya dah dilanjutkan.",
+     "beat": "Terangkan web Maybank2u individu kini tutup sehingga dimaklumkan kelak tanpa tarikh pulih, dan tunjuk di skrin MAE cara transfer serta bayar bil; ATM dan cawangan masih dibuka."
+    },
+    {
+     "title": "Limit FPX & Transfer Maybank Turun",
+     "hook": "Nak bayar FPX besar guna Maybank? Had korang dah turun.",
+     "beat": "Kira angka: mulai 26 Dis had FPX RM50,000 jadi RM30,000 dan had pindahan luar negara dipotong sehingga 70%; sejak 19 Dis had harian individu RM50,000 jadi RM30,000, campur had DuitNow RM10,000 setiap transaksi."
+    },
+    {
+     "title": "Telefon Android 9? Ini Amaran MAE",
+     "hook": "Telefon lama Android 9? MAE akan hadkan transaksi korang mulai Januari.",
+     "beat": "Terangkan notis Maybank: had 24 jam Android 9 dikurangkan berperingkat mulai 11 Jan 2027 dan MAE tidak disokong mulai 12 Apr 2027; tunjuk cara semak versi Android dalam Settings."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Kenapa aku tak boleh log masuk Maybank2u kat laptop?",
+     "a": "Pada 26 Dis Maybank lanjutkan penutupan laman web Maybank2u individu sehingga dimaklumkan kelak atas sebab insiden siber; app MAE masih boleh digunakan."
+    },
+    {
+     "q": "MAE pun kena tutup ke?",
+     "a": "Tidak, menurut The Rakyat Post (24 Dis) app MAE tidak terjejas dan pindahan perlu dibuat melalui MAE tertakluk had."
+    },
+    {
+     "q": "Bila web Maybank2u buka balik?",
+     "a": "Belum diumumkan; Maybank tidak beri anggaran tarikh pemulihan setakat 26 Dis."
+    },
+    {
+     "q": "Had harian aku berapa sekarang?",
+     "a": "Had pindahan individu RM50,000 diturunkan ke RM30,000 sejak 19 Dis, dan mulai 26 Dis had FPX pula turun dari RM50,000 ke RM30,000, jadi semak had sebenar korang dalam MAE."
+    },
+    {
+     "q": "Duit aku dalam Maybank selamat ke?",
+     "a": "BNM pada 26 Dis tegaskan sistem perbankan kukuh dan simpanan pendeposit selamat; jangan kongsi kata laluan, PIN atau TAC dengan sesiapa."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Pada 26 Dis, had FPX harian Maybank diturunkan ke berapa?",
+     "o": [
+      "RM10,000",
+      "RM30,000",
+      "RM50,000"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Had harian individu RM50,000 Maybank kini diturunkan ke berapa?",
+     "o": [
+      "RM20,000",
+      "RM40,000",
+      "RM30,000"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Bila MAE berhenti sokong telefon Android 9?",
+     "o": [
+      "12 Apr 2027",
+      "1 Jan 2027",
+      "31 Dis 2026"
+     ],
+     "a": 0
+    }
+   ],
+   "sources": [
+    {
+     "name": "Lowyat.NET (24 Dis)",
+     "url": "https://www.lowyat.net/2026/412194/maybank2u-offline-10pm-until-4-january/"
+    },
+    {
+     "name": "Malay Mail (26 Dis)",
+     "url": "https://www.malaymail.com/news/money/2026/12/26/still-waiting-for-maybank2u-to-come-back-online-bank-extends-downtime-indefinitely-slashes-daily-transfer-limits-by-up-to-70pc/248533"
+    },
+    {
+     "name": "Maybank: Temporary change to fund transfer services (20 Dis 2026)",
+     "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2026/december/temporary-change-fund-transfer-services.page"
+    },
+    {
+     "name": "SoyaCincau BM: Maybank2u tidak boleh buat pindahan wang tertentu, MAE masih berfungsi",
+     "url": "https://bm.soyacincau.com/2026/12/22/maybank2u-tidak-boleh-buat-pindahan-wang-tertentu-mae-masih-berfungsi"
+    },
+    {
+     "name": "Maybank: Temporary revision of transaction limits",
+     "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2026/december/transaction-limit-change.page"
+    },
+    {
+     "name": "Maybank: Android OS update notice (8 Dis 2026)",
+     "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2026/december/android-os-update-en.page"
+    },
+    {
+     "name": "The Rakyat Post (24 Dis 2026)",
+     "url": "https://www.therakyatpost.com/news/2026/12/24/maybank-shuts-website-through-christmas-as-malaysian-banks-tighten-holiday-access/"
+    },
+    {
+     "name": "eCentral.my: Laman web Maybank2u diselenggara setiap malam",
+     "url": "https://ecentral.my/laman-web-maybank2u-diselenggara-setiap-malam-hingga-4-januari-2027/"
+    },
+    {
+     "name": "The Star: Maybank2u nightly maintenance until Jan 4",
+     "url": "https://www.thestar.com.my/news/nation/2026/12/23/maybank2u-website-to-undergo-nightly-maintenance-until-jan-4"
+    }
+   ]
+  },
+  {
    "id": "cimb-had-rm1000",
    "cat": "tutorial",
    "status": "panas",
-   "score": 91,
-   "prev_score": null,
+   "score": 90,
+   "prev_score": 91,
    "icon": "card",
    "app": {
     "name": "CIMB OCTO",
@@ -1652,7 +1829,7 @@
    },
    "deadline": "Had RM1,000 berkuat kuasa 25 Dis 2026 sehingga dimaklumkan kelak; Clicks Web 6 pagi–11.59 malam hingga 4 Jan 2027",
    "title": "CIMB turunkan had pindahan harian ke RM1,000: cara naikkan had",
-   "why": "Mulai 25 Dis 2026, CIMB turunkan had pindahan harian lalai dalam app CIMB OCTO dan CIMB Clicks Web dari RM5,000 ke RM1,000 (termasuk pindahan QR, kecuali antara akaun sendiri) dan hadkan belian kad debit kepada RM10,000 sehari, sehingga dimaklumkan kelak; ia hanya kena pada pelanggan yang tidak pernah ubah had sendiri (Malay Mail, 25 Dis). Pelanggan boleh naikkan had sehingga RM50,000 dalam OCTO (Lagi > Perkhidmatan > Had Transaksi > Had Transaksi Clicks/OCTO, sahkan dengan SecureTAC) dengan tempoh bertenang 12 jam, manakala Clicks Web, OCTO Biz dan BizChannel@CIMB versi web hanya dibuka 6 pagi–11.59 malam dari 25 Dis hingga 4 Jan 2027; app OCTO dan ATM kekal 24 jam (Malay Mail; eCentral.my, 25 Dis). Langkah ini menyusul had DuitNow RM10,000 setiap transaksi sejak 19 Dis dan tahap ancaman siber Waspada mulai 24 Dis.",
+   "why": "Mulai 25 Dis 2026, CIMB turunkan had pindahan harian lalai dalam app CIMB OCTO dan CIMB Clicks Web dari RM5,000 ke RM1,000 (termasuk pindahan QR, kecuali antara akaun sendiri) dan hadkan belian kad debit kepada RM10,000 sehari, sehingga dimaklumkan kelak; ia hanya kena pada pelanggan yang tidak pernah ubah had sendiri (Malay Mail, 25 Dis). Pelanggan boleh naikkan had sehingga RM50,000 dalam OCTO (Lagi > Perkhidmatan > Had Transaksi > Had Transaksi Clicks/OCTO, sahkan dengan SecureTAC) dengan tempoh bertenang 12 jam, manakala Clicks Web, OCTO Biz dan BizChannel@CIMB versi web hanya dibuka 6 pagi–11.59 malam dari 25 Dis hingga 4 Jan 2027; app OCTO dan ATM kekal 24 jam (Malay Mail; eCentral.my, 25 Dis). Langkah ini menyusul had DuitNow RM10,000 setiap transaksi sejak 19 Dis dan tahap ancaman siber Waspada mulai 24 Dis. Pada 26 Dis, BNM ingatkan jika had transaksi dikurangkan, pindahan masih boleh dibuat melalui IBG (Malay Mail, 26 Dis).",
    "angle": "Tutorial skrin telefon langkah demi langkah: semak had semasa dalam CIMB OCTO, cara naikkan had dengan SecureTAC dan kenapa perlu buat 12 jam lebih awal sebelum bayar sewa atau ansuran. Tambah amaran: CIMB tak akan minta TAC melalui panggilan, jadi abaikan sesiapa yang 'tawar tolong naikkan had'.",
    "ideas": [
     "CIMB Had RM1,000 Sehari: Cara Naikkan Had Dalam OCTO",
@@ -1767,6 +1944,10 @@
    ],
    "sources": [
     {
+     "name": "Malay Mail (BNM, 26 Dis)",
+     "url": "https://www.malaymail.com/news/malaysia/2026/12/26/your-savings-are-safe-says-bank-negara-as-it-reaffirms-banking-system-on-sound-footing/248508"
+    },
+    {
      "name": "Malay Mail (25 Dis 2026): CIMB cuts daily transfer limit from RM5,000 to RM1,000; Clicks offline midnight to 6am, Octo app still available",
      "url": "https://www.malaymail.com/news/money/2026/12/25/cimb-cuts-daily-transfer-limit-from-rm5000-to-rm1000-clicks-offline-midnight-to-6am-octo-app-still-available/248464"
     },
@@ -1781,187 +1962,6 @@
    ]
   },
   {
-   "id": "duitnow-had-rm10000",
-   "cat": "kewangan",
-   "status": "panas",
-   "score": 90,
-   "prev_score": 91,
-   "icon": "card",
-   "deadline": "Berkuat kuasa 19 Dis 2026 sehingga dimaklumkan kelak; tiada tarikh tamat",
-   "title": "DuitNow kini had RM10,000 setiap transaksi: cara pindah duit besar",
-   "why": "Pada 19 Dis 2026, PayNet bersama ABM, AIBIM dan ADFIM mengehadkan DuitNow Transfer, DuitNow QR dan pindahan segera melalui Rangkaian ATM Dikongsi (SAN) kepada RM10,000 setiap transaksi untuk semua pelanggan individu dan korporat, berkuat kuasa serta-merta sehingga dimaklumkan kelak (Berita RTM; SoyaCincau, 19 Dis). Langkah sementara ini dibuat selepas MKN menaikkan tahap ancaman keselamatan siber negara dari Sederhana ke Waspada; had dikira setiap transaksi, bukan sehari, jadi bayaran besar boleh dipecah (contoh RM25,000 = RM10,000 + RM10,000 + RM5,000, tertakluk had harian bank) atau dibuat melalui IBG atau RENTAS (SoyaCincau, 19 Dis; Business Today, 20 Dis). Arahan tetap (standing instruction) melebihi RM10,000 mungkin terjejas, dan bank menegaskan mereka tidak akan meminta kata laluan, PIN atau OTP pelanggan (Berita RTM, 19 Dis; The Star, 20 Dis). Selain had RM10,000 setiap transaksi, Maybank turut mengurangkan had harian pindahan pihak ketiga dan antara bank mulai 19 Dis (individu RM50,000 ke RM30,000 atau RM100,000 ke RM50,000) dan sejak 20 Dis menggantung sementara pindahan DuitNow dan IBG di laman web Maybank2u, sebaliknya perlu guna app MAE (SoyaCincau BM, 22 Dis). Lowyat.NET (20 Dis) sahkan Maybank, CIMB, Affin Bank, Hong Leong dan Boost antara yang sudah keluarkan notis, dan tiada tarikh tamat diberi untuk langkah ini; setakat petang 24 Dis (hari tahap Waspada berkuat kuasa) had ini masih disenaraikan berkuat kuasa oleh The Rakyat Post (24 Dis), dan Malay Mail (23 Dis) amaran ada penipu yang menawarkan cara 'pintas had RM10,000' dengan memindahkan duit ke 'akaun selamat' atau meminta OTP. Pakar keselamatan siber dari Universiti Malaya dan UTHM yang ditemu bual theSun (21 Dis) jangka had ini mungkin dikekalkan sekurang-kurangnya sehingga musim cuti hujung tahun berakhir, kerana penarikan patut ikut keadaan ancaman, bukan tarikh tetap. Carian petang 26 Dis masih tidak menjumpai pengumuman bahawa had ini ditarik balik; sebaliknya CIMB pada 25 Dis turunkan pula had pindahan harian lalai dalam OCTO dan Clicks dari RM5,000 ke RM1,000 untuk pelanggan yang tidak pernah ubah had (Malay Mail, 25 Dis). Notis MCMC/NACSA (Lowyat.NET, 22 Dis) sekali lagi menyatakan had RM10,000 kekal 'sehingga dimaklumkan kelak' dan nasihat guna saluran lain untuk transaksi besar.",
-   "angle": "Tutorial skrin telefon: apa yang terkesan (DuitNow Transfer, DuitNow QR, SAN) dan apa yang tidak, cara pecah bayaran besar seperti deposit rumah atau kereta, bila guna IBG, dan semak arahan tetap dengan bank. Tambah amaran: penipu mungkin guna isu 'had baharu' untuk minta OTP.",
-   "ideas": [
-    "DuitNow Had RM10,000: Cara Transfer Duit Besar",
-    "IBG vs DuitNow vs RENTAS: Mana Nak Guna Sekarang?",
-    "Bayar Deposit Rumah RM30K? Ini Cara Selamat",
-    "Standing Instruction Gagal? Semak Benda Ni",
-    "Awas Scam 'Naikkan Had DuitNow' Minta OTP"
-   ],
-   "competition": {
-    "level": "sederhana",
-    "note": "Carian 26 Dis jumpa tiga video BM: '[TERKINI] Had setiap transaksi DuitNow dihadkan RM10,000', Shorts 'Had RM10,000: macam mana nak bayar kereta sekarang?' dan 'Had RM10,000: Apa Sebenarnya Berlaku Pada Bank Kita?'. Tutorial langkah demi langkah IBG/RENTAS dalam app bank masih kurang.",
-    "checked": "26 Dis 2026"
-   },
-   "seo": {
-    "keywords": [
-     "had duitnow rm10000",
-     "duitnow limit rm10000",
-     "cara transfer duit lebih rm10000",
-     "ibg vs duitnow",
-     "had transaksi bank 2026"
-    ],
-    "tags": [
-     "duitnow",
-     "had duitnow",
-     "paynet",
-     "transfer duit",
-     "ibg",
-     "rentas",
-     "bank malaysia",
-     "keselamatan siber"
-    ],
-    "hashtags": [
-     "#DuitNow",
-     "#HadRM10000",
-     "#PayNet",
-     "#TipsBank",
-     "#KeselamatanSiber"
-    ],
-    "thumbs": [
-     "DUITNOW HAD RM10K",
-     "TRANSFER BESAR GAGAL?",
-     "PECAH ATAU IBG?"
-    ]
-   },
-   "shorts": [
-    {
-     "title": "Transfer RM15K gagal? Ini sebabnya",
-     "hook": "Transfer gagal walaupun baki cukup? Bukan app korang rosak.",
-     "beat": "Terangkan had RM10,000 setiap transaksi untuk DuitNow Transfer, DuitNow QR dan SAN sejak 19 Dis 2026, kemudian tunjuk cara pecah jumlah jadi beberapa transaksi."
-    },
-    {
-     "title": "Mitos: had RM10K sehari",
-     "hook": "Ramai ingat boleh transfer RM10,000 je sehari. Salah.",
-     "beat": "Format mitos vs fakta: had dikira setiap transaksi, bukan harian; contoh RM25,000 = 10K + 10K + 5K, tetapi had harian yang ditetapkan bank atau korang masih terpakai."
-    },
-    {
-     "title": "Awas scam 'naikkan had DuitNow'",
-     "hook": "Dapat call kata boleh tolong naikkan had DuitNow? Letak telefon.",
-     "beat": "Ingatkan bank tidak akan minta kata laluan, PIN atau OTP; had ini ditetapkan bersama PayNet dan persatuan bank untuk semua pelanggan, jadi tiada ejen boleh buka. Lapor ke NSRC 997 jika tertipu."
-    }
-   ],
-   "faq": [
-    {
-     "q": "Kenapa transfer DuitNow aku lebih RM10,000 tak lepas?",
-     "a": "Sejak 19 Dis 2026, DuitNow Transfer, DuitNow QR dan pindahan segera SAN dihadkan RM10,000 setiap transaksi di semua bank."
-    },
-    {
-     "q": "Had ni sehari ke setiap transaksi?",
-     "a": "Setiap transaksi; korang boleh buat beberapa transaksi asalkan masih dalam had harian bank atau had yang korang tetapkan."
-    },
-    {
-     "q": "Sampai bila had ni?",
-     "a": "Tiada tarikh tamat diumumkan; ia berkuat kuasa sehingga dimaklumkan kelak dan akan dikaji bersama BNM dan PayNet."
-    },
-    {
-     "q": "Kalau nak bayar deposit rumah atau kereta macam mana?",
-     "a": "Pecahkan kepada beberapa transaksi atau guna IBG atau RENTAS, dan semak dengan bank tentang caj dan tempoh proses."
-    },
-    {
-     "q": "Standing instruction aku terjejas tak?",
-     "a": "Arahan tetap melebihi RM10,000 mungkin terjejas, jadi hubungi bank korang untuk susunan alternatif."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Berapa had baharu setiap transaksi DuitNow mulai 19 Dis 2026?",
-     "o": [
-      "RM10,000",
-      "RM5,000",
-      "RM50,000"
-     ],
-     "a": 0
-    },
-    {
-     "q": "Had RM10,000 DuitNow dikira bagaimana?",
-     "o": [
-      "Sehari",
-      "Setiap transaksi",
-      "Sebulan"
-     ],
-     "a": 1
-    },
-    {
-     "q": "Saluran mana disyorkan untuk bayaran bernilai tinggi?",
-     "o": [
-      "Pindahan SAN",
-      "DuitNow QR",
-      "IBG atau RENTAS"
-     ],
-     "a": 2
-    }
-   ],
-   "sources": [
-    {
-     "name": "Berita RTM (19 Dis 2026): Had transaksi DuitNow, QR dihadkan kepada RM10,000",
-     "url": "https://berita.rtm.gov.my/niaga/senarai-berita-niaga/senarai-artikel/had-transaksi-duitnow-qr-dihadkan-kepada-rm10000/"
-    },
-    {
-     "name": "SoyaCincau (19 Dis 2026): DuitNow QR and DuitNow Transfer now limited to RM10,000 per transaction",
-     "url": "https://soyacincau.com/2026/12/19/duitnow-qr-transfer-now-limited-to-rm10000-per-transaction/"
-    },
-    {
-     "name": "Business Today (20 Dis 2026): What you need to know about the RM10,000 transaction limit",
-     "url": "https://www.businesstoday.com.my/2026/12/20/what-you-need-to-know-about-the-rm10000-transaction-limit-by-banks/"
-    },
-    {
-     "name": "The Star (20 Dis 2026): Ceiling per transaction meant to protect customers, say banks",
-     "url": "https://www.thestar.com.my/news/nation/2026/12/20/ceiling-per-transaction-meant-to-protect-customers-say-banks"
-    },
-    {
-     "name": "FMT (19 Dis 2026): Banks impose temporary RM10,000 limit on digital payments",
-     "url": "https://freemalaysiatoday.com/category/nation/2026/12/19/banks-impose-temporary-rm10-000-limit-on-digital-payments"
-    },
-    {
-     "name": "Lowyat.NET: Malaysian banks, fintech temporary limit",
-     "url": "https://www.lowyat.net/2026/411973/malaysian-banks-fintech-temp-limit/"
-    },
-    {
-     "name": "SoyaCincau BM: Maybank2u tidak boleh buat pindahan tertentu",
-     "url": "https://bm.soyacincau.com/2026/12/22/maybank2u-tidak-boleh-buat-pindahan-wang-tertentu-mae-masih-berfungsi"
-    },
-    {
-     "name": "Lowyat.NET (20 Dis 2026): Malaysian banks, fintech impose temporary limit",
-     "url": "https://www.lowyat.net/2026/411973/malaysian-banks-fintech-temp-limit/"
-    },
-    {
-     "name": "The Rakyat Post (24 Dis 2026)",
-     "url": "https://www.therakyatpost.com/news/2026/12/24/maybank-shuts-website-through-christmas-as-malaysian-banks-tighten-holiday-access/"
-    },
-    {
-     "name": "Malay Mail (23 Dis 2026)",
-     "url": "https://www.malaymail.com/news/malaysia/2026/12/23/malaysias-cyber-threat-alert-what-waspada-means-for-online-banking-atm-services-and-your-money/248153"
-    },
-    {
-     "name": "Malay Mail (21 Dis 2026): Banking groups clarify RM10,000 DuitNow limit",
-     "url": "https://www.malaymail.com/news/malaysia/2026/12/21/banking-groups-clarify-rm10000-duitnow-limit-say-multiple-daily-transfers-still-allowed/247952"
-    },
-    {
-     "name": "theSun (21 Dis 2026): Banks may retain RM10,000 cap until after year-end holidays, experts say",
-     "url": "https://thesun.my/news/banks-may-retain-rm10000-transaction-cap-until-after-year-end-holidays-experts-say/"
-    },
-    {
-     "name": "Lowyat.NET: MCMC & NACSA amaran ancaman siber",
-     "url": "https://www.lowyat.net/2026/412097/mcmc-nacsa-alert-rising-cyber-threats/"
-    },
-    {
-     "name": "Malay Mail (25 Dis 2026): CIMB cuts daily transfer limit to RM1,000",
-     "url": "https://www.malaymail.com/news/money/2026/12/25/cimb-cuts-daily-transfer-limit-from-rm5000-to-rm1000-clicks-offline-midnight-to-6am-octo-app-still-available/248464"
-    }
-   ]
-  },
-  {
    "id": "perubahan-duit-jan-2027",
    "cat": "kewangan",
    "status": "naik",
@@ -1970,7 +1970,7 @@
    "icon": "cart",
    "deadline": "Kebanyakan berkuat kuasa 1 Jan 2027; MYFutureJobs 2 Jan; caj karbon AirAsia 15 Jan",
    "title": "Perubahan duit Januari 2027: KLIA Ekspres, bil elektrik & MYFutureJobs",
-   "why": "RinggitPlus (15 Dis 2026) senaraikan 10 perubahan wang mulai Januari 2027, antaranya caj 0.5% TNG untuk peniaga, tambang KLIA Ekspres dan KLIA Transit dewasa sehala naik dari RM55 ke RM65 mulai 1 Jan (NST), fi VEP kereta Malaysia ke Singapura naik ke S$50 (kira-kira RM161) sehari, caj karbon AirAsia RM2–RM15 untuk penerbangan antarabangsa mulai 15 Jan dan MediAsas dilancar Januari; mulai 2 Jan 2027 majikan yang terlibat mesti maklumkan jawatan kosong kepada PERKESO melalui MYFutureJobs (The Star, 11 Dis). Pengecualian AFA, caj runcit RM10 dan SST untuk rumah guna sehingga 800kWh sebulan hanya sah hingga 31 Dis 2026 (SoyaCincau, 17 Sept); kerajaan kata keputusan lanjutan menunggu kajian AFA 2027 (NextEnergy) dan setakat carian 22 Dis belum ada pengumuman, manakala RinggitPlus anggar bil 800kWh boleh naik kira-kira RM68 jika tidak dilanjutkan. Data DOSM (dilapor RinggitPlus 22 Dis) pula tunjuk inflasi November kekal 1.9%, dengan elektrik naik purata 8.1%, perkhidmatan telefon mudah alih 6.4%, sayur 4.0% dan sewa 1.8% berbanding setahun lalu. Di Dewan Rakyat (NST, 9 Dis), Timbalan Menteri PETRA Abdul Rahman Mohamad kata bantuan bersasar untuk bil elektrik akan diteruskan selepas 31 Dis tanpa memperincikan bentuknya, dan AFA berperingkat sedang dikaji untuk 2027; sebelum itu pada 2 Dis beliau kata kajian mekanisme perlindungan bil 2027 sudah siap dan keputusan akan dibentang 'tidak lama lagi', tanpa tarikh (Berita RTM). Mulai 1 Jan 2027 juga, penyedia platform e-dagang asing mesti berdaftar dengan LHDN dan mengeluarkan e-Invois bagi jualan di platform mereka selepas Dewan Negara meluluskan rang undang-undang berkaitan pada 21 Dis; pengecualian jualan RM3 juta setahun untuk peniaga kekal, dan Program Pengakuan Sukarela Khas e-Invois dilanjutkan hingga 31 Dis 2027 (Lowyat.NET, 22 Dis).",
+   "why": "RinggitPlus (15 Dis 2026) senaraikan 10 perubahan wang mulai Januari 2027, antaranya caj 0.5% TNG untuk peniaga, tambang KLIA Ekspres dan KLIA Transit dewasa sehala naik dari RM55 ke RM65 mulai 1 Jan (NST), fi VEP kereta Malaysia ke Singapura naik ke S$50 (kira-kira RM161) sehari, caj karbon AirAsia RM2–RM15 untuk penerbangan antarabangsa mulai 15 Jan dan MediAsas dilancar Januari; mulai 2 Jan 2027 majikan yang terlibat mesti maklumkan jawatan kosong kepada PERKESO melalui MYFutureJobs (The Star, 11 Dis). Pengecualian AFA, caj runcit RM10 dan SST untuk rumah guna sehingga 800kWh sebulan hanya sah hingga 31 Dis 2026 (SoyaCincau, 17 Sept); kerajaan kata keputusan lanjutan menunggu kajian AFA 2027 (NextEnergy) dan setakat carian pagi 27 Dis belum ada pengumuman, manakala RinggitPlus anggar bil 800kWh boleh naik kira-kira RM68 jika tidak dilanjutkan. Data DOSM (dilapor RinggitPlus 22 Dis) pula tunjuk inflasi November kekal 1.9%, dengan elektrik naik purata 8.1%, perkhidmatan telefon mudah alih 6.4%, sayur 4.0% dan sewa 1.8% berbanding setahun lalu. Di Dewan Rakyat (NST, 9 Dis), Timbalan Menteri PETRA Abdul Rahman Mohamad kata bantuan bersasar untuk bil elektrik akan diteruskan selepas 31 Dis tanpa memperincikan bentuknya, dan AFA berperingkat sedang dikaji untuk 2027; sebelum itu pada 2 Dis beliau kata kajian mekanisme perlindungan bil 2027 sudah siap dan keputusan akan dibentang 'tidak lama lagi', tanpa tarikh (Berita RTM). Mulai 1 Jan 2027 juga, penyedia platform e-dagang asing mesti berdaftar dengan LHDN dan mengeluarkan e-Invois bagi jualan di platform mereka selepas Dewan Negara meluluskan rang undang-undang berkaitan pada 21 Dis; pengecualian jualan RM3 juta setahun untuk peniaga kekal, dan Program Pengakuan Sukarela Khas e-Invois dilanjutkan hingga 31 Dis 2027 (Lowyat.NET, 22 Dis).",
    "angle": "Video senarai 'perubahan Januari 2027' dengan kiraan ringkas untuk setiap satu (bil elektrik, tambang KLIA, VEP), ditambah tutorial skrin MYFutureJobs untuk majikan dan pencari kerja. Tegaskan pengecualian elektrik mungkin dilanjutkan, jadi tunggu kenyataan rasmi.",
    "ideas": [
     "Januari 2027: Perubahan Yang Kena Poket Korang",
@@ -2147,17 +2147,202 @@
    ]
   },
   {
-   "id": "dividen-asb-2026",
+   "id": "duitnow-had-rm10000",
    "cat": "kewangan",
    "status": "naik",
    "score": 88,
-   "prev_score": 89,
+   "prev_score": 90,
+   "icon": "card",
+   "deadline": "Berkuat kuasa 19 Dis 2026 sehingga dimaklumkan kelak; tiada tarikh tamat",
+   "title": "DuitNow kini had RM10,000 setiap transaksi: cara pindah duit besar",
+   "why": "Pada 19 Dis 2026, PayNet bersama ABM, AIBIM dan ADFIM mengehadkan DuitNow Transfer, DuitNow QR dan pindahan segera melalui Rangkaian ATM Dikongsi (SAN) kepada RM10,000 setiap transaksi untuk semua pelanggan individu dan korporat, berkuat kuasa serta-merta sehingga dimaklumkan kelak (Berita RTM; SoyaCincau, 19 Dis). Langkah sementara ini dibuat selepas MKN menaikkan tahap ancaman keselamatan siber negara dari Sederhana ke Waspada; had dikira setiap transaksi, bukan sehari, jadi bayaran besar boleh dipecah (contoh RM25,000 = RM10,000 + RM10,000 + RM5,000, tertakluk had harian bank) atau dibuat melalui IBG atau RENTAS (SoyaCincau, 19 Dis; Business Today, 20 Dis). Arahan tetap (standing instruction) melebihi RM10,000 mungkin terjejas, dan bank menegaskan mereka tidak akan meminta kata laluan, PIN atau OTP pelanggan (Berita RTM, 19 Dis; The Star, 20 Dis). Selain had RM10,000 setiap transaksi, Maybank turut mengurangkan had harian pindahan pihak ketiga dan antara bank mulai 19 Dis (individu RM50,000 ke RM30,000 atau RM100,000 ke RM50,000) dan sejak 20 Dis menggantung sementara pindahan DuitNow dan IBG di laman web Maybank2u, sebaliknya perlu guna app MAE (SoyaCincau BM, 22 Dis). Lowyat.NET (20 Dis) sahkan Maybank, CIMB, Affin Bank, Hong Leong dan Boost antara yang sudah keluarkan notis, dan tiada tarikh tamat diberi untuk langkah ini; setakat petang 24 Dis (hari tahap Waspada berkuat kuasa) had ini masih disenaraikan berkuat kuasa oleh The Rakyat Post (24 Dis), dan Malay Mail (23 Dis) amaran ada penipu yang menawarkan cara 'pintas had RM10,000' dengan memindahkan duit ke 'akaun selamat' atau meminta OTP. Pakar keselamatan siber dari Universiti Malaya dan UTHM yang ditemu bual theSun (21 Dis) jangka had ini mungkin dikekalkan sekurang-kurangnya sehingga musim cuti hujung tahun berakhir, kerana penarikan patut ikut keadaan ancaman, bukan tarikh tetap. Carian petang 26 Dis masih tidak menjumpai pengumuman bahawa had ini ditarik balik; sebaliknya CIMB pada 25 Dis turunkan pula had pindahan harian lalai dalam OCTO dan Clicks dari RM5,000 ke RM1,000 untuk pelanggan yang tidak pernah ubah had (Malay Mail, 25 Dis). Notis MCMC/NACSA (Lowyat.NET, 22 Dis) sekali lagi menyatakan had RM10,000 kekal 'sehingga dimaklumkan kelak' dan nasihat guna saluran lain untuk transaksi besar. Pada 26 Dis, BNM ulang bahawa jika had DuitNow dikurangkan, pindahan masih boleh dibuat melalui IBG, manakala QR, kad debit dan kredit kekal sebagai pilihan bayaran (Malay Mail, 26 Dis); carian pagi 27 Dis belum jumpa pengumuman had ini ditarik balik.",
+   "angle": "Tutorial skrin telefon: apa yang terkesan (DuitNow Transfer, DuitNow QR, SAN) dan apa yang tidak, cara pecah bayaran besar seperti deposit rumah atau kereta, bila guna IBG, dan semak arahan tetap dengan bank. Tambah amaran: penipu mungkin guna isu 'had baharu' untuk minta OTP.",
+   "ideas": [
+    "DuitNow Had RM10,000: Cara Transfer Duit Besar",
+    "IBG vs DuitNow vs RENTAS: Mana Nak Guna Sekarang?",
+    "Bayar Deposit Rumah RM30K? Ini Cara Selamat",
+    "Standing Instruction Gagal? Semak Benda Ni",
+    "Awas Scam 'Naikkan Had DuitNow' Minta OTP"
+   ],
+   "competition": {
+    "level": "sederhana",
+    "note": "Carian 26 Dis jumpa tiga video BM: '[TERKINI] Had setiap transaksi DuitNow dihadkan RM10,000', Shorts 'Had RM10,000: macam mana nak bayar kereta sekarang?' dan 'Had RM10,000: Apa Sebenarnya Berlaku Pada Bank Kita?'. Tutorial langkah demi langkah IBG/RENTAS dalam app bank masih kurang.",
+    "checked": "26 Dis 2026"
+   },
+   "seo": {
+    "keywords": [
+     "had duitnow rm10000",
+     "duitnow limit rm10000",
+     "cara transfer duit lebih rm10000",
+     "ibg vs duitnow",
+     "had transaksi bank 2026"
+    ],
+    "tags": [
+     "duitnow",
+     "had duitnow",
+     "paynet",
+     "transfer duit",
+     "ibg",
+     "rentas",
+     "bank malaysia",
+     "keselamatan siber"
+    ],
+    "hashtags": [
+     "#DuitNow",
+     "#HadRM10000",
+     "#PayNet",
+     "#TipsBank",
+     "#KeselamatanSiber"
+    ],
+    "thumbs": [
+     "DUITNOW HAD RM10K",
+     "TRANSFER BESAR GAGAL?",
+     "PECAH ATAU IBG?"
+    ]
+   },
+   "shorts": [
+    {
+     "title": "Transfer RM15K gagal? Ini sebabnya",
+     "hook": "Transfer gagal walaupun baki cukup? Bukan app korang rosak.",
+     "beat": "Terangkan had RM10,000 setiap transaksi untuk DuitNow Transfer, DuitNow QR dan SAN sejak 19 Dis 2026, kemudian tunjuk cara pecah jumlah jadi beberapa transaksi."
+    },
+    {
+     "title": "Mitos: had RM10K sehari",
+     "hook": "Ramai ingat boleh transfer RM10,000 je sehari. Salah.",
+     "beat": "Format mitos vs fakta: had dikira setiap transaksi, bukan harian; contoh RM25,000 = 10K + 10K + 5K, tetapi had harian yang ditetapkan bank atau korang masih terpakai."
+    },
+    {
+     "title": "Awas scam 'naikkan had DuitNow'",
+     "hook": "Dapat call kata boleh tolong naikkan had DuitNow? Letak telefon.",
+     "beat": "Ingatkan bank tidak akan minta kata laluan, PIN atau OTP; had ini ditetapkan bersama PayNet dan persatuan bank untuk semua pelanggan, jadi tiada ejen boleh buka. Lapor ke NSRC 997 jika tertipu."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Kenapa transfer DuitNow aku lebih RM10,000 tak lepas?",
+     "a": "Sejak 19 Dis 2026, DuitNow Transfer, DuitNow QR dan pindahan segera SAN dihadkan RM10,000 setiap transaksi di semua bank."
+    },
+    {
+     "q": "Had ni sehari ke setiap transaksi?",
+     "a": "Setiap transaksi; korang boleh buat beberapa transaksi asalkan masih dalam had harian bank atau had yang korang tetapkan."
+    },
+    {
+     "q": "Sampai bila had ni?",
+     "a": "Tiada tarikh tamat diumumkan; ia berkuat kuasa sehingga dimaklumkan kelak dan akan dikaji bersama BNM dan PayNet."
+    },
+    {
+     "q": "Kalau nak bayar deposit rumah atau kereta macam mana?",
+     "a": "Pecahkan kepada beberapa transaksi atau guna IBG atau RENTAS, dan semak dengan bank tentang caj dan tempoh proses."
+    },
+    {
+     "q": "Standing instruction aku terjejas tak?",
+     "a": "Arahan tetap melebihi RM10,000 mungkin terjejas, jadi hubungi bank korang untuk susunan alternatif."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Berapa had baharu setiap transaksi DuitNow mulai 19 Dis 2026?",
+     "o": [
+      "RM10,000",
+      "RM5,000",
+      "RM50,000"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Had RM10,000 DuitNow dikira bagaimana?",
+     "o": [
+      "Sehari",
+      "Setiap transaksi",
+      "Sebulan"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Saluran mana disyorkan untuk bayaran bernilai tinggi?",
+     "o": [
+      "Pindahan SAN",
+      "DuitNow QR",
+      "IBG atau RENTAS"
+     ],
+     "a": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "Malay Mail (BNM, 26 Dis)",
+     "url": "https://www.malaymail.com/news/malaysia/2026/12/26/your-savings-are-safe-says-bank-negara-as-it-reaffirms-banking-system-on-sound-footing/248508"
+    },
+    {
+     "name": "Berita RTM (19 Dis 2026): Had transaksi DuitNow, QR dihadkan kepada RM10,000",
+     "url": "https://berita.rtm.gov.my/niaga/senarai-berita-niaga/senarai-artikel/had-transaksi-duitnow-qr-dihadkan-kepada-rm10000/"
+    },
+    {
+     "name": "SoyaCincau (19 Dis 2026): DuitNow QR and DuitNow Transfer now limited to RM10,000 per transaction",
+     "url": "https://soyacincau.com/2026/12/19/duitnow-qr-transfer-now-limited-to-rm10000-per-transaction/"
+    },
+    {
+     "name": "Business Today (20 Dis 2026): What you need to know about the RM10,000 transaction limit",
+     "url": "https://www.businesstoday.com.my/2026/12/20/what-you-need-to-know-about-the-rm10000-transaction-limit-by-banks/"
+    },
+    {
+     "name": "The Star (20 Dis 2026): Ceiling per transaction meant to protect customers, say banks",
+     "url": "https://www.thestar.com.my/news/nation/2026/12/20/ceiling-per-transaction-meant-to-protect-customers-say-banks"
+    },
+    {
+     "name": "FMT (19 Dis 2026): Banks impose temporary RM10,000 limit on digital payments",
+     "url": "https://freemalaysiatoday.com/category/nation/2026/12/19/banks-impose-temporary-rm10-000-limit-on-digital-payments"
+    },
+    {
+     "name": "Lowyat.NET: Malaysian banks, fintech temporary limit",
+     "url": "https://www.lowyat.net/2026/411973/malaysian-banks-fintech-temp-limit/"
+    },
+    {
+     "name": "SoyaCincau BM: Maybank2u tidak boleh buat pindahan tertentu",
+     "url": "https://bm.soyacincau.com/2026/12/22/maybank2u-tidak-boleh-buat-pindahan-wang-tertentu-mae-masih-berfungsi"
+    },
+    {
+     "name": "Lowyat.NET (20 Dis 2026): Malaysian banks, fintech impose temporary limit",
+     "url": "https://www.lowyat.net/2026/411973/malaysian-banks-fintech-temp-limit/"
+    },
+    {
+     "name": "The Rakyat Post (24 Dis 2026)",
+     "url": "https://www.therakyatpost.com/news/2026/12/24/maybank-shuts-website-through-christmas-as-malaysian-banks-tighten-holiday-access/"
+    },
+    {
+     "name": "Malay Mail (23 Dis 2026)",
+     "url": "https://www.malaymail.com/news/malaysia/2026/12/23/malaysias-cyber-threat-alert-what-waspada-means-for-online-banking-atm-services-and-your-money/248153"
+    },
+    {
+     "name": "Malay Mail (21 Dis 2026): Banking groups clarify RM10,000 DuitNow limit",
+     "url": "https://www.malaymail.com/news/malaysia/2026/12/21/banking-groups-clarify-rm10000-duitnow-limit-say-multiple-daily-transfers-still-allowed/247952"
+    },
+    {
+     "name": "theSun (21 Dis 2026): Banks may retain RM10,000 cap until after year-end holidays, experts say",
+     "url": "https://thesun.my/news/banks-may-retain-rm10000-transaction-cap-until-after-year-end-holidays-experts-say/"
+    },
+    {
+     "name": "Lowyat.NET: MCMC & NACSA amaran ancaman siber",
+     "url": "https://www.lowyat.net/2026/412097/mcmc-nacsa-alert-rising-cyber-threats/"
+    },
+    {
+     "name": "Malay Mail (25 Dis 2026): CIMB cuts daily transfer limit to RM1,000",
+     "url": "https://www.malaymail.com/news/money/2026/12/25/cimb-cuts-daily-transfer-limit-from-rm5000-to-rm1000-clicks-offline-midnight-to-6am-octo-app-still-available/248464"
+    }
+   ]
+  },
+  {
+   "id": "dividen-asb-2026",
+   "cat": "kewangan",
+   "status": "naik",
+   "score": 87,
+   "prev_score": 88,
    "icon": "chart",
    "app": {
     "name": "myASNB",
     "url": "https://www.myasnb.com.my"
    },
-   "deadline": "Transaksi ASB digantung 26–31 Dis 2026 (bermula hari ini); agihan dikredit 1 Jan 2027",
+   "deadline": "Transaksi ASB digantung hingga 31 Dis 2026; agihan dikredit 1 Jan 2027",
    "title": "Dividen ASB 2026 dah umum: 6 sen seunit, tertinggi 7 tahun",
    "why": "Pada 17 Dis 2026, PNB melalui ASNB umum agihan pendapatan ASB bagi tahun kewangan 2026 sebanyak 6.00 sen seunit, naik 0.25 sen dari 5.75 sen (2025) dan tertinggi dalam tujuh tahun, dengan anggaran jumlah bayaran RM11.3 bilion kepada kira-kira 11.9 juta pemegang unit (theSun; The Rakyat Post, 17 Dis). Pemegang unit Muslim yang pilih kaedah zakat (Zakat al-Mustaghallat) dianggar dapat 5.85 sen seunit selepas potongan zakat 2.57%, dan agihan dikira ikut baki minimum purata bulanan sepanjang tahun. Menurut theSun, semua saluran transaksi ASB digantung 26–31 Dis 2026; saluran online dan perbankan internet dibuka semula 1 Jan 2027 (hari unit agihan dikreditkan), manakala cawangan dan ejen ASNB 4 Jan 2027. eCentral.my pula menyebut penggantungan bermula 24 Dis, jadi semak notis rasmi ASNB dalam app. PNB kata ASB mengatasi purata simpanan tetap 12 bulan Maybank (1.95%) walaupun FBM KLCI turun 8.8% setakat 11 Dis, dan 31.5% portfolio kini di luar negara (The Rakyat Post).",
    "angle": "Video 'dah umum, korang dapat berapa?': kira contoh dividen ikut baki purata bulanan, beza kelas biasa dan pilihan zakat (5.85 sen), tarikh transaksi digantung dan cara semak dalam myASNB pada 1 Jan. Tegaskan prestasi lepas bukan jaminan dan nilai pelaburan boleh berubah.",
@@ -2304,11 +2489,168 @@
    ]
   },
   {
+   "id": "had-umur-16-media-sosial",
+   "cat": "tutorial",
+   "status": "naik",
+   "score": 87,
+   "prev_score": 86,
+   "icon": "id",
+   "deadline": "Pengesahan umur berperingkat bermula 1 Jan 2027, dijangka siap 31 Mac 2027; pelan keselamatan platform ke MCMC sebelum 28 Dis",
+   "title": "Had umur 16 media sosial: pengesahan umur berperingkat mulai 1 Jan 2027",
+   "why": "Pada 24 Dis 2026, MCMC umum Google (YouTube), Meta (Facebook, Instagram) dan TikTok akan mula melaksanakan pengesahan umur berlapis (MLAV) mulai 1 Jan 2027 secara berperingkat dalam tempoh tiga bulan, dijangka siap 31 Mac 2027, di bawah Kod Perlindungan Kanak-Kanak Akta Keselamatan Dalam Talian 2025 (Lowyat.NET; The Star, 24 Dis). Platform akan menilai akaun untuk menganggar umur pengguna; hanya yang dikenal pasti bawah 16 tahun atau umurnya tidak dapat dipastikan akan diminta pengesahan lanjut, akaun yang disahkan milik bawah 16 mungkin dinyahaktifkan, dan mereka tidak boleh daftar akaun baharu tetapi masih boleh tonton kandungan awam tanpa log masuk jika platform benarkan (Lowyat.NET, 24 Dis). Sebelum itu pada 16 Dis, Menteri Komunikasi Fahmi Fadzil kata MCMC akan mengaudit platform mulai 1 Jan 2027 dan MyKad dipilih sebagai asas pengesahan umur dengan tujuan sahkan umur, bukan identiti (Bernama, 16 Dis); platform yang ingkar boleh didenda sehingga RM1 juta dan RM100,000 sehari jika kesalahan berterusan (Lowyat.NET, 17 Dis). Platform berlesen juga diarah menghantar Pelan Keselamatan Dalam Talian kepada MCMC sebelum 28 Dis (theSun, 11 Nov).",
+   "angle": "Video tutorial untuk ibu bapa dan remaja: apa berubah 1 Jan 2027, siapa yang akan diminta sahkan umur (hanya akaun yang dianggar bawah 16 atau tak pasti), apa jadi pada akaun sedia ada, dan cara bezakan permintaan pengesahan sah dalam app dengan pautan palsu di SMS/WhatsApp. Jaga gambar MyKad.",
+   "ideas": [
+    "Bawah 16 Tak Boleh Ada Akaun? Apa Jadi 1 Jan 2027",
+    "Akaun TikTok & FB kena sahkan umur? Siapa terkesan",
+    "MCMC Audit Media Sosial: Apa Ibu Bapa Perlu Tahu",
+    "Jangan Tertipu 'Link Sahkan Umur' Palsu!",
+    "MyDigital ID Jadi Penapis Umur? Pakar Cadang Ini"
+   ],
+   "competition": {
+    "level": "tinggi",
+    "note": "Carian 24 Dis jumpa beberapa video BM tentang larangan bawah 16 tahun tetapi kebanyakannya berita pengumuman lama (2025) atau penguatkuasaan Jun 2026, bukan dalam 60 hari lepas. Sudut audit 1 Jan 2027, akaun lama dan amaran pautan 'sahkan umur' palsu masih kosong.",
+    "checked": "24 Dis 2026"
+   },
+   "seo": {
+    "keywords": [
+     "had umur media sosial 16 tahun",
+     "larangan media sosial bawah 16",
+     "sahkan umur akaun media sosial",
+     "mcmc audit media sosial 2027",
+     "akta keselamatan dalam talian 2025"
+    ],
+    "tags": [
+     "media sosial",
+     "had umur 16",
+     "mcmc",
+     "akta keselamatan dalam talian",
+     "onsa",
+     "mykad",
+     "mydigital id",
+     "tips ibu bapa"
+    ],
+    "hashtags": [
+     "#MediaSosial",
+     "#MCMC",
+     "#KeselamatanDalamTalian",
+     "#TipsIbuBapa",
+     "#ImranWafi"
+    ],
+    "thumbs": [
+     "BAWAH 16 DISEKAT?",
+     "AUDIT MULA 1 JAN",
+     "SAHKAN UMUR AKAUN"
+    ]
+   },
+   "shorts": [
+    {
+     "title": "Bawah 16 Tak Boleh Ada Akaun Sosmed?",
+     "hook": "Anak korang bawah 16 tahun ada akaun TikTok? Tengok ni dulu.",
+     "beat": "Terangkan MCMC mula audit platform media sosial pada 1 Jan 2027 untuk pastikan pengguna bawah 16 ditapis, dan MyKad dipilih sebagai asas pengesahan umur."
+    },
+    {
+     "title": "Mitos vs Fakta: Kerajaan Nak Data MyKad?",
+     "hook": "Ramai kata kerajaan nak simpan identiti korang. Betul ke?",
+     "beat": "Format mitos vs fakta: Fahmi kata tujuan MCMC hanya sahkan umur, bukan identiti, dan perlindungan data peribadi jadi keutamaan dalam rundingan dengan Google, Meta dan TikTok."
+    },
+    {
+     "title": "Amaran: Link 'Sahkan Umur' Palsu",
+     "hook": "Dapat SMS suruh sahkan umur akaun Facebook? Jangan klik!",
+     "beat": "Terangkan pengesahan umur hanya diminta dalam app rasmi YouTube, Facebook, Instagram dan TikTok secara berperingkat dari 1 Jan hingga 31 Mac 2027, dan hanya untuk akaun yang dianggar bawah 16 atau tak pasti; jangan hantar gambar MyKad melalui pautan atau WhatsApp."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Bila had umur 16 media sosial mula dikuatkuasa?",
+     "a": "Semakan umur untuk akaun baharu bermula 1 Jun 2026, dan MCMC mula mengaudit platform mulai 1 Jan 2027."
+    },
+    {
+     "q": "Akaun lama anak saya akan ditutup ke?",
+     "a": "Akaun yang disahkan milik pengguna bawah 16 tahun mungkin dinyahaktifkan apabila platform laksanakan pengesahan umur berperingkat dari 1 Jan hingga 31 Mac 2027."
+    },
+    {
+     "q": "Semua orang kena sahkan umur ke?",
+     "a": "Tidak, platform akan anggar umur akaun dan hanya minta pengesahan lanjut daripada pengguna yang dikenal pasti bawah 16 tahun atau umurnya tidak dapat dipastikan."
+    },
+    {
+     "q": "Kalau platform tak ikut, apa jadi?",
+     "a": "Platform boleh didenda sehingga RM1 juta, ditambah RM100,000 sehari jika kesalahan berterusan."
+    },
+    {
+     "q": "Data MyKad saya selamat ke?",
+     "a": "Menteri Komunikasi kata MCMC hanya mahu sahkan umur, bukan identiti, dan perlindungan data peribadi jadi keutamaan dalam rundingan dengan platform."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Bila MCMC mula audit platform media sosial tentang had umur?",
+     "o": [
+      "1 Jun 2026",
+      "1 Jan 2027",
+      "1 Mac 2027"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Berapa had umur minimum untuk ada akaun media sosial di Malaysia?",
+     "o": [
+      "13 tahun",
+      "18 tahun",
+      "16 tahun"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Bila pengesahan umur di YouTube, FB, IG dan TikTok dijangka siap?",
+     "o": [
+      "1 Jan 2027",
+      "31 Mac 2027",
+      "31 Dis 2027"
+     ],
+     "a": 1
+    }
+   ],
+   "sources": [
+    {
+     "name": "Malay Mail (24 Dis)",
+     "url": "https://www.malaymail.com/news/malaysia/2026/12/24/malaysias-under-16-social-media-ban-starts-jan-1-what-happens-to-existing-accounts/248323"
+    },
+    {
+     "name": "The Star (24 Dis)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/24/youtube-facebook-instagram-tiktok-to-roll-out-age-verification-in-malaysia-from-2027"
+    },
+    {
+     "name": "Lowyat.NET (24 Dis)",
+     "url": "https://www.lowyat.net/2026/412208/google-meta-tiktok-age-checks-1-jan/"
+    },
+    {
+     "name": "Bernama (16 Dis 2026): MCMC to audit social media platforms' age verification from Jan 1",
+     "url": "https://www.bernama.com/en/news.php?id=2648832"
+    },
+    {
+     "name": "Lowyat.NET (17 Dis 2026): MCMC audits social media platforms",
+     "url": "https://www.lowyat.net/2026/411744/mcmc-audits-social-media-platforms/"
+    },
+    {
+     "name": "Business Today (19 Dis 2026): MCMC to detail age verification measures before Jan 1",
+     "url": "https://www.businesstoday.com.my/2026/12/19/mcmc-to-detail-social-media-age-verification-measures-before-jan-1/"
+    },
+    {
+     "name": "The Star (21 Dis 2026): Make MyDigital ID a filter for social media",
+     "url": "https://www.thestar.com.my/news/nation/2026/12/21/make-mydigital-id-a-filter-for-social-media"
+    },
+    {
+     "name": "theSun (11 Nov 2026): Social media platforms must submit online safety plans by Dec 28",
+     "url": "https://thesun.my/news/social-media-platforms-must-submit-online-safety-plans-by-dec-28/"
+    }
+   ]
+  },
+  {
    "id": "boost-wallet-digantung",
    "cat": "tutorial",
    "status": "naik",
-   "score": 88,
-   "prev_score": 78,
+   "score": 86,
+   "prev_score": 88,
    "icon": "shield",
    "app": {
     "name": "Boost",
@@ -2469,315 +2811,13 @@
    ]
   },
   {
-   "id": "maybank2u-pindahan-digantung",
-   "cat": "tutorial",
-   "status": "naik",
-   "score": 87,
-   "prev_score": 89,
-   "icon": "card",
-   "app": {
-    "name": "MAE by Maybank",
-    "url": "https://www.maybank2u.com.my"
-   },
-   "deadline": "Web Maybank2u dibuka semula 8 pagi 26 Dis; tutup 10 malam–8 pagi setiap malam hingga 4 Jan 2027",
-   "title": "Maybank2u web dibuka semula, tapi tutup tiap malam hingga 4 Jan",
-   "why": "Laman web Maybank2u untuk individu ditutup sehingga 8 pagi Sabtu 26 Dis 2026, kemudian setiap malam dari 10 malam hingga 8 pagi sehingga 4 Jan 2027 atas sebab ancaman siber, manakala app MAE tidak terjejas; Maybank2u Biz (web dan app) pula diselenggara setiap hari 12 tengah malam–6 pagi, pindahan pihak ketiga dan antara bank hanya melalui MAE, dan tebusan mata myTREATS tidak tersedia (The Rakyat Post, 24 Dis). Sebelum itu, mulai 20 Dis Maybank sudah menggantung pindahan DuitNow, DuitNow Request dan IBG di laman web Maybank2u, dan sejak 19 Dis had harian individu diturunkan (RM50,000 ke RM30,000; RM100,000 ke RM50,000), di samping had DuitNow RM10,000 setiap transaksi untuk semua bank (notis Maybank, 20 Dis; SoyaCincau BM, 22 Dis). Maybank juga umum MAE berhenti menyokong Android 9 mulai 12 Apr 2027, dengan had transaksi 24 jam telefon Android 9 dikurangkan berperingkat bermula 11 Jan 2027 (notis Maybank, 8 Dis; The Star, 9 Dis); talian Maybank Group Customer Care ialah 1-300-88-6688. eCentral.my (24 Dis) ulang notis Maybank 23 Dis: penyelenggaraan setiap malam 10 malam–8 pagi itu hanya melibatkan Maybank2u Web, jadi buat urusan sebelum 10 malam atau selepas 8 pagi, atau guna MAE; talian MGCC 1-300-88-6688 atau mgcc@maybank.com.my. Sinar Harian dan The Star (23 Dis) turut lapor jadual sama.",
-   "angle": "Tutorial pantas 'buat semua dalam MAE' sepanjang web Maybank2u tutup: transfer, bayar bil, ubah had, dan bila waktu web dibuka semula. Tekankan pecah bayaran besar ikut had RM10,000 dan jangan klik pautan 'aktifkan semula akaun'.",
-   "ideas": [
-    "Maybank2u web dah buka, tapi tutup tiap malam",
-    "Cara transfer & bayar bil guna MAE (2026)",
-    "Web M2U tutup 10 malam–8 pagi hingga 4 Jan",
-    "Had harian Maybank turun: cara semak dalam MAE",
-    "Android 9? Had MAE dipotong mulai 11 Jan 2027"
-   ],
-   "competition": {
-    "level": "tinggi",
-    "note": "Carian 23 Dis hanya jumpa tutorial lama MAE (cara transfer, ubah limit DuitNow) tanpa sebut sekatan laman web Maybank2u sejak 20 Dis atau had harian baharu; sudut 'web M2U sekat, buat dalam MAE' masih kosong.",
-    "checked": "23 Dis 2026"
-   },
-   "seo": {
-    "keywords": [
-     "maybank2u tak boleh transfer",
-     "cara transfer guna mae",
-     "had harian maybank 2026",
-     "maybank2u duitnow ibg digantung",
-     "mae android 9"
-    ],
-    "tags": [
-     "maybank2u",
-     "mae maybank",
-     "transfer duit",
-     "duitnow",
-     "ibg",
-     "had transaksi",
-     "tutorial mae",
-     "bank malaysia"
-    ],
-    "hashtags": [
-     "#Maybank2u",
-     "#MAE",
-     "#DuitNow",
-     "#TipsBank",
-     "#TutorialMAE"
-    ],
-    "thumbs": [
-     "WEB M2U TUTUP MALAM",
-     "GUNA MAE!",
-     "LIMIT TURUN RM30K"
-    ]
-   },
-   "shorts": [
-    {
-     "title": "M2U web tutup! Ni waktunya",
-     "hook": "Cuba log masuk Maybank2u kat laptop tapi tak boleh? Ini sebabnya.",
-     "beat": "Tunjuk jadual: web dibuka semula 8 pagi 26 Dis, tetapi tutup 10 malam–8 pagi setiap malam hingga 4 Jan 2027, dan MAE kekal boleh guna."
-    },
-    {
-     "title": "Limit Harian Maybank Dah Turun",
-     "hook": "Had transfer korang mungkin dah jadi RM30,000, bukan RM50,000.",
-     "beat": "Kira angka: mulai 19 Dis had RM50,000 jadi RM30,000 dan RM100,000 jadi RM50,000 untuk individu, campur had DuitNow RM10,000 setiap transaksi. Tunjuk cara semak had dalam MAE."
-    },
-    {
-     "title": "Telefon Android 9? Ini Amaran MAE",
-     "hook": "Telefon lama Android 9? MAE akan hadkan transaksi korang mulai Januari.",
-     "beat": "Terangkan notis Maybank: had 24 jam Android 9 dikurangkan berperingkat mulai 11 Jan 2027 dan MAE tidak disokong mulai 12 Apr 2027; tunjuk cara semak versi Android dalam Settings."
-    }
-   ],
-   "faq": [
-    {
-     "q": "Kenapa malam-malam tak boleh log masuk Maybank2u kat laptop?",
-     "a": "Laman web Maybank2u individu dibuka semula 8 pagi 26 Dis 2026 tetapi ditutup setiap malam 10 malam–8 pagi hingga 4 Jan 2027 atas sebab ancaman siber; app MAE masih boleh digunakan."
-    },
-    {
-     "q": "MAE pun kena tutup ke?",
-     "a": "Tidak, menurut The Rakyat Post (24 Dis) app MAE tidak terjejas dan pindahan perlu dibuat melalui MAE tertakluk had."
-    },
-    {
-     "q": "Bila web Maybank2u boleh transfer balik?",
-     "a": "Belum diumumkan; Maybank kata akan maklumkan apabila perkhidmatan dipulihkan."
-    },
-    {
-     "q": "Had harian aku berapa sekarang?",
-     "a": "Mulai 19 Dis, had individu RM50,000 diturunkan ke RM30,000 dan RM100,000 ke RM50,000, jadi semak had sebenar korang dalam MAE."
-    },
-    {
-     "q": "Duit aku dalam Maybank selamat ke?",
-     "a": "Maybank kata sekatan ini untuk naik taraf sistem, dan BNM pada 20 Dis tegaskan sistem kewangan kukuh serta dana boleh diakses; jangan kongsi kata laluan, PIN atau TAC dengan sesiapa."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Laman web Maybank2u dibuka semula pada pukul berapa 26 Dis?",
-     "o": [
-      "12 tengah hari",
-      "8 pagi",
-      "10 malam"
-     ],
-     "a": 1
-    },
-    {
-     "q": "Had harian individu RM50,000 Maybank kini diturunkan ke berapa?",
-     "o": [
-      "RM20,000",
-      "RM40,000",
-      "RM30,000"
-     ],
-     "a": 2
-    },
-    {
-     "q": "Bila MAE berhenti sokong telefon Android 9?",
-     "o": [
-      "12 Apr 2027",
-      "1 Jan 2027",
-      "31 Dis 2026"
-     ],
-     "a": 0
-    }
-   ],
-   "sources": [
-    {
-     "name": "Maybank: Temporary change to fund transfer services (20 Dis 2026)",
-     "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2026/december/temporary-change-fund-transfer-services.page"
-    },
-    {
-     "name": "SoyaCincau BM: Maybank2u tidak boleh buat pindahan wang tertentu, MAE masih berfungsi",
-     "url": "https://bm.soyacincau.com/2026/12/22/maybank2u-tidak-boleh-buat-pindahan-wang-tertentu-mae-masih-berfungsi"
-    },
-    {
-     "name": "Maybank: Temporary revision of transaction limits",
-     "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2026/december/transaction-limit-change.page"
-    },
-    {
-     "name": "Maybank: Android OS update notice (8 Dis 2026)",
-     "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2026/december/android-os-update-en.page"
-    },
-    {
-     "name": "The Rakyat Post (24 Dis 2026)",
-     "url": "https://www.therakyatpost.com/news/2026/12/24/maybank-shuts-website-through-christmas-as-malaysian-banks-tighten-holiday-access/"
-    },
-    {
-     "name": "eCentral.my: Laman web Maybank2u diselenggara setiap malam",
-     "url": "https://ecentral.my/laman-web-maybank2u-diselenggara-setiap-malam-hingga-4-januari-2027/"
-    },
-    {
-     "name": "The Star: Maybank2u nightly maintenance until Jan 4",
-     "url": "https://www.thestar.com.my/news/nation/2026/12/23/maybank2u-website-to-undergo-nightly-maintenance-until-jan-4"
-    }
-   ]
-  },
-  {
-   "id": "had-umur-16-media-sosial",
-   "cat": "tutorial",
-   "status": "naik",
-   "score": 86,
-   "prev_score": 87,
-   "icon": "id",
-   "deadline": "Pelan keselamatan platform ke MCMC sebelum 28 Dis (2 hari lagi); audit had umur bermula 1 Jan 2027",
-   "title": "Had umur 16 media sosial: MCMC audit platform mulai 1 Jan 2027",
-   "why": "Pada 16 Dis 2026, Menteri Komunikasi Fahmi Fadzil umum MCMC akan mula mengaudit platform media sosial mulai 1 Jan 2027 untuk memastikan pengguna bawah 16 tahun ditapis, berdasarkan Kod Perlindungan Kanak-Kanak dan Kod Mitigasi Risiko di bawah Akta Keselamatan Dalam Talian 2025; MyKad dipilih sebagai asas pengesahan umur kerana ia dokumen kerajaan paling berwibawa, dengan tujuan sahkan umur dan bukan identiti (Bernama, 16 Dis; Lowyat.NET, 17 Dis). Platform yang ingkar boleh didenda sehingga RM1 juta dan RM100,000 sehari jika kesalahan berterusan (Lowyat.NET). Pada 19 Dis Fahmi kata MCMC akan umum langkah pengesahan untuk pengguna Malaysia sebelum 1 Jan dan kaedah mungkin berbeza ikut platform (Business Today, 19 Dis); The Star (21 Dis) lapor semakan umur akaun baharu bermula 1 Jun 2026 tetapi banyak akaun lama belum disahkan, dan pakar keselamatan siber cadang MyDigital ID dijadikan penapis umur. Platform media sosial berlesen juga diarah menghantar Pelan Keselamatan Dalam Talian kepada MCMC sebelum 28 Dis, dan pelaksanaan penuh pengesahan umur dijangka awal Januari 2027 apabila tempoh peralihan tamat (theSun, 11 Nov).",
-   "angle": "Video tutorial untuk ibu bapa dan remaja: apa berubah 1 Jan 2027, kenapa akaun lama mungkin diminta sahkan umur, cara bezakan permintaan pengesahan sah dalam app dengan pautan palsu di SMS/WhatsApp, dan jaga gambar MyKad. Tegaskan kaedah tepat setiap platform masih menunggu pengumuman MCMC.",
-   "ideas": [
-    "Bawah 16 Tak Boleh Ada Akaun? Apa Jadi 1 Jan 2027",
-    "Akaun TikTok & FB Kena Sahkan Umur? Ini Faktanya",
-    "MCMC Audit Media Sosial: Apa Ibu Bapa Perlu Tahu",
-    "Jangan Tertipu 'Link Sahkan Umur' Palsu!",
-    "MyDigital ID Jadi Penapis Umur? Pakar Cadang Ini"
-   ],
-   "competition": {
-    "level": "tinggi",
-    "note": "Carian 24 Dis jumpa beberapa video BM tentang larangan bawah 16 tahun tetapi kebanyakannya berita pengumuman lama (2025) atau penguatkuasaan Jun 2026, bukan dalam 60 hari lepas. Sudut audit 1 Jan 2027, akaun lama dan amaran pautan 'sahkan umur' palsu masih kosong.",
-    "checked": "24 Dis 2026"
-   },
-   "seo": {
-    "keywords": [
-     "had umur media sosial 16 tahun",
-     "larangan media sosial bawah 16",
-     "sahkan umur akaun media sosial",
-     "mcmc audit media sosial 2027",
-     "akta keselamatan dalam talian 2025"
-    ],
-    "tags": [
-     "media sosial",
-     "had umur 16",
-     "mcmc",
-     "akta keselamatan dalam talian",
-     "onsa",
-     "mykad",
-     "mydigital id",
-     "tips ibu bapa"
-    ],
-    "hashtags": [
-     "#MediaSosial",
-     "#MCMC",
-     "#KeselamatanDalamTalian",
-     "#TipsIbuBapa",
-     "#ImranWafi"
-    ],
-    "thumbs": [
-     "BAWAH 16 DISEKAT?",
-     "AUDIT MULA 1 JAN",
-     "SAHKAN UMUR AKAUN"
-    ]
-   },
-   "shorts": [
-    {
-     "title": "Bawah 16 Tak Boleh Ada Akaun Sosmed?",
-     "hook": "Anak korang bawah 16 tahun ada akaun TikTok? Tengok ni dulu.",
-     "beat": "Terangkan MCMC mula audit platform media sosial pada 1 Jan 2027 untuk pastikan pengguna bawah 16 ditapis, dan MyKad dipilih sebagai asas pengesahan umur."
-    },
-    {
-     "title": "Mitos vs Fakta: Kerajaan Nak Data MyKad?",
-     "hook": "Ramai kata kerajaan nak simpan identiti korang. Betul ke?",
-     "beat": "Format mitos vs fakta: Fahmi kata tujuan MCMC hanya sahkan umur, bukan identiti, dan perlindungan data peribadi jadi keutamaan dalam rundingan dengan Google, Meta dan TikTok."
-    },
-    {
-     "title": "Amaran: Link 'Sahkan Umur' Palsu",
-     "hook": "Dapat SMS suruh sahkan umur akaun Facebook? Jangan klik!",
-     "beat": "Ingatkan kaedah pengesahan rasmi belum diumumkan setakat 19 Dis dan mungkin berbeza ikut platform; buat pengesahan dalam app rasmi sahaja, jangan hantar gambar MyKad melalui pautan atau WhatsApp."
-    }
-   ],
-   "faq": [
-    {
-     "q": "Bila had umur 16 media sosial mula dikuatkuasa?",
-     "a": "Semakan umur untuk akaun baharu bermula 1 Jun 2026, dan MCMC mula mengaudit platform mulai 1 Jan 2027."
-    },
-    {
-     "q": "Akaun lama anak saya akan ditutup ke?",
-     "a": "Belum ada pengumuman rasmi tentang akaun sedia ada; MCMC kata langkah pengesahan akan diumumkan sebelum 1 Jan 2027."
-    },
-    {
-     "q": "Dokumen apa dipakai untuk sahkan umur?",
-     "a": "Kerajaan memilih MyKad sebagai asas pengesahan umur, tetapi kaedah sebenar mungkin berbeza ikut platform."
-    },
-    {
-     "q": "Kalau platform tak ikut, apa jadi?",
-     "a": "Platform boleh didenda sehingga RM1 juta, ditambah RM100,000 sehari jika kesalahan berterusan."
-    },
-    {
-     "q": "Data MyKad saya selamat ke?",
-     "a": "Menteri Komunikasi kata MCMC hanya mahu sahkan umur, bukan identiti, dan perlindungan data peribadi jadi keutamaan dalam rundingan dengan platform."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Bila MCMC mula audit platform media sosial tentang had umur?",
-     "o": [
-      "1 Jun 2026",
-      "1 Jan 2027",
-      "1 Mac 2027"
-     ],
-     "a": 1
-    },
-    {
-     "q": "Berapa had umur minimum untuk ada akaun media sosial di Malaysia?",
-     "o": [
-      "13 tahun",
-      "18 tahun",
-      "16 tahun"
-     ],
-     "a": 2
-    },
-    {
-     "q": "Dokumen apa dipilih kerajaan sebagai asas pengesahan umur?",
-     "o": [
-      "MyKad",
-      "Lesen memandu",
-      "Sijil SPM"
-     ],
-     "a": 0
-    }
-   ],
-   "sources": [
-    {
-     "name": "Bernama (16 Dis 2026): MCMC to audit social media platforms' age verification from Jan 1",
-     "url": "https://www.bernama.com/en/news.php?id=2648832"
-    },
-    {
-     "name": "Lowyat.NET (17 Dis 2026): MCMC audits social media platforms",
-     "url": "https://www.lowyat.net/2026/411744/mcmc-audits-social-media-platforms/"
-    },
-    {
-     "name": "Business Today (19 Dis 2026): MCMC to detail age verification measures before Jan 1",
-     "url": "https://www.businesstoday.com.my/2026/12/19/mcmc-to-detail-social-media-age-verification-measures-before-jan-1/"
-    },
-    {
-     "name": "The Star (21 Dis 2026): Make MyDigital ID a filter for social media",
-     "url": "https://www.thestar.com.my/news/nation/2026/12/21/make-mydigital-id-a-filter-for-social-media"
-    },
-    {
-     "name": "theSun (11 Nov 2026): Social media platforms must submit online safety plans by Dec 28",
-     "url": "https://thesun.my/news/social-media-platforms-must-submit-online-safety-plans-by-dec-28/"
-    }
-   ]
-  },
-  {
    "id": "tp1-pcb-hujung-tahun",
    "cat": "kewangan",
    "status": "naik",
    "score": 86,
    "prev_score": 86,
    "icon": "tax",
-   "deadline": "Belanja pelepasan YA2026 sebelum 31 Dis (tinggal 5 hari); TP1 ikut cut-off gaji Disember",
+   "deadline": "Belanja pelepasan YA2026 sebelum 31 Dis (tinggal 4 hari); TP1 ikut cut-off gaji Disember",
    "title": "Pelepasan cukai 2026: hantar TP1 sebelum 31 Dis, e-mel CP500 jangan panik",
    "why": "Ringkasan RinggitPlus (18 Dis 2026) ingatkan perbelanjaan dan caruman untuk pelepasan YA2026 mesti dibuat sebelum 31 Dis 2026, pelepasan penjagaan anak naik dari RM2,000 ke RM3,000, dan cadangan Belanjawan 2027 menaikkan pelepasan individu dari RM9,000 ke RM12,000 untuk YA2027 masih menunggu kelulusan Dewan Negara setakat 17 Dis; pada sidang yang berakhir 22 Dis, Dewan Negara meluluskan 12 RUU termasuk RUU Perbekalan 2027 dan RUU Kewangan 2026, tetapi laporan itu tidak memperincikan pelepasan RM12,000, jadi tunggu pengesahan LHDN (The Star, 22 Dis). RinggitPlus (24 Nov 2026) ingatkan pekerja boleh hantar borang TP1 kepada HR atau bahagian gaji (bukan LHDN) untuk tuntut pelepasan yang belum dikira dalam gaji, seperti gaya hidup sehingga RM2,500, sukan RM1,000 dan perubatan diri/keluarga sehingga RM10,000, supaya potongan PCB baki bulan tahun ini lebih rendah. Dalam contoh artikel, pekerja bergaji RM5,000 yang tuntut RM3,500 pelepasan melalui TP1 jimat RM210 dari Okt hingga Dis (PCB turun dari RM110 ke RM40 sebulan). Tiada tarikh akhir tetap, tetapi borang yang sampai selepas cut-off payroll hanya berkuat kuasa bulan berikutnya, dan pelepasan yang sama masih perlu diisi dalam e-Filing. Sin Chew (30 Nov) pula ingatkan perbelanjaan pelepasan cukai Tahun Taksiran 2026 seperti perubatan, pendidikan, insurans, gaya hidup dan sukan secara umumnya mesti berlaku antara 1 Jan hingga 31 Dis 2026, dan bayaran pada 2027 biasanya tidak boleh dituntut untuk 2026. Dalam masa sama, LHDN (The Star, 30 Nov) mohon maaf selepas e-mel peringatan CP500 dihantar dan mengelirukan pembayar cukai: pengecualian penalti ansuran CP500 untuk individu berpendapatan penggajian kekal bagi Tahun Taksiran 2026, mereka yang hanya ada gaji boleh abaikan notis dan e-mel itu, manakala yang ada pendapatan lain (sewa, faedah, royalti) tidak akan didenda tetapi digalakkan bayar secara sukarela. Bernama (8 Dis) pula lapor kira-kira RM20.27 bilion lebihan cukai pendapatan sudah dipulangkan kepada 3.65 juta pembayar cukai setakat 31 Okt 2026. RinggitPlus (14 Dis) turut ingatkan caruman PRS sehingga RM3,000 mesti dibuat sebelum 31 Dis untuk dituntut bagi YA2026; caruman penuh dianggar jimat kira-kira RM180 (pendapatan bercukai RM45,000) hingga RM750 (RM120,000), tetapi pulangan PRS tidak dijamin dan kebanyakan wang terkunci hingga umur 55. Dalam perkembangan lain, LHDN umum mulai 1 Jul 2027 pelantikan ejen cukai mesti dibuat online melalui MyTax (borang CP55 dimansuhkan), dengan peraturan baharu berkuat kuasa 1 Jan 2027 dan had dua ejen serentak (The Star, 15 Dis).",
    "angle": "Tutorial praktikal hujung tahun: senarai pelepasan yang masih sempat digunakan sebelum 31 Dis, beza TP1, TP2 dan TP3, dan bila hantar TP1 kepada HR supaya sempat gaji Disember. Ingatkan tuntut yang benar sahaja, simpan resit 7 tahun, dan e-Filing tetap wajib.",
@@ -2931,8 +2971,8 @@
    "id": "str-sara-2027-kadar",
    "cat": "kewangan",
    "status": "naik",
-   "score": 81,
-   "prev_score": 82,
+   "score": 80,
+   "prev_score": 81,
    "icon": "aid",
    "app": {
     "name": "Portal STR (HASiL)",
@@ -3092,7 +3132,7 @@
    "id": "scam-saman-pdrm-mybayar",
    "cat": "kewangan",
    "status": "naik",
-   "score": 81,
+   "score": 80,
    "prev_score": 81,
    "icon": "shield",
    "app": {
@@ -3533,8 +3573,8 @@
    "id": "tiktok-live-hub-percuma",
    "cat": "tutorial",
    "status": "naik",
-   "score": 76,
-   "prev_score": null,
+   "score": 75,
+   "prev_score": 76,
    "icon": "shop",
    "title": "Studio LIVE TikTok percuma untuk usahawan kecil: cara tempah",
    "why": "KUSKOP, TEKUN Nasional dan TikTok Shop Malaysia sediakan 12 studio TikTok Shop LIVE Hub di enam negeri (Kuala Lumpur, Johor, Kelantan, Pulau Pinang, Sabah dan Pahang) yang boleh ditempah percuma sehingga 2 jam setiap sesi, dengan lebih 500 latar digital (Bernama; eCentral.my, 25 Dis 2026). Menurut Bernama, hampir 1,300 usahawan KUSKOP sudah guna TikTok Live dan TikTok Shop dengan jualan melebihi RM45 juta, dan KUSKOP harap lebih 10,000 usahawan mendapat manfaat; studio Bandar Perda dibuka Isnin–Jumaat 10 pagi–6 petang. Ia terbuka kepada peniaga mikro dan kecil, affiliate atau kreator yang ada akaun TikTok Shop berdaftar, dan tempahan dibuat online melalui portal TikTok Shop LIVE Hub (eCentral.my, 25 Dis).",
@@ -3668,16 +3708,8 @@
  ],
  "upcoming": [
   {
-   "date": "25 Dis 2026–4 Jan 2027",
-   "when": "2026-12-26",
-   "lead": 5,
-   "topic": "maybank2u-pindahan-digantung",
-   "label": "Waktu web bank terhad hingga 4 Jan 2027: Maybank2u Web tutup 10 malam–8 pagi, CIMB Clicks Web tutup 12 malam–6 pagi",
-   "note": "Hanya Maybank2u Web terjejas; app MAE boleh digunakan (eCentral.my, 24 Dis). Maybank2u Biz diselenggara 12 tengah malam–6 pagi setiap hari dalam tempoh sama (The Rakyat Post, 24 Dis). CIMB Clicks Web, OCTO Biz dan BizChannel@CIMB (web) hanya dibuka 6 pagi–11.59 malam dari 25 Dis hingga 4 Jan 2027; app CIMB OCTO kekal 24 jam (Malay Mail, 25 Dis)."
-  },
-  {
-   "date": "26–31 Dis 2026",
-   "when": "2026-12-26",
+   "date": "Hingga 31 Dis 2026",
+   "when": "2026-12-31",
    "lead": 7,
    "topic": "dividen-asb-2026",
    "label": "Transaksi ASB digantung; agihan 6 sen dikredit 1 Jan 2027",
@@ -3687,7 +3719,7 @@
    "date": "31 Dis 2026",
    "label": "Baki SARA 2026 luput; tarikh akhir pelepasan cukai, PRS & i-Saraan Plus YA2026",
    "lead": 10,
-   "note": "Tinggal 5 hari. Video 'guna baki SARA sebelum hangus' dan 'belanja pelepasan cukai sebelum 31 Dis'. Caruman PRS sehingga RM3,000 juga mesti dibuat sebelum 31 Dis untuk YA2026 (lihat item pelepasan cukai), penyedia mungkin tutup lebih awal (RinggitPlus, 14 Dis). Promosi ShopeePay Money+ 5% juga tamat (Rates.my). Pengecualian bil elektrik sehingga 800kWh juga tamat 31 Dis kecuali dilanjutkan. Rider dan pemandu e-hailing juga perlu carum sukarela ke KWSP sebelum 31 Dis untuk insentif i-Saraan Plus sehingga RM600 (RinggitPlus, 15 Dis).",
+   "note": "Tinggal 4 hari. Video 'guna baki SARA sebelum hangus' dan 'belanja pelepasan cukai sebelum 31 Dis'. Caruman PRS sehingga RM3,000 juga mesti dibuat sebelum 31 Dis untuk YA2026 (lihat item pelepasan cukai), penyedia mungkin tutup lebih awal (RinggitPlus, 14 Dis). Promosi ShopeePay Money+ 5% juga tamat (Rates.my). Pengecualian bil elektrik sehingga 800kWh juga tamat 31 Dis kecuali dilanjutkan. Rider dan pemandu e-hailing juga perlu carum sukarela ke KWSP sebelum 31 Dis untuk insentif i-Saraan Plus sehingga RM600 (RinggitPlus, 15 Dis).",
    "topic": "sara-guna-sebelum-31-dis",
    "when": "2026-12-31"
   },
@@ -3713,8 +3745,16 @@
    "when": "2027-01-01",
    "lead": 7,
    "topic": "had-umur-16-media-sosial",
-   "label": "MCMC mula audit had umur 16 tahun di platform media sosial",
-   "note": "Audit ikut Kod Perlindungan Kanak-Kanak dan Kod Mitigasi Risiko (Akta Keselamatan Dalam Talian 2025); MyKad asas pengesahan umur; denda platform sehingga RM1 juta (Bernama, 16 Dis; Lowyat.NET, 17 Dis). MCMC janji umum langkah pengesahan sebelum 1 Jan. Platform juga mesti hantar Pelan Keselamatan Dalam Talian kepada MCMC sebelum 28 Dis (theSun, 11 Nov)."
+   "label": "Pengesahan umur 16 tahun mula dilaksana berperingkat di YouTube, Facebook, Instagram & TikTok",
+   "note": "Dilaksana dalam tempoh tiga bulan, dijangka siap 31 Mac 2027; hanya akaun yang dianggar bawah 16 atau umurnya tidak pasti diminta pengesahan lanjut (Lowyat.NET, 24 Dis). MCMC mula audit platform 1 Jan; denda platform sehingga RM1 juta (Lowyat.NET, 17 Dis)."
+  },
+  {
+   "date": "Sehingga 4 Jan 2027 (Maybank2u: sehingga dimaklumkan kelak)",
+   "when": "2027-01-04",
+   "lead": 5,
+   "topic": "maybank2u-pindahan-digantung",
+   "label": "Akses web bank terhad: Maybank2u Web tutup sehingga dimaklumkan kelak; CIMB Clicks Web tutup 12 malam–6 pagi hingga 4 Jan",
+   "note": "Pada 26 Dis Maybank lanjutkan penutupan web Maybank2u individu tanpa tarikh pulih dan turunkan had FPX ke RM30,000; MAE, ATM dan cawangan masih beroperasi (Malay Mail, 26 Dis). CIMB Clicks Web, OCTO Biz dan BizChannel@CIMB (web) hanya dibuka 6 pagi–11.59 malam hingga 4 Jan 2027; app CIMB OCTO kekal 24 jam (Malay Mail, 25 Dis)."
   },
   {
    "date": "10–11 Jan 2027",
@@ -3733,5 +3773,5 @@
    "note": "Had gabungan 24 jam dikurangkan berperingkat dari RM20,000 bermula 11 Jan; MAE tidak lagi menyokong Android 9 mulai 12 Apr 2027 (notis Maybank, 8 Dis). Sejak 20 Dis pindahan DuitNow/IBG di laman web Maybank2u juga digantung sementara; guna MAE."
   }
  ],
- "updated_label": "26 Dis 2026, 7 petang"
+ "updated_label": "27 Dis 2026, 7 pagi"
 }
